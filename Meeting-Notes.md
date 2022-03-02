@@ -3,4 +3,4 @@ Meeting m.n represents: Meeting done in the week m and it is the nth meeting of 
 ## [Meeting Notes Template](https://www.google.com.tr/?hl=tr)
 ## Meetings:
 
-### [Meeting 1.1](https://www.google.com.tr/?hl=tr)
+- [Meeting 1.1](https://www.google.com.tr/?hl=tr)
