@@ -2,9 +2,9 @@
 In this page you can find some of our favourite repositories.
 
 ## Template
-Name and the link to the repo you want to share.
-Your comments on that particular repo.
-Your name.
+- Name and the link to the repo you want to share.
+- Your comments on that particular repo.
+- Your name.
 
 ## [Yolact](https://github.com/dbolya/yolact)
 
