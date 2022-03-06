@@ -1,7 +1,7 @@
 
 In this page you can find some of our favourite repositories.
 
-## Template
+## Template
 - Name and the link to the repo you want to share.
 - Your comments on that particular repo.
 - Your name.
