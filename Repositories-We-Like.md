@@ -18,3 +18,11 @@ The content is useful for anybody who wants to be a software engineer in a good 
 
 ***
 
+## [Public APIs](https://github.com/public-apis/public-apis)
+
+This repository aims to become a guide to public APIs that is free to use. It is ready to use for side projects with 51 category and 1427 APIs. You can also support. You can reach the contribution guide [here](https://github.com/public-apis/public-apis/blob/master/CONTRIBUTING.md). Although I know that there are many such services on the Internet, I have found many free APIs to be provided in a classified way successful. Most of them were working properly and were of good quality.
+
+<i>Mehmet Emre Akbulut<i/>
+
+***
+
