@@ -17,7 +17,7 @@ Yolact supplies a great open-source model library for real-time instance segment
 ## [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook)
 
 Tech Interview Handbook is an handbook, as the name suggests, which is created to help developers to prepare for challenging coding interviews. It contains interview preparation materials such as example questions, coding interview cheatsheet and algorithm tips. They also have a [website](https://www.techinterviewhandbook.org/). Even though they moved some material to the website for conveniency recently, they still have content in the repository like [algorithms](https://github.com/yangshun/tech-interview-handbook/tree/master/contents/algorithms).
-The content is useful for anybody who wants to be a software engineer in a good company. In their README file, everything is well described and you can easily access to what you are interested through links. I think any software engineering student can find a useful and interesting material for themself in this repository. 
+The content is useful for anybody who wants to be a software engineer in a good company. In their README file, everything is well described and you can easily access to what you are interested in through links. I think any software engineering student can find a useful and interesting material for themself in this repository. 
 
 <i>Kardelen Demiral<i/>
 
