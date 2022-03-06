@@ -17,7 +17,7 @@
 ### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)  
 
-
-## 💗 [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
-
+## 🔭 Research
+### [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
+### How to Learn Git and Github
 ## 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
