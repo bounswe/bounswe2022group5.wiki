@@ -1,5 +1,5 @@
 
-### In this page you can find some of our favourite repositories.
+In this page you can find some of our favourite repositories.
 
 ## [Yolact](https://github.com/dbolya/yolact)
 
