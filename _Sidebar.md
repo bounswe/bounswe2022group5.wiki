@@ -1,6 +1,6 @@
-# [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
+## [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
 
-# 🏠 Team Members
+## 🏠 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
 * [Baver Bengin Beştaş](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F)
 * [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert)
@@ -11,11 +11,11 @@
 * [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 
-# 📘 About Meetings
-## [Meeting Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
-## [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
+## 📘 About Meetings
+### [Meeting Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
+### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
 [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)
 
-# 💗 [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
+## 💗 [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
 
-# 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
+## 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
