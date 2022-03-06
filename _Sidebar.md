@@ -12,7 +12,7 @@
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 
 ## 📘 About Meetings
-### [Meeting Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
+### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
 ### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)  
 
