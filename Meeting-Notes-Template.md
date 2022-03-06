@@ -1,5 +1,5 @@
 # Meeting W.M  
-("W" represents the Wth week, "M" represents which meeting of the week this is)
+("W" represents the Wth week, "M" represents Mth meeting of this week)
 
 ## Meeting Information 
 
