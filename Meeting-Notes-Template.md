@@ -1,4 +1,4 @@
-# Meeting #Week.#MeetingCount
+# Meeting W.M ("W" represents the Wth week, "M" represents which meeting of the week this is)
 
 ## Meeting Information 
 
