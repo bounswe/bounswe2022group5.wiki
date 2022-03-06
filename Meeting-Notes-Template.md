@@ -2,8 +2,8 @@
 
 ## Meeting Information 
 
-### Date : 02.03.2022 22:00-23:45 GMT+3
-### Platform : Google Meets
+### Date : 
+### Platform : 
 
 ## Participants 
 
@@ -18,7 +18,7 @@
 - [X] Engin Oğuzhan Şenol
 - [X] Baver Bengin Beştaş
 - [X] Oğuzhan Demirel
-- [ ] Buse Tolunay 
+- [X] Buse Tolunay 
 
 
 ## Description
