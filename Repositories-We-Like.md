@@ -31,3 +31,10 @@ This repository aims to become a guide to public APIs that is free to use. It is
 
 ***
 
+## [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners)
+
+As you can understand from the title, this repository is a free source for learning web development. Currently, it contains 24 lessons and it starts from the basics of Javascript and web scripting, then continues with real time examples. In general, it focuses on the frontend development but, it touches on some key concepts of backend development as well. I suggest this repo for enhancing web skills especially if you're at the beginning of the way.
+
+<i>Sinan Kerem Gündüz<i/>
+
+***
