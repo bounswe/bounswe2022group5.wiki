@@ -1,1 +1,0 @@
-("W" represents the Wth week, "M" represents which meeting of the week this is)
