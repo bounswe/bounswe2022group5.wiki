@@ -19,7 +19,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).Took responsibility for the issues that I can make.|2 hours|Meeting|
 |2|Searched how to use github such as creating issues or wiki page.|1 hour|Research|
 |3|Created my [personal wiki page](https://github.com/bounswe/bounswe2022group5/issues/6).|30 minutes |Documentation|
-|4|Created a [poll](https://www.when2meet.com/?14867877-RnxZX) that group members can select their available times. Opened a [new issue](https://github.com/bounswe/bounswe2022group5/issues/16) to determine the weekly meeting date.|30 minutes|Task|
-|5|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). Reviewed the issues that are still open.|40 minutes|Meeting|
+|4|Created a [poll](https://www.when2meet.com/?14867877-RnxZX) that group members can select their available times. Opened a [new issue](https://github.com/bounswe/bounswe2022group5/issues/16) to determine the weekly meeting date.|30 minutes |Task|
+|5|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). Reviewed the issues that are still open.|40 minutes |Meeting|
 |6|Added my personal wiki page to the [group wikipage](https://github.com/bounswe/bounswe2022group5/wiki) and [README file](https://github.com/bounswe/bounswe2022group5#readme).|5 minutes|Documentation|
 |7|Searched despositories and found the most that I liked. Documented to the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)|1 hour|Documentation|
