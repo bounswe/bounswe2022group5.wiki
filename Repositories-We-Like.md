@@ -46,3 +46,11 @@ Build Your Own X is a repository including links to tutorials for coding differe
 <i>Mehmet Akif Yılmaz<i/> 
 
 ***
+
+##[TensorFlow Compression](https://github.com/tensorflow/compression)
+
+This repository is a compression library for python. It contains data compression tools for TensorFlow. The library is generally used to build Machine Learning Models. It is useful to represent any kind of data in a storage-efficient way. There are sacrifices throughout the process, but the authors of the library promise that the sacrification is a tiny fraction of the model. I like this repository because, in a world where we know that 98% of the global data is produced within the last two years, we need compression immediately, especially with good converting ratios. In addition to its usage, the repository's README file is clear enough for an outsider to understand.
+
+<i>Yavuz Samet Topcuoglu<i/>
+
+***
