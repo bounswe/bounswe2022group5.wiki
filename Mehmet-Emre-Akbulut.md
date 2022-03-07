@@ -36,6 +36,7 @@ Also I am co-founder of two projects which are accepted by the startup incubator
 |7|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |50 minutes  |Documentation|
 |8|Adding some features and creating a suggestion issue for Slack channel. Also, I did some research about the useful slack bots. Issue [here](https://github.com/bounswe/bounswe2022group5/issues/10)  |1 hour  |Research|
 |9|Adding group members to wiki page  |5 minute  |Documentation|
+|10|I have reviewed some issues group members opened  |10 minute  |Review|
 
 Briefly, Some some essential research is done in the first week and as group member I have tried to understand of some key points of our Github repository, issue system, wiki page etc. Also, our communication is very strong now by the help of Discord and Slack (Another private Slack workspace of group 5). I have explored some Git commands that I haven't used. In addition to this, I have analyzed new, useful repositories in the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).
 
