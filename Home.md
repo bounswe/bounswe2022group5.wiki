@@ -2,7 +2,11 @@
 
 Welcome to the bounswe2022group5 wiki!
 
-We are 12 young and excited group of software engineers eager to work on this project!
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74511892/157113588-fecfa08e-a17d-421c-8951-c7c0a9f04543.png">
+</p>
+
+### We are 12 young and excited group of software engineers eager to work on this project!
 
 ## Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
