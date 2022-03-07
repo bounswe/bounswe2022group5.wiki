@@ -40,7 +40,7 @@
 
 - Editing the Home Page. - Canberk
 - Adding the new labels, editing some of the descriptions. - Anybody
-- Editing the Communication Plan by adding the time determined. - Buse
+- Editing the Communication Plan by adding the time determined. 
 
 ## Additional Notes
 
