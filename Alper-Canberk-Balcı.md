@@ -1,10 +1,22 @@
-# Hello
-I'm Canberk. This is my fourth year in Computer Engineering at Boğaziçi University. (base)
+# Who am I?
+I'm Canberk. This is my Senior year in Computer Engineering at Boğaziçi University. Working part time in SAS. Studying Data Science/ML, Sustainable Development/World.  
+Interested in: Autonomous vehicles, ML, Economics, Finance, Politics, Geography, History.  
+Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 
 ## Contact
 - [github](https://github.com/canberkboun9)
 - [LinkedIn](https://www.linkedin.com/in/alper-canberk-balci/)
-- [a.canberk.balci@gmail.com]
+- E-mail: a.canberk.balci@gmail.com
 
 ## Weekly Personal Effort
 ### Week 1 (01/03/2022 - 07/03/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Created the Meeting Notes Template to be used in the [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).  |30 minutes |Documentation|
+|2|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1): Took the meeting notes, researched and taught wiki and markdown.  |3 hours  |Research, Meeting|
+|3|Opened issues [#2](https://github.com/bounswe/bounswe2022group5/issues/2), [#4](https://github.com/bounswe/bounswe2022group5/issues/4), [#5](https://github.com/bounswe/bounswe2022group5/issues/5). Reviewed, edited, commented issues opened by myself and other team members.  |4 hours |Documentation|
+|4|Created pages [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1), [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template), [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings), and [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1). Reviewed and edited pages, _Sidebar, issues.  |3 hours |Documentation|
+|5|Have done research about git and github. |1 hour  |Research|
+
+
