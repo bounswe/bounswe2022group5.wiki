@@ -1,5 +1,9 @@
 # About Me
-Hi, I am Yavuz Samet. I am a 3rd year computer engineering student at [Bogazici University](http://www.boun.edu.tr/) and a student assistant to the [Systems Programming](https://www.cmpe.boun.edu.tr/tr/courses/cmpe230) course. I am interested in data compression and keen to learn more about it. This page will contain my personal information as well as my weekly efforts throughout the [CMPE352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) course.
+<p align="center">
+<img width="500" src="https://user-images.githubusercontent.com/73655554/157095289-7c77bee1-d8f9-4b99-a36f-5984ab293d21.JPG">
+</p>
+
+Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici University](http://www.boun.edu.tr/) and a student assistant to the [Systems Programming](https://www.cmpe.boun.edu.tr/tr/courses/cmpe230) course. I am interested in data compression and keen to learn more about it. This page will contain my personal information as well as my weekly efforts throughout the [CMPE352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) course.
 
 # Programming Languages
 - Java
