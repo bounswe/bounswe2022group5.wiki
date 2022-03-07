@@ -15,6 +15,14 @@ In addition to the explanation of the instructor and the TAs, we made research, 
 (<i>Suggested by [Kardelen](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral)<i/>)
 
 ## Reading
+#### About Git
+- [Useful git Commands List](https://www.loginradius.com/blog/async/git-commands/)
+(<i>Suggested by [Kerem](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)<i/>)
+
+#### About GitHub
+- [Introduction to Github APIs](https://www.loginradius.com/blog/async/github-api/)
+(<i>Suggested by [Kerem](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)<i/>)
+
 #### Differences between the Git and Github
 - [Difference Between Git and GitHub](https://www.geeksforgeeks.org/difference-between-git-and-github/)
 - [Labeling](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
