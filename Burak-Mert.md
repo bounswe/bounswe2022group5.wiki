@@ -1,3 +1,5 @@
+<img src="https://cdn.discordapp.com/attachments/706968687965372480/950402406724825088/WhatsApp_Image_2022-03-06_at_22.21.48.jpeg" alt="Girl in a jacket" width="375" height="500">
+
 # Personal Information
 
 Hi! I am a junior computer engineering student at Boğaziçi University. I also work as a part-time full-stack developer for a startup. 
