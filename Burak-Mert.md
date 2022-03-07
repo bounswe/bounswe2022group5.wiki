@@ -1,4 +1,4 @@
-<img src="https://cdn.discordapp.com/attachments/706968687965372480/950402406724825088/WhatsApp_Image_2022-03-06_at_22.21.48.jpeg" alt="Girl in a jacket" width="375" height="500">
+<img src="https://cdn.discordapp.com/attachments/706968687965372480/950403419624075264/WhatsApp_Image_2022-03-06_at_22.21.48.jpeg" alt="Girl in a jacket" width="375" height="480">
 
 # Personal Information
 
