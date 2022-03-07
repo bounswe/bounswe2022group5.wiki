@@ -32,4 +32,5 @@ I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogaz
 |9|Adding group members to wiki page  |5 minute  |Documentation|
 
 Briefly, Some some essential research is done in the first week and as group member I have tried to understand of some key points of our Github repository, issue system, wiki page etc. Also, our communication is very strong now by the help of Discord and Slack (Another private Slack workspace of group 5). I have explored some Git commands that I haven't used. In addition to this, I have analyzed new, useful repositories in the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).
+
 I can't wait for next week 🚀 🚀 
