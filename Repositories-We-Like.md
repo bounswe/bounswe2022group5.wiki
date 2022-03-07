@@ -54,3 +54,9 @@ This repository is a compression library for python. It contains data compressio
 <i>Yavuz Samet Topcuoglu<i/>
 
 ***
+
+## [NumPy](https://github.com/numpy/numpy)
+
+NumPy is a package used for scientific calculations and computing with Python, powered by NumFOCUS. It is one of the most well-known packages in Python, used by many data scientists around the world. It helped me with its more basic methods in my projects and homeworks when I used Python. The repository of NumPy is very elegant and easy to understand. Wiki page is very detailed and divided into subcategories for easy accesibility, also issues are very specific and well-made. It currently has over 6.7k forks and more than 19k stars.
+
+<i>Baver Bengin Beştaş<i/>
