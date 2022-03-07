@@ -16,6 +16,8 @@ In addition to the explanation of the instructor and the TAs, we made research, 
 #### Differences between the two
 - [What is Git and GitHub?](https://www.youtube.com/watch?v=r50BKIFGCI0&list=PLB5jA40tNf3v1wdyYfxQXgdjPgQvP7Xzg)
 (<i>Suggested by [Kardelen](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral)<i/>)
+- [Git vs. GitHub: What's the difference?](https://www.youtube.com/watch?v=wpISo9TNjfU)
+(<i>Suggested by [Oguzhan](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)<i/>)
 
 ## Reading
 #### About Git
@@ -28,7 +30,7 @@ In addition to the explanation of the instructor and the TAs, we made research, 
 - [Introduction to Github APIs](https://www.loginradius.com/blog/async/github-api/)
 (<i>Suggested by [Kerem](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)<i/>)
 
-#### Differences between the Git and Github
+#### Differences between the two
 - [Difference Between Git and GitHub](https://www.geeksforgeeks.org/difference-between-git-and-github/)
 (<i>Suggested by [Yavuz Samet](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)<i/>)
 - [Labeling](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63)
