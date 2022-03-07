@@ -84,3 +84,11 @@ OpenCV is an open source library for image processing and performing computer vi
 This repo serves like an index page for any software-related topic. It includes lists for a wide range of topics, which a software engineer can find any information that he or she seeks about a software platform or a programming language. One can find many tutorials, books, videos for any kind of software topic, such as front-end development, back-end development, databases, networking, CLI apps, big data etc. İt can be said that one can search this repo instead of Googling a software topic. Currently, it has 23k forks and 192k stars. 
 
 <i>Halil Burak Pala<i/>
+
+***
+
+## [Scikit-learn](https://github.com/scikit-learn/scikit-learn)
+Scikit-learn Library  
+Scikit-learn (formerly scikits.learn and also known as sklearn) is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support-vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy. Scikit-learn is a NumFOCUS fiscally sponsored project.
+
+<i>Buse Tolunay<i/>
