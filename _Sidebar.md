@@ -11,6 +11,7 @@
 * [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
+* [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-O%C4%9Fuzhan-%C5%9Eenol)
 
 ### 📘 About Meetings
 #### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
