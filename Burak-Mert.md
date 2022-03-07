@@ -25,5 +25,5 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | :---: | :---: | :---: | :---: |
 | 1 | Found useful resources about Git, Github and studied them. | 1.5 hour | Research |
 | 2 | Prepared a personal wiki page for our repository | 45 minutes | Documentation | 
-| 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like). | 1 hour | Research |
-| 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to me and another group member. | 30 minutes | Communication |
+| 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in wiki. | 1 hour | Research |
+| 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to another group member and me. | 30 minutes | Communication |
