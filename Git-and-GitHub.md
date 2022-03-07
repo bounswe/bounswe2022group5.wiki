@@ -21,6 +21,8 @@ In addition to the explanation of the instructor and the TAs, we made research, 
 #### About Git
 - [Useful git Commands List](https://www.loginradius.com/blog/async/git-commands/)
 (<i>Suggested by [Kerem](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)<i/>)
+- [What is Git and Why is It So Important?](https://towardsdatascience.com/what-is-git-and-why-is-it-so-important-dce559b27833)
+(<i>Suggested by [Mehmet Emre](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)<i/>)
 
 #### About GitHub
 - [Introduction to Github APIs](https://www.loginradius.com/blog/async/github-api/)
