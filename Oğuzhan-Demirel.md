@@ -22,6 +22,7 @@ Mail: oguzhan.demirel@boun.edu.tr
 |1|Participated [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and met with the team.   |3 hours  |Meeting|
 |2|Created my personal wiki page.  |45 minutes |Documentation|
 |3|Researched about the Git and Github and found a nice video: [Git vs. GitHub: What's the difference?](https://www.youtube.com/watch?v=wpISo9TNjfU). |75 minutes  |Research|
+|4|Learned markdown language basics such as creating a code segment, making lists etc.|60 minutes|Research|
 |4|Suggested a open source project to our [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).  |1 hour |Research|
 |5|Participated [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2).|1 hour|Meeting|
 |6|Edited communication plan page and closed the [issue](https://github.com/bounswe/bounswe2022group5/issues/3).|45 minutes|Documentation| 
