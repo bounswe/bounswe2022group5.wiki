@@ -4,3 +4,4 @@ Meeting m.n represents: Meeting done in the week m and it is the nth meeting of 
 # Meetings:
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)
+- [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
