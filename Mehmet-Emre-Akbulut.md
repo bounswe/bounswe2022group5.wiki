@@ -1,7 +1,13 @@
 # Mehmet Emre Akbulut
 ## Personal Wiki Page
 ### About Me
-I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 3rd grade. I am interested in web and mobile development, especially working as backend developer. In addition to this, I love playing guitar, movies and streaming. Also I am co-founder of two projects which are accepted by the startup incubators BTM and ITU Cekirdek.
+I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 3rd grade. I am interested in web and mobile development, especially working as backend developer. In addition to this, I love playing guitar, movies, streaming and of course DOGS ❤ . 
+
+Also I am co-founder of two projects which are accepted by the startup incubators BTM and ITU Cekirdek.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74511892/157081729-13a62564-00ac-457c-b099-fb11d6b73d7b.png">
+</p>
 
 ### Personal Tech Stack
 * Python, Java, C/C++, C#, Dart, Ruby, Kotlin
