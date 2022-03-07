@@ -15,5 +15,6 @@ We are 12 young and excited group of software engineers eager to work on this pr
 * [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
+* [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)
 
 ### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
