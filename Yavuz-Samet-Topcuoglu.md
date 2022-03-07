@@ -13,3 +13,13 @@ Hi, I am Yavuz Samet. I am a 3rd year computer engineering student at [Bogazici 
 - via [LinkedIn](https://linkedin.com/in/yavuuzsameet)
 
 # Weekly Efforts
+## Week #1 (01/03/2022 - 07/03/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched Git, GitHub, and their differences.  |90 minutes  |Research|
+|2|Completed [Introduction to Github Tutorial](https://lab.github.com/githubtraining/introduction-to-github). |40 minutes |Practice|
+|3|Created [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).  |20 minutes |Documentation|
+|4|Edited [Git and GitHub Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub) by self-assigning this task as [my first issue](https://github.com/bounswe/bounswe2022group5/issues/17).  |25 minutes |Documentation|
+|5|Found a [nice repository](https://github.com/tensorflow/compression) about data compression and added explanatory information about it to [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) wiki page.  |30 minutes |Research|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
