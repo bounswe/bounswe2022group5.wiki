@@ -15,8 +15,8 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |---|---|---|---|
 |1|Created the Meeting Notes Template to be used in the [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).  |30 minutes |Documentation|
 |2|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1): Took the meeting notes, researched and taught wiki and markdown.  |3 hours  |Research, Meeting|
-|3|Opened issues [#2](https://github.com/bounswe/bounswe2022group5/issues/2), [#4](https://github.com/bounswe/bounswe2022group5/issues/4), [#5](https://github.com/bounswe/bounswe2022group5/issues/5). Reviewed, edited, commented issues opened by myself and other team members.  |4 hours |Documentation|
-|4|Created pages [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1), [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template), [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings), and [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1). Reviewed and edited pages, _Sidebar, issues.  |3 hours |Documentation|
+|3|Opened issues [#2](https://github.com/bounswe/bounswe2022group5/issues/2), [#4](https://github.com/bounswe/bounswe2022group5/issues/4), [#5](https://github.com/bounswe/bounswe2022group5/issues/5). Reviewed, edited, commented issues opened by myself and other team members.  |4 hours |Documentation, Review|
+|4|Created pages [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1), [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template), [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings), and [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1). Reviewed and edited pages, _Sidebar, issues.  |3 hours |Documentation, Review|
 |5|Have done research about git and github. |1 hour  |Research|
 |6|Added "Everybody", "Research" labels. |2 minutes  |Documentation|
 
