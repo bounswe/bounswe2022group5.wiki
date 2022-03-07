@@ -24,7 +24,7 @@ Here is a photo of me 😊
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)  |3 hours  |Meeting|
+|1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1). Got to know my teammates.  |3 hours  |Meeting|
 |2|Learned about wiki and markdown.  |30 minutes  |Research|
 |3|Learned about git, github and how to use github. |1 hour  |Research|
 |4|Modified [README file](https://github.com/bounswe/bounswe2022group5#readme) of our repository self-assigning this task as [my first issue](https://github.com/bounswe/bounswe2022group5/issues/6).  |35 minutes |Documentation|
