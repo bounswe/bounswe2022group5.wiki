@@ -60,3 +60,11 @@ This repository is a compression library for python. It contains data compressio
 NumPy is a package used for scientific calculations and computing with Python, powered by NumFOCUS. It is one of the most well-known packages in Python, used by many data scientists around the world. It helped me with its more basic methods in my projects and homeworks when I used Python. The repository of NumPy is very elegant and easy to understand. Wiki page is very detailed and divided into subcategories for easy accesibility, also issues are very specific and well-made. It currently has over 6.7k forks and more than 19k stars.
 
 <i>Baver Bengin Beştaş<i/>
+
+***
+
+## [ShortID](https://github.com/teris-io/shortid)
+
+ShortID is a little but very efficient program to solve crucial things. The package ShortID generates unique, URL-friendly ids. It guarantees uniqueness for 34 years. The standard Id length is 9 symbols and it uses your given alphabet to create unique ids. This package is also safe to concurrency and supports up to 32 workers all providing unique sequences from each other. So we can improve our program performance in this way. 
+
+<i>Oğuzhan Demirel<i/>
