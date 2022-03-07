@@ -3,8 +3,8 @@ Hi, I'm Buse Tolunay. I am a junior computer engineering student at Bogazici Uni
 
 # Contact Me
 Via
-[github](https://github.com/busetolunay)
-[Linkedin](https://www.linkedin.com/in/buse-tolunay-5633a318a/)
-[e-mail](busetolunay2000@gmail.com)
+-[github](https://github.com/busetolunay)
+-[Linkedin](https://www.linkedin.com/in/buse-tolunay-5633a318a/)
+-[e-mail](busetolunay2000@gmail.com)
 
  
