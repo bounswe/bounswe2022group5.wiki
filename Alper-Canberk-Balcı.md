@@ -3,12 +3,12 @@ I'm Canberk. This is my Senior year in Computer Engineering at Boğaziçi Univer
 Interested in: Autonomous vehicles, ML, Economics, Finance, Politics, Geography, History.  
 Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 
-## Contact
+# Contact
 - [github](https://github.com/canberkboun9)
 - [LinkedIn](https://www.linkedin.com/in/alper-canberk-balci/)
 - E-mail: a.canberk.balci@gmail.com
 
-## Weekly Personal Effort
+# Weekly Personal Effort
 ### Week 1 (01/03/2022 - 07/03/2022)
 
 |#|Task|Duration|Type of Work|
