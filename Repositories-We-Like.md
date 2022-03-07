@@ -76,3 +76,11 @@ Open Source Computer Vision Library
 OpenCV is an open source library for image processing and performing computer vision tasks. It can be used to perform tasks like face detection, objection tracking, landmark detection, etc. It supports multiple languages, such as Python, Java, and C++. The repository has a basic outline. The labels and issues opened are well used. Being an open source library, OpenCV has 50.4k forks, currently. 
 
 <i>Alper Canberk Balcı<i/>
+
+***
+
+## [Awesome](https://github.com/sindresorhus/awesome)
+
+This repo serves like an index page for any software-related topic. It includes lists for a wide range of topics, which a software engineer can find any information that he or she seeks about a software platform or a programming language. One can find many tutorials, books, videos for any kind of software topic, such as front-end development, back-end development, databases, networking, CLI apps, big data etc. İt can be said that one can search this repo instead of Googling a software topic. Currently, it has 23k forks and 192k stars. 
+
+<i>Halil Burak Pala<i/>
