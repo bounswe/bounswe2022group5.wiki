@@ -92,3 +92,11 @@ Scikit-learn Library
 Scikit-learn (formerly scikits.learn and also known as sklearn) is a free software machine learning library for the Python programming language. It features various classification, regression and clustering algorithms including support-vector machines, random forests, gradient boosting, k-means and DBSCAN, and is designed to interoperate with the Python numerical and scientific libraries NumPy and SciPy. Scikit-learn is a NumFOCUS fiscally sponsored project.
 
 <i>Buse Tolunay<i/>
+
+***
+
+## [VSCode](https://github.com/scikit-learn/scikit-learn)
+Visual Studio Code  
+VSCode is a software development environment developed by Microsoft. It can be used in multiple operating systems such as Windows, Linux, or macOS. It aims to facilitate the work of the programmer with debugging, syntax highlighting, intelligent code completion features. VSCode is also the most used code development environment according to Stack Overflow. Also, one can make changes to a repository on GitHub by using VSCode. In the GitHub repository, Windows share its plans and roadmaps for developing the VSCode. It is accepted that developers can contribute to the depository by submitting bugs or changing the source code. Wiki page of the VSCode's GitHub repository also describes how to contribute to the project and gives information about how to use the VSCode.
+
+<i>Engin Oğuzhan Şenol<i/>
