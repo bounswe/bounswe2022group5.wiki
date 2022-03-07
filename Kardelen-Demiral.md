@@ -22,3 +22,12 @@ Here is a photo of me 😊
 
 ## Week #1 (01/03/2022 - 07/03/2022):
 
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Learned about wiki and markdown.  |30 minutes  |Research|
+|2|Learned about git, github and how to use github. |1 hour  |Research|
+|3|Modified README file of our repository self-assigning this task as my first issue.  |45 minutes |Documentation|
+|4|Created my personal wiki page.  |30 minutes |Documentation|
+|5|Found a nice repository and added information about it to our [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) wiki page.  |1 hour |Research|
+
+
