@@ -19,9 +19,11 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 # Weekly Personal Efforts
 
-<ul>
- <li>
-  <h2>Week1 (01/03/2022 - 07/03/2022):</h2>
-  ...
- </li>
-</ul
+## Week1 (01/03/2022 - 07/03/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Found useful resources about Git, Github and studied them. | 1.5 hour | Research |
+| 2 | Prepared a personal wiki page for our repository | 45 minutes | Documentation | 
+| 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like). | 1 hour | Research |
+| 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to me and another group member. | 30 minutes | Communication |
