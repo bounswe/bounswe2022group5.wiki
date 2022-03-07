@@ -38,3 +38,11 @@ As you can understand from the title, this repository is a free source for learn
 <i>Sinan Kerem Gündüz<i/>
 
 ***
+
+## [Build Your Own X](https://github.com/danistefanovic/build-your-own-x)
+
+Build Your Own X is a repository including links to tutorials for coding different concepts like a neural network, search engine or visual recognition system. There are nearly 30 concepts to build and every concept is explained step by step. Some instructions also contain videos describing how to implement that concept. It is a very useful repository and it can also be used just for fun. Implementing a project is a good way to learn new concepts and gain expertise in a programming language. As a negative comment I can say that they should add a wiki home page to help newcomers and labels to issues to use them more efficient.
+
+<i>Mehmet Akif Yılmaz<i/> 
+
+***
