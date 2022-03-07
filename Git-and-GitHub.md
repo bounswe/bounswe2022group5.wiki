@@ -8,7 +8,7 @@ In addition to the explanation of the instructor and the TAs, we made research, 
 
 #### About GitHub
 - [What is GitHub?](https://www.youtube.com/watch?v=w3jLJU7DT5E)
-- [Learn Github in 20 Minutes](https://www.youtube.com/watch?v=nhNq2kIvi9s) (<i/>These two are suggested by [Canberk](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1) for starting to learn github quickly<i/>)
+- [Learn Github in 20 Minutes](https://www.youtube.com/watch?v=nhNq2kIvi9s) (<i>These two are suggested by [Canberk](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1) for starting to learn github quickly<i/>)
 
 #### Differences between the two
 - [What is Git and GitHub?](https://www.youtube.com/watch?v=r50BKIFGCI0&list=PLB5jA40tNf3v1wdyYfxQXgdjPgQvP7Xzg)
