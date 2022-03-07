@@ -68,3 +68,11 @@ NumPy is a package used for scientific calculations and computing with Python, p
 ShortID is a little but very efficient program to solve crucial things. The package ShortID generates unique, URL-friendly ids. It guarantees uniqueness for 34 years. The standard Id length is 9 symbols and it uses your given alphabet to create unique ids. This package is also safe to concurrency and supports up to 32 workers all providing unique sequences from each other. So we can improve our program performance in this way. 
 
 <i>Oğuzhan Demirel<i/>
+
+***
+
+## [OpenCV](https://github.com/opencv/opencv)
+Open Source Computer Vision Library  
+OpenCV is an open source library for image processing and performing computer vision tasks. It can be used to perform tasks like face detection, objection tracking, landmark detection, etc. It supports multiple languages, such as Python, Java, and C++. The repository has a basic outline. The labels and issues opened are well used. Being an open source library, OpenCV has 50.4k forks, currently. 
+
+<i>Alper Canberk Balcı<i/>
