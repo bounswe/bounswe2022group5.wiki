@@ -38,7 +38,8 @@
 
 ## Action Items 
 
-- Editing the Home Page. - Canberk
+- Editing the Home Page, adding meetings and photo taken in the meeting. - Anybody
+- Improving the Meeting Notes Template, such as Action Items to be tabular. - Canberk
 - Adding the new labels, editing some of the descriptions. - Anybody
 - Editing the Communication Plan by adding the time determined. 
 
