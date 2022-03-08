@@ -20,5 +20,5 @@ Welcome to the bounswe2022group5 wiki!
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
 * [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)
-
+* [Buse Tolunay](https://github.com/bounswe/bounswe2022group5/wiki/Buse-Tolunay)
 ### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
