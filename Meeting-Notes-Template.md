@@ -3,8 +3,8 @@
 
 ## Meeting Information 
 
-### Date : 
-### Platform : 
+### Date : dd/mm/yyyy hh:mm (format of date-time)
+### Platform : Discord/other
 
 ## Participants 
 
@@ -24,23 +24,29 @@
 
 ## Description
 
+- Brief description of the meeting.
 
 ## Agenda
 
+- List of topics that will be discussed in the meeting.
 
 ## Discussion
 
+- List of discussion items talked about in the meeting.
 
 ## Action Items 
 
-
+|#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
+|---|---|---|---|---|---|
+|1|Task  |Assignee Name|Reviewer Name|Deadline Date|Deadline Date|
 
 ## Additional Notes
 
+- List of notes
 
 
 ## Next Meeting Info
 
-### Date : Date Time GMT+3
+### Date : Date Time GMT+3 dd/mm/yyyy hh:mm (format of date-time)
 
-### Platform : 
+### Platform : Discord/other
