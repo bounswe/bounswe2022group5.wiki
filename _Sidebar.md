@@ -1,4 +1,5 @@
 ### [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
+### 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
 
 ### 🏠 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
@@ -23,4 +24,3 @@
 ### 🔭 Research
 #### [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
 #### [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
-### 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
