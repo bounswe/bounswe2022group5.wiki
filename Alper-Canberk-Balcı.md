@@ -21,3 +21,9 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |6|Added "Everybody", "Research" labels. |2 minutes  |Documentation|
 |7|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1): Took the meeting notes. Created the page and added it to the _Sidebar. |1 hour  |Meeting|
 
+### Week 2 (08/03/2022 - 14/03/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Edited Meeting Notes Template.  |10 minutes |Documentation|
+|2|Opened issues [#18](https://github.com/bounswe/bounswe2022group5/issues/18), additional comments. |5 minutes |Documentation, Review|
