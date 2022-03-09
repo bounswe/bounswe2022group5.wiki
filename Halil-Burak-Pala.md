@@ -11,7 +11,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 
 # Weekly Personal Efforts
 
-## Week 1 (03/01/2022 - 07/01/2022)
+## Week 1 (01/03/2022 - 07/03/2022)
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
 |1|Started (but not finished) watching and reading some tutorials about Git and Markdown markup language.|1.5 hours|Research|
@@ -22,3 +22,10 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |6|Did some research for some example Github repos.|30 minutes|Research|
 |7|Edited the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page.|20 minutes|Documentation|
 
+## Template
+
+Week N (DD/MM/YYYY - DD/MM/YYYY)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1||||
