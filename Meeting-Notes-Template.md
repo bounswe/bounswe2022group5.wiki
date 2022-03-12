@@ -4,6 +4,7 @@
 ## Meeting Information 
 
 ### Date : dd/mm/yyyy hh:mm (format of date-time)
+### Duration : in minutes
 ### Platform : Discord/other
 
 ## Participants 
