@@ -31,3 +31,4 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |4|Edited Wiki Home page a little according to the [Issue #21](https://github.com/bounswe/bounswe2022group5/issues/21) and mentioned it in the [comment](https://github.com/bounswe/bounswe2022group5/issues/21#issuecomment-1065924185).  |10 minutes |Documentation|
 |5|Reviewed issue [#20](https://github.com/bounswe/bounswe2022group5/issues/20) |5 minutes |Review|
 |6|Opened issues [#24](https://github.com/bounswe/bounswe2022group5/issues/24), [#25](https://github.com/bounswe/bounswe2022group5/issues/25)  |15 minutes |Documentation|
+|6|Created [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) wiki page. Added titles, categorized Functional - Non-Functional, and sub categorized them according to my research and knowledge. |30 minutes |Documentation|
