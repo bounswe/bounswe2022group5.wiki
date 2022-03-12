@@ -21,4 +21,8 @@ Welcome to the bounswe2022group5 wiki!
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
 * [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)
 * [Buse Tolunay](https://github.com/bounswe/bounswe2022group5/wiki/Buse-Tolunay)
-### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
+### Meeting Notes
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
+- [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)
+- [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
+- [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
