@@ -51,6 +51,3 @@ To give an idea of what an ontology is, a small example of a medical ontology is
 ...
 
 
-### Requirements template and useful tips from previous repositories:
-
-...
