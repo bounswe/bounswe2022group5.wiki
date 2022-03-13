@@ -6,7 +6,7 @@
 
 ### 1.1 User Requirements
 * 1.1.1 User Profile
-    * 1.1.1.1 Sign-up
+    * 1.1.1.1 Registration
         * Users shall verify their identity.
         * Users shall have a private nickname which is their real name.
         * Users shall have a public nickname so that they can choose to hide their identity from other users.
