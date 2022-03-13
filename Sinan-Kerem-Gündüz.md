@@ -34,3 +34,7 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |3|Created my personal wiki page| 20 minutes |Documentation|
 |4|Edited the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in the wiki. Added template. Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/15) in order to invite my group mates to share their favorite repos. |25 minutes | Documentation|
 |5|Researched and found a useful GitHub repository and shared it with my group mates on the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) |30 minutes |Research & Documentation|
+
+## Week #2 (08/03/2022 - 14/03/2022):
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
