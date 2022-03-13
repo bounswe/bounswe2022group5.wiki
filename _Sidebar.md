@@ -26,3 +26,6 @@
 - [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
 - [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
 - [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
+
+### 📌 Project
+- [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
