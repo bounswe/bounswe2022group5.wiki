@@ -27,7 +27,25 @@ To give an idea of what an ontology is, a small example of a medical ontology is
 
 ## Telegram’s Chatbot API:
 
+<i>First of all, what is a chatbot?<i/>
+
+A chatbot is a type of software that can help customers by automating conversations and interacting with them through messaging platforms. Chatbots are used in dialog systems for various purposes including customer service, request routing, or information gathering. Most chatbots are accessed online via website popups or through virtual assistants.
+ 
+
+<i>So, what are the advantages and disadvantages of chatbots?<i/>
+
+Advantages:
+- Chatbots help you get to know the customers. They figure out what the customer needs and what their questions are. Thus, action can be taken.
+- Chatbots offer customer service at any given time, 7/24. The customer can find answers to their questions in just a matter of time with the help of chatbots without a need for waiting.
+- Chatbots optimize the costs and the time spent. From the perspective of the customer, they spent less time for solutions while seeking through the internet since they can get answers instantly. From the perspective of the company, they spent less money on live-support since one bot can be cheaper than several human supporters.
+
+Disadvantages:
+- Chatbots are not human agents. Since they have a limited understanding of queries, they may suffocate at some point. The problem can be solved with an improved AI.
+- Chatbots need regular revision, maintenance, and optimization just like any other software. When you think of their knowledge base should grow with every new customer, maintenance becomes a priority.
+
 ...
+
+Resources: [Chatbot Wikipedia](https://en.wikipedia.org/wiki/Chatbot), [Aivo](https://www.aivo.co/blog/advantages-and-disadvantages-of-chatbots), [Telegram](https://core.telegram.org/bots/api)
 
 
 
