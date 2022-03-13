@@ -8,6 +8,8 @@ In the digital context, it is the act of creating associations between distinct 
 
 To standardize the use and the structure of these web annotations, World Wide Web Consortium (W3C) which is the main international standards organization for the World Wide Web, announced the W3C Web Annotation Data Model on February 23rd, 2017.
 
+The Web Annotation Data Model specification describes a structured model and format to enable annotations to be shared and reused across different hardware and software platforms. The specification provides a specific JSON format for ease of creation and consumption of annotations based on the conceptual model that accommodates many different use cases. 
+
 <img width="450" alt="Structure of W3C Web Annotation Data Model" src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Web-anno-intro.png?20200406130409" title="W3C Web Annotation Data Model"> 
 
 #### References
@@ -16,6 +18,7 @@ To standardize the use and the structure of these web annotations, World Wide We
 - https://en.wikipedia.org/wiki/World_Wide_Web_Consortium
 - https://web.hypothes.is/blog/annotation-is-now-a-web-standard/
 - https://commons.wikimedia.org/wiki/File:Web-anno-intro.png
+- https://web.hypothes.is/blog/annotation-is-now-a-web-standard/ 
 
 ### Telegram’s Chatbot API:
 
