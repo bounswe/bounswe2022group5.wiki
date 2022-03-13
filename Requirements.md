@@ -10,12 +10,12 @@
         * Users shall verify their identity.
         * Users shall have a private nickname which is their real name.
         * Users shall have a public nickname so that they can choose to hide their identity from other users.
-        * Users shall have their age registered to the system.
-        * Users shall have their previous medical conditions registered to the system.
+        * Users shall register their age to the system.
+        * Users shall register their previous medical conditions to the system.
         * 
     * 1.1.1.2 Sign-in
-        * 
-        * 
+        * a
+        * a
 * 1.1.2
 
 ### 1.2 System Requirements
