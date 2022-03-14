@@ -7,8 +7,8 @@
 ## 1.1 User Requirements
 ### 1.1.1 User Profile
 #### 1.1.1.1 Sign-up
-* Users shall verify their identity.
-* Users shall have a private nickname which is their real name.
+* 1.1.1.1.1 Users shall verify their identity.
+* 1.1.1.1.2 Users shall have a private nickname which is their real name.
 * Users shall have a public nickname so that they can choose to hide their identity from other users.
 * Users shall have a password for signing in.
 * Users shall register their phone number to the system.
