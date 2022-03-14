@@ -25,20 +25,32 @@
 ### 1.1.2 Social Interactions
 #### 1.1.2.1 Forums
 * Users shall be able to communicate via forums.
-#### 1.1.2.2 Chatting
+#### 1.1.2.2 Messaging systems
 * Users shall be able to communicate via chatting.
 #### 1.1.2.3 Chat Bot
 * Users shall be able to 
+### 1.1.3 Notifications
+* 1.1.3.1
+
 
 ## 1.2 System Requirements
-### 1.2.1 Interface
+### 1.2.1 Interface Requirements
 - 1.2.1.1
-### 1.2.2 Search
+### 1.2.2 Search Requirements
 - 1.2.2.1 Textual, advanced, semantic searches.
+### 1.2.3 Database Requirements of Ontologies
+#### 1.2.3.1 Listing
+- 1.2.3.1.1
+#### 1.2.3.2 Sorting
+- 1.2.3.2.1
+#### 1.2.3.3 Retrieving Data
+- 1.2.3.3.1
+### 1.2.4 Admin Requirements
+- 1.2.4.1 
 
 # 2. Non-Functional Requirements
 
-## 2.1 Availability and Accessibility
+## 2.1 Availability
 - 2.1.1 
 - 2.1.2
 
@@ -52,8 +64,11 @@
 ## 2.4 Performance
 - 2.4.1
 
-## 2.5 Annotations and Standards
+## 2.5 Accessibility
 - 2.5.1
+
+## 2.6 Annotations and Standards
+- 2.6.1
 
 
 ***
