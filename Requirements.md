@@ -51,7 +51,7 @@
 ## 2.4 Performance
 - 2.4.1
 
-## 2.5 GDPR and Standards
+## 2.5 Annotations and Standards
 - 2.5.1
 
 
