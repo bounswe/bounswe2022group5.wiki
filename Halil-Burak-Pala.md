@@ -25,7 +25,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
 |1|Started (but not finished) watching and reading some tutorials about Git and Markdown markup language.|1.5 hours|Research|
-|2|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2).|2.5 hours|Communication|
+|2|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2).|2.5 hours|Communication|
 |3|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/3) for creating our communication plan page and assigned it to myself.|10 minutes|Documentation|
 |4|Created and edited the wiki page for our group's communication plan.|20 minutes|Documentation|
 |5|Created and edited the wiki page for myself.|30 minutes|Documentation|
