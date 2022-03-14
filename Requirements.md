@@ -6,7 +6,7 @@
 
 ## 1.1 User Requirements
 
-### **1.1.1 User Profile**
+### 1.1.1 User Profile
     <details>
     <summary> 1.1.1.1 Sign-up</summary>
 
