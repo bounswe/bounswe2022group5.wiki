@@ -18,21 +18,41 @@
 #### 1.1.1.2 Sign-in
 * Users shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
 * Users shall be able to sign-in if they forget their password if they can verify their identity and they shall choose a new password.
-### 1.1.2
+#### 1.1.1.3 Profile Pages
+* Every user shall have a profile page
+
+### 1.1.2 Social Interactions
+#### 1.1.2.1 Forums
+* Users shall be able to communicate via forums.
+#### 1.1.2.2 Chatting
+* Users shall be able to communicate via chatting.
+#### 1.1.2.3 Chat Bot
+* Users shall be able to 
 
 ## 1.2 System Requirements
-- 1.2.1
-- 1.2.2
+### 1.2.1 Interface
+- 1.2.1.1
+### 1.2.2 Search
+- 1.2.2.1 Textual, advanced, semantic searches.
 
 # 2. Non-Functional Requirements
 
-## 2.1 Availability
-- 2.1.1
+## 2.1 Availability and Accessibility
+- 2.1.1 
 - 2.1.2
 
 ## 2.2 Security
 - 2.2.1
 - 2.2.2
 
-## 2.3 
+## 2.3 Privacy
+- 2.3.1
+
+## 2.4 Performance
+- 2.4.1
+
+## 2.5 GDPR and Standards
+- 2.5.1
+
+
 ***
