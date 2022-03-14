@@ -36,7 +36,7 @@ Here is a photo of me 😊
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1). Discussed the project description. For elicitation of requirements, decided to make researches in order to understand what we need to implement more clearly as a team. |80 minutes  |Meeting|
+|1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1). Discussed the project description. For elicitation of requirements, decided to make researches in order to understand what we need to implement more clearly as a team. |80 minutes  |Meeting, Discussion|
 |2|Opened the [issue #22](https://github.com/bounswe/bounswe2022group5/issues/22) and self-assigned it. Made a research about ontologies and medical ontologies to have an idea about the implementation of our project before discussing the requirements in more detail. Added the gathered information to our project related research items [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project).  | 1 hour |Research, Documentation|
 |3| Reviewed the [issue #21](https://github.com/bounswe/bounswe2022group5/issues/21). | 5 minutes  |Review|
 |4|Updated my personal wiki page adding weekly effort table.  |15 minutes |Documentation|
