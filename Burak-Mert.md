@@ -24,7 +24,17 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
 | 1 | Found useful resources about Git, Github and studied them. | 1.5 hour | Research |
-| 2 | Prepared a personal wiki page for our repository | 45 minutes | Documentation | 
+| 2 | Prepared a personal wiki page for our repository. | 45 minutes | Documentation | 
 | 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in wiki. | 1 hour | Research |
 | 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to another group member and me. | 30 minutes | Communication |
-| 5 | Participated group meetings and got to know each other | 3 hours | Communication |
+| 5 | Participated group meetings and got to know each other. | 3 hours | Communication |
+
+## Week2 (08/03/2022 - 14/03/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1), discussing about Requirements Elicitacion page and deciding on questions we will ask to the assistant about Requirements. | 2 hour | Communication |
+| 2 | Opening an [issue](https://github.com/bounswe/bounswe2022group5/issues/20) and self-assinging it for creating a new [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project) to gather research items related Project description. | 30 minutes | Documentation | 
+| 3 | Reviewing issues [#19](https://github.com/bounswe/bounswe2022group5/issues/19) and [#25](https://github.com/bounswe/bounswe2022group5/issues/25) | 15 minutes | Review |
+| 4 | Participating [Meeting2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2), discussing about Requirements page sub-sections, user types in the application and distribution of sub-sections to the members. | 2 hour | Communication |
+| 5 | Filling weekly effort table for second week. | 20 minutes | Documentation |
