@@ -26,7 +26,7 @@ A collective of ontology developers that are committed to collaboration and adhe
 <img width="800" alt="DBPedia" src="http://hangingtogether.org/wp-content/uploads/2014/08/LOD_Cloud_Diagram_as_of_September_2011-wikimedia.org_.png">
 
 - DBpedia (from "DB" for "database") is a project aiming to extract structured content from the information created in the Wikipedia project. This structured information is made available on the World Wide Web. [DBpedia](https://www.dbpedia.org/resources/ontology/) allows users to semantically query relationships and properties of Wikipedia resources, including links to other related datasets.
-- In 2008,Tim Berners-Lee described DBpedia as one of the most famous parts of the decentralized [LinkedData[(https://en.wikipedia.org/wiki/Linked_data) effort.
+- In 2008,Tim Berners-Lee described DBpedia as one of the most famous parts of the decentralized [LinkedData](https://en.wikipedia.org/wiki/Linked_data) effort.
 - The 2016-04 release of the DBpedia data set describes 6.0 million entities, out of which 5.2 million are classified in a consistent ontology, including 1.5M persons, 810k places, 135k music albums, 106k films, 20k video games, 275k organizations, 301k species and 5k diseases. DBpedia uses the [Resource Description Framework (RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) to represent extracted information and consists of 9.5 billion RDF triples, of which 1.3 billion were extracted from the English edition of Wikipedia and 5.0 billion from other language editions.
 
 
