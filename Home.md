@@ -1,13 +1,11 @@
 # Home
-
 Welcome to the bounswe2022group5 wiki!
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74511892/157113588-fecfa08e-a17d-421c-8951-c7c0a9f04543.png">
+<p>
+  <img src="https://user-images.githubusercontent.com/74511892/157113588-fecfa08e-a17d-421c-8951-c7c0a9f04543.png" width="650">
 </p>
 
-### We are 12 young and excited group of software engineers eager to work on this project!
-
+## About
+We are 12 young and excited group of software engineers eager to work on this project! As a group, our aim is to complete the project by communicating, using teamwork and having fun using the github environment. We hope you have fun checking out this GitHub repository as well.
 ## Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
 * [Baver Bengin Beştaş](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F)
@@ -21,8 +19,14 @@ Welcome to the bounswe2022group5 wiki!
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
 * [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)
 * [Buse Tolunay](https://github.com/bounswe/bounswe2022group5/wiki/Buse-Tolunay)
-### Meeting Notes
+## Communication Plan
+You can find more details about [our communication plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page).
+## Meeting Notes
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)
 - [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
 - [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
+## Research
+- [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
+- [Git and GitHub](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
+- [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
