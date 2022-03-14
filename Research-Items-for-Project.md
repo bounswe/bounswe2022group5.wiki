@@ -9,16 +9,32 @@ To give an idea of what an ontology is, a small example of a medical ontology is
 
 <img width="450" alt="Medical-ontology-for-the-concept-fever-derived-from-AOD95-medical-coding-scheme" src="https://www.researchgate.net/profile/Selvakumar-Manickam/publication/11745340/figure/fig1/AS:601618751946756@1520448496048/Medical-ontology-for-the-concept-fever-derived-from-AOD95-medical-coding-scheme.png">
 
+- Biomedical Ontologies and Controlled Vocabularies
+[Information about and resources for working with biomedical ontologies and controlled vocabularies](https://guides.lib.umich.edu/ontology/ontologies)
+- **BioSharing.org:**
+A curated, informative and educational resource on inter-related standards, databases, and policies in the life, environmental and biomedical sciences. BioSharing shows the relationships between terminologies and the databases, standards and policies which implement them.
+- **NCBO BioPortal:**
+The National Center for Biomedical Ontologies maintains a comprehensive repository of biomedical ontologies.
+- **The OBO Foundry:**
+A collective of ontology developers that are committed to collaboration and adherence to shared principles. The mission of the OBO Foundry is to develop a family of interoperable ontologies that are both logically well-formed and scientifically accurate.
+- **Where to Publish and Find Ontologies?** 
+- [A Survey of Ontology Libraries](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3293483/)
+: A review of eleven ontology libraries, with guidance for choosing a library for finding or publishing ontologies.
 
 
 - **DBPedia:**
+<img width="800" alt="DBPedia" src="http://hangingtogether.org/wp-content/uploads/2014/08/LOD_Cloud_Diagram_as_of_September_2011-wikimedia.org_.png">
+
+- DBpedia (from "DB" for "database") is a project aiming to extract structured content from the information created in the Wikipedia project. This structured information is made available on the World Wide Web. [DBpedia](https://www.dbpedia.org/resources/ontology/) allows users to semantically query relationships and properties of Wikipedia resources, including links to other related datasets.
+- In 2008,Tim Berners-Lee described DBpedia as one of the most famous parts of the decentralized [LinkedData[(https://en.wikipedia.org/wiki/Linked_data) effort.
+- The 2016-04 release of the DBpedia data set describes 6.0 million entities, out of which 5.2 million are classified in a consistent ontology, including 1.5M persons, 810k places, 135k music albums, 106k films, 20k video games, 275k organizations, 301k species and 5k diseases. DBpedia uses the [Resource Description Framework (RDF)](https://en.wikipedia.org/wiki/Resource_Description_Framework) to represent extracted information and consists of 9.5 billion RDF triples, of which 1.3 billion were extracted from the English edition of Wikipedia and 5.0 billion from other language editions.
 
 
-...
 
-
-**Resources:** [Oxford Living Dictionary]( https://www.oxfordlearnersdictionaries.com/definition/english/ontology?q=ontology), [National Library of Medicine]( https://pubmed.ncbi.nlm.nih.gov/28679876/#:~:text=Ontology%2C%20in%20the%20field%20of,may%20deteriorate%20the%20results'%20quality.) , [ResearchGate]( https://www.researchgate.net/figure/Medical-ontology-for-the-concept-fever-derived-from-AOD95-medical-coding-scheme_fig1_11745340) 
-
+**Resources:** [Oxford Living Dictionary]( https://www.oxfordlearnersdictionaries.com/definition/english/ontology?q=ontology), [National Library of Medicine]( https://pubmed.ncbi.nlm.nih.gov/28679876/#:~:text=Ontology%2C%20in%20the%20field%20of,may%20deteriorate%20the%20results'%20quality.) , [ResearchGate]( https://www.researchgate.net/figure/Medical-ontology-for-the-concept-fever-derived-from-AOD95-medical-coding-scheme_fig1_11745340) ,
+[UNIVERSITY OF MICHIGAN LIBRARY](https://guides.lib.umich.edu/ontology/ontologies),
+[Wikipedia](https://en.wikipedia.org/wiki/DBpedia) ,
+[dbpedia](https://www.dbpedia.org/resources/ontology/)
 
 ## Requirements template and useful tips from previous repositories:
 
