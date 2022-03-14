@@ -38,7 +38,15 @@ A collective of ontology developers that are committed to collaboration and adhe
 
 ## Requirements template and useful tips from previous repositories:
 
-...
+- [2021 Group 10](https://github.com/bounswe/2021SpringGroup10/wiki/Requirements) made a Contents table consisting of anchor text to the parts of the requirements page one might want to see directly. It is a convenience and we might add it to our page as well.
+
+- [2021 Group 9](https://github.com/bounswe/2021SpringGroup9/wiki/Requirements) modified their page to have collapsible sections. [Here](https://gist.github.com/pierrejoubert73/902cc94d79424356a8d20be2b382e1ab) we can learn how to add this functionality to our page if we wanted to add this functionality, too.
+
+- Several groups sorted their Glossary alphabetically.
+
+- Some groups classified their users as "Guest" and "Registered" and wrote their requirements under these sub sections accordingly.
+
+- Requirements are created according to their projects specifically. Some projects have distinct parts that requires a part in the requirements such as Event Requirements in a project that has "Events" in it. I think we could add a **Chatbot Requirements** for our project
 
 
 ## Telegram’s Chatbot API:
