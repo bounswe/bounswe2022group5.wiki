@@ -17,5 +17,6 @@ Hi, I'm Buse Tolunay. I am a junior computer engineering student at Bogazici Uni
 |6|Created my personal wiki page.  |30 minutes |Documentation|
 |7|Attended the 2nd meeting.[Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)  |40 minutes |Meeting|
 |8|Updated my wiki page and added weekly effort table.  |40 minutes |Documentation|
-|8|Attended the 3rd meeting:[Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)  |90 minutes |Meeting|
-|8|Made a research about DBPedia and medical ontologies ;and added the research info to related wikipage.  |60 minutes |Research, Documentation|
+| |Week 2 (08/03/2022 - 14/03/2022)  | ||
+|9|Attended the 3rd meeting:[Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)  |90 minutes |Meeting|
+|10|Made a research about DBPedia and medical ontologies ;and added the research info to related wikipage.  |60 minutes |Research, Documentation|
