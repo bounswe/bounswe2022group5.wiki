@@ -21,6 +21,7 @@
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)  
 - [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
 - [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
+- [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)
 
 ### 🔭 Research
 - [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
