@@ -20,7 +20,8 @@
 * Users shall be able to sign-in if they forget their password if they can verify their identity and they shall choose a new password.
 #### 1.1.1.3 Profile Pages
 * Every user shall have a profile page
-
+#### 1.1.1.4 User Types
+* 1.1.1.4.1
 ### 1.1.2 Social Interactions
 #### 1.1.2.1 Forums
 * Users shall be able to communicate via forums.
