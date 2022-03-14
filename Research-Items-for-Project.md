@@ -63,6 +63,10 @@ Disadvantages:
 
 The Bot API is an HTTP-based interface created for developers who are interested in building chat bot applications. In other words, the Bot is an automated software application that does some tasks repeatedly which runs inside the telegram. Using Bot API allows you to manage HTTP requests. It can be integrated with third party web services. Besides that, Telegram Bots do not require any additional installation, they run on any platform that supports Telegram. The Bots can be created for social interactions, productivity, gaming, e-commerce services. Apart from these, they can also provide customer support on different platforms.
 
+Some useful repositories for Chatbot API
+-For [.NET](https://github.com/TelegramBots/Telegram.Bot)
+-For [Node.js](https://github.com/yagop/node-telegram-bot-api)
+
 Resources: [Chatbot Wikipedia](https://en.wikipedia.org/wiki/Chatbot), [Aivo](https://www.aivo.co/blog/advantages-and-disadvantages-of-chatbots), [Telegram](https://core.telegram.org/bots/api)
 
 
