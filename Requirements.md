@@ -5,7 +5,7 @@
 ## 1. Functional Requirements
 
 ### 1.1 User Requirements
-* 1.1.1 User Profile
+#### 1.1.1 User Profile
     * 1.1.1.1 Sign-up
         * Users shall verify their identity.
         * Users shall have a private nickname which is their real name.
@@ -18,7 +18,7 @@
     * 1.1.1.2 Sign-in
         * Users shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
         * Users shall be able to sign-in if they forget their password if they can verify their identity and they shall choose a new password.
-* 1.1.2
+#### 1.1.2
 
 ### 1.2 System Requirements
 - 1.2.1
