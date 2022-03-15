@@ -29,7 +29,7 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |2|Edited Meeting Notes Template.  |20 minutes |Documentation|
 |3|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1): Took the meeting notes. |2 hours  |Meeting|
 |4|Edited Wiki Home page a little according to the [Issue #21](https://github.com/bounswe/bounswe2022group5/issues/21) and mentioned it in the [comment](https://github.com/bounswe/bounswe2022group5/issues/21#issuecomment-1065924185).  |10 minutes |Documentation|
-|5|Reviewed issues [#20](https://github.com/bounswe/bounswe2022group5/issues/20), [#27](https://github.com/bounswe/bounswe2022group5/issues/27) 30 minutes |Review|
+|5|Reviewed issues [#20](https://github.com/bounswe/bounswe2022group5/issues/20), [#27](https://github.com/bounswe/bounswe2022group5/issues/27)| 30 minutes |Review|
 |6|Opened issues [#24](https://github.com/bounswe/bounswe2022group5/issues/24), [#25](https://github.com/bounswe/bounswe2022group5/issues/25)  |15 minutes |Documentation|
 |7|Have done [research](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories) about Requirements Elicitation and Reqiurements done by past year groups. |3 hours  |Research|
 |8|Created [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) wiki page. Added titles, categorized Functional - Non-Functional, and sub categorized them according to my research and knowledge. |30 minutes |Documentation|
