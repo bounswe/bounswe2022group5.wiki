@@ -28,7 +28,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1).Discussed the project that was assigned to us. Determined the research that should be done for the project.|2 hours|Meeting|
-|2|Searched old repositories to acquire knowledge about how to conduct requirements elicitation. |90 minutes |Research|
+|2|Searched old repositories to acquire knowledge about how to conduct [requirements elicitation](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories). |90 minutes |Research|
 |3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
 |4|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
 
