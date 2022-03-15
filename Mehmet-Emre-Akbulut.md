@@ -23,8 +23,8 @@ Also I am co-founder of two projects which are accepted by the startup incubator
 * [Github](https://github.com/mehmetemreakbulut)
 
 ## Weekly Personal Efforts
-
-### Week #1 (01/03/2022 - 07/03/2022)
+<details>
+<summary>Week #1 (01/03/2022 - 07/03/2022)</summary>
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|General research about Git, Github and applications of them. You can find links I shared in the related [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)  |3 hours  |Research|
@@ -41,3 +41,18 @@ Also I am co-founder of two projects which are accepted by the startup incubator
 Briefly, Some some essential research is done in the first week and as group member I have tried to understand of some key points of our Github repository, issue system, wiki page etc. Also, our communication is very strong now by the help of Discord and Slack (Another private Slack workspace of group 5). I have explored some Git commands that I haven't used. In addition to this, I have analyzed new, useful repositories in the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).
 
 I'm excited for next week 🚀 🚀 
+</details>
+<details>
+<summary>Week #2 (08/03/2022 - 14/03/2022)</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).  |120 minutes  |Meeting|
+|2|[Issue #23](https://github.com/bounswe/bounswe2022group5/issues/23) is created and [Samet Topcuoglu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) assigned me to research about [Telegram’s Chatbot API].(https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api).  |10 minutes  |Documentation|
+|3|Researched chatbots and some general features of them. Also added some repositories with chatbot to [Research Items for Project wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project).|100 minutes |Research|
+|4|I added some research about topics to [Research Items for Project wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project).  |30 minutes |Documentation|
+|5|Reviewed the [issue #19](https://github.com/bounswe/bounswe2022group5/issues/19) and gave positive feedback.It is a helpful issue.  |5 minutes |Comment|
+|6|We reviewed the requirements and their categorization. We assigned certain requirements to group members.  [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)  |60 minutes  |Task|
+|7|As a communicator I have sent an e-mail to TA and created  [issue #30](https://github.com/bounswe/bounswe2022group5/issues/30) for listing the feedback. Answers are listed [here](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1).|20 minutes  |Documentation|
+|8|Updated [Personal Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
