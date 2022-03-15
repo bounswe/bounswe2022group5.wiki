@@ -38,3 +38,9 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 ## Week #2 (08/03/2022 - 14/03/2022):
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
+|1|Attended the first meeting of the week with the group. Which is the [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1). Get the categorization of the requirements task. | 80 minutes | Meeting|
+|2|Opened the [#27 issue](https://github.com/bounswe/bounswe2022group5/issues/27) and assigned myself and Baver Bengin. Divided the requirements into smaller parts and categorized them as privacy, security, interface, search, performance and with many other titles. Additionally, subcategorized the categories with the corresponding enumerations. | 1 hour| Documentation|
+|3|Read the documents which is prepared by my group mates about the unknown concepts and terms in the project. | 30 minutes| Research|
+|4|Reviewed the issues [#23](https://github.com/bounswe/bounswe2022group5/issues/23) and [#20](https://github.com/bounswe/bounswe2022group5/issues/20). | 10 minutes | Review|
+|5|Attended the second meeting of the week. Which is the [Meeting 2.2](). Discussed about how we are going to manage the requirements page and the elicitation phase. Briefly reviewed the answers received by TA. Distributed the tasks of writing project requirements.| 80 minutes |Meeting|
+|6|Updated my personal wiki page and filled the weekly efforts table for the second week. |20 minutes | Documentation|
