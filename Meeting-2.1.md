@@ -54,7 +54,7 @@
 - Emre will make contact with the assistant for the questions about the project description.
 - Preparation to the meeting and progress of our tasks (mainly requirements elicitation) depends on the answer and the timing of the answer coming from the assistant.
 
-## Next Meeting Info
+## [Next Meeting Info](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)
 
 ### Date : 14/03/2022 21:00
 ### Duration: 70 minutes
