@@ -57,5 +57,6 @@ I'm excited for next week 🚀 🚀
 |5|Reviewed the [issue #19](https://github.com/bounswe/bounswe2022group5/issues/19) and gave positive feedback.It is a helpful issue.  |5 minutes |Comment,Review|
 |6|We reviewed the requirements and their categorization. We assigned certain requirements to group members.  [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)  |60 minutes  |Task|
 |7|As a communicator I have sent an e-mail to TA and created  [issue #30](https://github.com/bounswe/bounswe2022group5/issues/30) for listing the feedback. Answers are listed [here](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1).|20 minutes  |Documentation|
-|8|Updated [Personal Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
+|8|Also added new pages to [wiki page](https://github.com/bounswe/bounswe2022group5/wiki) and sidebar. |30 minutes  |Documentation|
+|9|Updated [Personal Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
