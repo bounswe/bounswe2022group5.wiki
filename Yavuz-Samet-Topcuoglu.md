@@ -17,13 +17,28 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 - via [LinkedIn](https://linkedin.com/in/yavuuzsameet)
 
 # Weekly Efforts
-## Week #1 (01/03/2022 - 07/03/2022):
+<details>
+<summary>Week #1 (01/03/2022 - 07/03/2022):</summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Researched Git, GitHub, and their differences.  |90 minutes  |Research|
-|2|Completed [Introduction to Github Tutorial](https://lab.github.com/githubtraining/introduction-to-github). |40 minutes |Practice|
-|3|Created [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).  |20 minutes |Documentation|
-|4|Edited [Git and GitHub Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub) by self-assigning this task as [my first issue](https://github.com/bounswe/bounswe2022group5/issues/17).  |25 minutes |Documentation|
-|5|Found a [nice repository](https://github.com/tensorflow/compression) about data compression and added explanatory information about it to [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) wiki page.  |30 minutes |Research|
-|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
+|1|Attented [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2).  |180 minutes  |Meeting|
+|2|Researched Git, GitHub, and their differences.  |90 minutes  |Research|
+|3|Completed [Introduction to Github Tutorial](https://lab.github.com/githubtraining/introduction-to-github). |40 minutes |Practice|
+|4|Created [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).  |20 minutes |Documentation|
+|5|Edited [Git and GitHub Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub) by self-assigning this task as [my first issue](https://github.com/bounswe/bounswe2022group5/issues/17).  |25 minutes |Documentation|
+|6|Found a [nice repository](https://github.com/tensorflow/compression) about data compression and added explanatory information about it to [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) wiki page.  |30 minutes |Research|
+|7|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
+</details>
+<details>
+<summary>Week #2 (08/03/2022 - 14/03/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).  |160 minutes  |Meeting|
+|2|Created [issue #23](https://github.com/bounswe/bounswe2022group5/issues/23) in order to assign [Mehmet Emre](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) and [myself](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) to research about [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api).  |10 minutes  |Documentation|
+|3|Researched chatbots and their advantages and disadvantages. Researched what are the utilities of Telegram's Chatbot API in particular. |120 minutes |Research|
+|4|Made additions to the [Research Items for Project wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project) according to my research.  |30 minutes |Documentation|
+|5|Reviewed the [issue #24](https://github.com/bounswe/bounswe2022group5/issues/24) and gave negative feedback.  |5 minutes |Comment|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
