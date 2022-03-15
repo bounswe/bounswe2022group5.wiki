@@ -51,7 +51,7 @@ I'm excited for next week 🚀 🚀
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attented [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).  |120 minutes  |Meeting|
-|2|[Issue #23](https://github.com/bounswe/bounswe2022group5/issues/23) is created and [Samet Topcuoglu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) assigned me to research about [Telegram’s Chatbot API].(https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api).  |10 minutes  |Documentation|
+|2|[Issue #23](https://github.com/bounswe/bounswe2022group5/issues/23) is created and [Samet Topcuoglu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) assigned me to research about [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api).  |10 minutes  |Documentation|
 |3|Researched chatbots and some general features of them. Also added some repositories with chatbot to [Research Items for Project wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project).|100 minutes |Research|
 |4|I added some research about topics to [Research Items for Project wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project).  |30 minutes |Documentation|
 |5|Reviewed the [issue #19](https://github.com/bounswe/bounswe2022group5/issues/19) and gave positive feedback.It is a helpful issue.  |5 minutes |Comment,Review|
