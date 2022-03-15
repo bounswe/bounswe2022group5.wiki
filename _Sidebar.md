@@ -24,10 +24,13 @@
 - [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)
 
 ### 🔭 Research
-- [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
-- [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
-- [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
-
+* [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
+* [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
+* [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
+    * [DBPedia and many medical ontologies](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#ontologies-dbpedia-and-many-medical-ontologies)
+    * [Requirements template and useful tips from previous repositories](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories)
+    * [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api)
+    * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)
 ### 📌 Project
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
 
