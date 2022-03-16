@@ -44,7 +44,7 @@
             * Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
             * Doctors shall have the name of the hospitals that they work most recently in their profile pages.
 
-    * 1.1.1.5 ### Settings
+    * ### 1.1.1.5 Settings
       
         * Users shall be able to access settings page from their profile page. 
         * Users shall be able to add/delete/change profile pictures.
