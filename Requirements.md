@@ -1,13 +1,16 @@
 # Glossary
-
-
+- **Comment**: Responses given to a post. 
+- **Discussion thread**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
+- **Forum**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
+- **Post**: Starting content of a discussion thread in which a general user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
+- **Post-owner**: Registered user who creates the post in the forum.
 
 # 1. Functional Requirements
 
 ## 1.1 User Requirements
 
 * ### 1.1.1 User Profile
-    * #### 1.1.1.1 Sign-up
+    * ### 1.1.1.1 Sign-up
         * Users shall verify their identity. 
         * Users shall have a private nickname which is their real name.
         * Users shall have a public and unique nickname so that they can choose to hide their identity from other users.
@@ -56,8 +59,25 @@
 
 
 * ### 1.1.2 Social Interactions
-    * #### 1.1.2.1 Forums
-        * Users shall be able to communicate via forums.
+    * #### 1.1.2.1 Forum
+        * **1.1.2.1.1** General users shall be able to create discussion threads by creating a post in the forum.
+        * **1.1.2.1.2** Registered users shall add a title and body while creating a post.
+        * **1.1.2.1.3** Guest users and doctors shall not be able to create any posts. _(?)_
+        * **1.1.2.1.4** Guest users shall not be able to comment on any posts in the forum.
+        * **1.1.2.1.5** All users shall be able to see discussion threads.
+        * **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
+        * **1.1.2.1.7** Registered users shall be able to add images to their posts and comments.
+        * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
+        * **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
+        * **1.1.2.1.10** Registered users shall be able to add text-annotations to their posts by an URI to any content in the web. _(?)_
+        * **1.1.2.1.11** Registered users shall be able to rate a comment by giving a score out of 5 to it in a discussion thread where a higher rate means higher approval rate. _(?)_
+        * **1.1.2.1.12** Registered users shall be able to report a post or comment to an admin if it contains inappropriate/misleading content.
+        * **1.1.2.1.13** Registered users should be able to edit their posts.
+        * **1.1.2.1.14** Registered users should be able to delete their posts.
+        * **1.1.2.1.15** Registered users should be able to edit their comments.
+        * **1.1.2.1.16** Registered users should be able to delete their comments.
+        * **1.1.2.1.17** Admins should be able to delete any post or comment.
+
     * #### 1.1.2.2 Messaging systems
         * Users shall be able to communicate via chatting.
     * #### 1.1.2.3 Chat Bot
@@ -79,7 +99,23 @@
     * #### 1.2.3.3 Retrieving Data
         * ##### 1.2.3.3.1
 * ### 1.2.4 Admin Requirements
-    * #### 1.2.4.1 
+    * #### 1.2.4.1
+
+* ### 1.2.2 Social Platforms Requirements
+    * #### 1.2.2.1 Forum
+        * **1.2.2.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
+        * **1.2.2.1.2** System shall point out post-owner's comments in a discussion thread.
+        * **1.2.2.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.2.1.4** System should show previous versions of a post if it is edited by a registered user.
+        * **1.2.2.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.2.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
+        * **1.2.2.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
+        * **1.2.2.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+
+
+    * #### 1.2.2.2 Messaging Systems
+
+    * #### 1.2.2.3 Chat Bot
 
 # 2. Non-Functional Requirements
 
