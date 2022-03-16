@@ -30,7 +30,10 @@
 
         * Every user shall have a profile page.
         * Users shall be able to sign-out.
-
+        * Users shall have their user type visible in their profile pages.
+        * Users shall have their nicknames visible in their profile pages.
+        * Users shall have their posts visible in their profiles. 
+        * Users shall be able to see their activity history in their profile pages.
 
     * 1.1.1.4 User Types
 
