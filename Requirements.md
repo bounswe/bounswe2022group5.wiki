@@ -90,12 +90,17 @@
 * ### 1.2.1 Interface Requirements
     * #### 1.2.1.1
 * ### 1.2.2 Search Requirements
-    * #### 1.2.2.1 Textual, advanced, semantic searches.
+    * #### 1.2.2.1 Searching Mechanism
+        * 1.2.2.1.1 System shall provide a searching mechanism that users can use to search.
+        * 1.2.2.1.2 System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
+        * 1.2.2.1.3 System shall provide a searching mechanism by the names of the doctors.
+        * 1.2.2.1.4 System shall provide a searching mechanism by the titles, contributors of the posts in the forum.
+        * 1.2.2.1.5 System shall provide a recent search history for the users.
+    * #### 1.2.2.2 Listing
+        * ##### 1.2.2.3.1
+    * #### 1.2.3.3 Sorting
+        * ##### 1.2.2.3.1
 * ### 1.2.3 Database Requirements of Ontologies
-    * #### 1.2.3.1 Listing
-        * ##### 1.2.3.1.1
-    * #### 1.2.3.2 Sorting
-        * ##### 1.2.3.2.1
     * #### 1.2.3.3 Retrieving Data
         * ##### 1.2.3.3.1
 * ### 1.2.4 Admin Requirements
