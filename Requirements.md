@@ -91,15 +91,28 @@
     * #### 1.2.1.1
 * ### 1.2.2 Search Requirements
     * #### 1.2.2.1 Searching Mechanism
-        * 1.2.2.1.1 System shall provide a searching mechanism that users can use to search.
+        * 1.2.2.1.1 System shall provide a searching mechanism that all users can use to search.
         * 1.2.2.1.2 System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
         * 1.2.2.1.3 System shall provide a searching mechanism by the names of the doctors.
-        * 1.2.2.1.4 System shall provide a searching mechanism by the titles, contributors of the posts in the forum.
-        * 1.2.2.1.5 System shall provide a recent search history for the users.
+        * 1.2.2.1.4 System shall provide a searching mechanism by the usernames.
+        * 1.2.2.1.5 System shall provide a searching mechanism that allows searches among posts with the titles, authors, dates of the posts.
+        * 1.2.2.1.6 System shall provide a recent search history for the users.
+        * 1.2.2.1.7 System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
+        * 1.2.2.1.8 System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
+        * 1.2.2.1.9 System shall provide a searching mechanism by the types of the posts.
+        * 1.2.2.1.10 System shall provide a searching mechanism with a given geolocation and radius.
     * #### 1.2.2.2 Listing
-        * ##### 1.2.2.3.1
+        * 1.2.2.2.1 System shall list illnesses with an option of 10, 20, 50 items per page.
+        * 1.2.2.2.2 System shall list drugs with an option of 10, 20, 50 items per page.
+        * 1.2.2.2.3 System shall list doctors with an option of 10, 20, 50 items per page.
+        * 1.2.2.2.4 System shall list the results of the search with an option of 10, 20, 50 items per page.
     * #### 1.2.3.3 Sorting
-        * ##### 1.2.2.3.1
+        * 1.2.2.3.1 System shall sort illnesses alphabetically.
+        * 1.2.2.3.2 System shall sort drugs alphabetically.
+        * 1.2.2.3.3 System shall sort posts by the number of comments.
+        * 1.2.2.3.4 System shall sort posts by the number of user reviews.
+        * 1.2.2.3.5 System shall sort posts by the date of creation.
+        * 1.2.2.3.6 System shall sort posts alphabetically in ascending or descending order.
 * ### 1.2.3 Database Requirements of Ontologies
     * #### 1.2.3.3 Retrieving Data
         * ##### 1.2.3.3.1
