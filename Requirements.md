@@ -21,12 +21,12 @@
         * Users shall confirm their e-mail addresses via e-mail authentication while registering.
         * Users shall be able to provide a profile picture while registering.
 
-    * 1.1.1.2 Sign-in
+    * ### 1.1.1.2 Sign-in
 
         * Users shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
         * Users shall be able to sign-in if they forget their password if they can verify their identity and they shall choose a new password.
 
-    * 1.1.1.3 Profile Pages
+    * ### 1.1.1.3 Profile Pages
 
         * Every user shall have a profile page.
         * Users shall be able to sign-out.
@@ -35,16 +35,16 @@
         * Users shall have their posts visible in their profiles. 
         * Users shall be able to see their activity history in their profile pages.
 
-    * 1.1.1.4 User Types
+    * ### 1.1.1.4 User Types
 
-        * 1.1.1.4.1 Patient
+        * 1.1.1.4.1 #### Patient
             * _To do_
-        * 1.1.1.4.2 Doctor
+        * 1.1.1.4.2 #### Doctor
             * Doctors shall prove that he/she is a doctor by providing a document while registering.
             * Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
             * Doctors shall have the name of the hospitals that they work most recently in their profile pages.
 
-    * 1.1.1.5 Settings
+    * 1.1.1.5 ### Settings
       
         * Users shall be able to access settings page from their profile page. 
         * Users shall be able to add/delete/change profile pictures.
