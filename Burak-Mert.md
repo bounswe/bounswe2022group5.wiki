@@ -14,7 +14,7 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 # Contact Information
 
  - Mail: burak.mert@boun.edu.tr
- - [Github](https://github.com/burakmert236) 
+ - [Github](https://github.com/burakmert236)(@burakmert236)
  - [LinkedIn](https://www.linkedin.com/in/burak-mert-6780001b3/)
 
 # Weekly Personal Efforts
