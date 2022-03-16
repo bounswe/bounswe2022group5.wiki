@@ -121,6 +121,13 @@
     * #### 1.2.2.2 Messaging Systems
 
     * #### 1.2.2.3 Chat Bot
+        * **1.2.2.3.1** Chatbot shall be able to determine keywords of the complex user messages including several sentences even if sentences are grammatically incorrect.
+        * **1.2.2.3.2** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 3 or less solutions to the users’ questions.
+        * **1.2.2.3.3** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
+        * **1.2.2.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
+        * **1.2.2.3.5** Chatbot shall be able to run for multiple users at the same time.
+        * **1.2.2.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
+
 
 # 2. Non-Functional Requirements
 
