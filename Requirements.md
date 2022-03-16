@@ -37,9 +37,9 @@
 
     * ### 1.1.1.4 User Types
 
-        * 1.1.1.4.1 #### Patient
+        * #### 1.1.1.4.1 Patient
             * _To do_
-        * 1.1.1.4.2 #### Doctor
+        * #### 1.1.1.4.2 Doctor
             * Doctors shall prove that he/she is a doctor by providing a document while registering.
             * Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
             * Doctors shall have the name of the hospitals that they work most recently in their profile pages.
