@@ -64,13 +64,13 @@
 * ### 2.1.2
 
 ## 2.2 Security
-* ### 2.2.1 User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
-* ### 2.2.2 User shall be notified via e-mail if the password entry is unsuccessful three consecutive times.
-* ### 2.2.3 User shall be notified via e-mail if the password is changed.
-* ### 2.2.4 System shall store hashed passwords.
-* ### 2.2.5 System shall use HTTPS protocol.
-* ### 2.2.6 User data shall be processed according to the Law on the Protection of Personal Data (KVKK).
-* ### 2.2.7 System shall have a human verification tool (reCAPTCHA) to prevent bots.
+* 2.2.1 User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
+* 2.2.2 User shall be notified via e-mail if the password entry is unsuccessful three consecutive times.
+* 2.2.3 User shall be notified via e-mail if the password is changed.
+* 2.2.4 System shall store hashed passwords.
+* 2.2.5 System shall use HTTPS protocol.
+* 2.2.6 User data shall be processed according to the Law on the Protection of Personal Data (KVKK).
+* 2.2.7 System shall have a human verification tool (reCAPTCHA) to prevent bots.
 
 ## 2.3 Privacy
 * ### 2.3.1
