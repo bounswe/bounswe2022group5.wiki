@@ -10,12 +10,16 @@
     * #### 1.1.1.1 Sign-up
         * Users shall verify their identity. 
         * Users shall have a private nickname which is their real name.
-        * Users shall have a public nickname so that they can choose to hide their identity from other users.
+        * Users shall have a public and unique nickname so that they can choose to hide their identity from other users.
         * Users shall have a password for signing in.
         * Users shall register their phone number to the system.
-        * Users shall register their e-mail to the system.
+        * Users shall register their unique e-mail to the system.
         * Users shall register their date of birth to the system.
         * Users shall register their previous medical conditions to the system.
+        * Users shall have secure passwords which are longer than 6 characters and contain at least one upper-case, one lower-case one special character and one number.
+        * Users shall select their user-types while registering.
+        * Users shall confirm their e-mail addresses via e-mail authentication while registering.
+        * Users shall be able to provide a profile picture while registering.
 
     * 1.1.1.2 Sign-in
 
