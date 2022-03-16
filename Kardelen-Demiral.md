@@ -16,7 +16,7 @@ Here is a photo of me 😊
 
 - [Linkedin](https://www.linkedin.com/in/kardelen-demiral-891124177/)
 - Mail: kardelen.demiral@boun.edu.tr
-- [github](https://github.com/kardelendemiral)
+- [github](https://github.com/kardelendemiral) (@kardelendemiral)
 
 # Weekly Personal Efforts
 
