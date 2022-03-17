@@ -88,7 +88,17 @@
 
 ## 1.2 System Requirements
 * ### 1.2.1 Interface Requirements
-    * #### 1.2.1.1
+    * #### 1.2.1.1 System shall has a home page.
+    * #### 1.2.1.1 Users shall have a profile page.
+    * #### 1.2.1.1 System shall has a message page.
+    * #### 1.2.1.1 System shall has a notification page.
+    * #### 1.2.1.1 System shall has a login page.
+    * #### 1.2.1.1 System shall has an admin login page.
+    * #### 1.2.1.1 System shall has a mobile page.
+    * #### 1.2.1.1 System shall has a Privacy Policy page.
+    * #### 1.2.1.1 System shall has a FAQ page.
+    * #### 1.2.1.1 System shall has a post page.
+    * #### 1.2.1.1 System shall has a search page.
 * ### 1.2.2 Search Requirements
     * #### 1.2.2.1 Searching Mechanism
         * 1.2.2.1.1 System shall provide a searching mechanism that all users can use to search.
