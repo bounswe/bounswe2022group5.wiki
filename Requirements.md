@@ -189,7 +189,11 @@
 * ### 2.3.1
 
 ## 2.4 Performance
-* ### 2.4.1
+* 2.4.1 The system shall be capable of serving 1000 users per second/at the same time.
+* 2.4.2 The system shall back-up user-expert messages once a month.
+* 2.4.3 The system shall respond to each user in less than 3 seconds.
+* 2.4.4 The system shall block an excessive amount of access requests made in a short amount of time.
+* 2.4.5 The system should work 7/24 with no more than 2% downtime.
 
 ## 2.5 Accessibility
 * ### 2.5.1
