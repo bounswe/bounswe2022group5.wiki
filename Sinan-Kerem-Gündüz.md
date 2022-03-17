@@ -2,7 +2,7 @@
 ## Personal Wiki Page
 ### About Me
 <p align="center">
-<img width="500" src="(https://user-images.githubusercontent.com/74512010/158789784-c06945b8-e4b2-4fb6-84fb-e6af288609fd.jpeg)">
+<img width="750" src="https://user-images.githubusercontent.com/74512010/158789784-c06945b8-e4b2-4fb6-84fb-e6af288609fd.jpeg">
 </p>
 
 
