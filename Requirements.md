@@ -192,7 +192,11 @@
 * 2.2.7 System shall have a human verification tool (reCAPTCHA) to prevent bots.
 
 ## 2.3 Privacy
-* ### 2.3.1
+* 2.3.1 The System shall ensure that it will store personal data in accordance with the General Data Protection Regulation(GDPR) and KVKK.
+* 2.3.2 The system shall always provide clear and accessible information regarding what type of data you collect (both personal data and health data) to users before they install the app.
+* 2.3.3 The system shall inform the user in terms of policy and make sure that the user accepts this policy while registering to the system.
+* 2.3.4 The system shall allow the user to make some information private and leave some public.
+
 
 ## 2.4 Performance
 * 2.4.1 The system shall be capable of serving 1000 users per second/at the same time.
