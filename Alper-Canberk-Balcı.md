@@ -34,3 +34,13 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |7|Have done [research](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories) about Requirements Elicitation and Reqiurements done by past year groups. |3 hours  |Research|
 |8|Created [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) wiki page. Added titles, categorized Functional - Non-Functional, and sub categorized them according to my research and knowledge. |30 minutes |Documentation|
 |9|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2): Took the meeting notes. Created the page and added it to the _Sidebar. |2 hours  |Meeting|
+
+
+### Week 3 (15/03/2022 - 21/03/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened issues [#39](https://github.com/bounswe/bounswe2022group5/issues/39), additional comments. |15 minutes |Documentation|
+|1|Filled in [Non-Functional/Availability requirements section](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#21-availability) as the task in issue [#39](https://github.com/bounswe/bounswe2022group5/issues/39) says. |30 minutes |Documentation|
+|3|Reviewed issues [#33](https://github.com/bounswe/bounswe2022group5/issues/33)|20 minutes |Review|
+|4|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1): Took the meeting notes. Created the page and added it to the _Sidebar. |2.5 hours  |Meeting|
