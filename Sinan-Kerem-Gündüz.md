@@ -1,6 +1,10 @@
 # Sinan Kerem Gündüz
 ## Personal Wiki Page
 ### About Me
+<p align="center">
+<img width="500" src="(https://user-images.githubusercontent.com/74512010/158789784-c06945b8-e4b2-4fb6-84fb-e6af288609fd.jpeg)">
+</p>
+
 
 Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in Bogazici University. Interested in machine learning and web development. Besides these, I like watching movies and seeing theaters, playing football, and solving puzzles.
 Currently I am a student assistant for the [Cmpe230 - System Programming](https://www.cmpe.boun.edu.tr/tr/courses/cmpe230) course.
