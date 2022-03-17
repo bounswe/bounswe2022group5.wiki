@@ -30,7 +30,7 @@
     * ### 1.1.1.2 Sign-in
 
         * **1.1.1.2.1** Users shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-        * **1.1.1.2.2** Users shall be able to sign-in if they forget their password with _forget password_ mechanism.
+        * **1.1.1.2.2** Users shall be able to sign-in if they forget their password with _forgot password_ mechanism.
 
     * ### 1.1.1.3 Profile Pages
 
