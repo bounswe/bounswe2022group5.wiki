@@ -129,21 +129,22 @@
 * ### 1.2.3 Database Requirements of Ontologies
     * #### 1.2.3.3 Retrieving Data
         * ##### 1.2.3.3.1
+
 * ### 1.2.4 Admin Requirements
 
     * **1.2.4.1.** Admins shall be able to log in with their usernames and passwords from the admin login page.
     * **1.2.4.2.** Admins shall be able to see all posts and comments in the system.
     * **1.2.4.3.** Admins shall be able to see posts and comments reported by registered users.
     * **1.2.4.4.** Admins shall be able to remove posts and comments.
-    * **1.2.4.5.** Admins shall be able to see users reported by registrated users.
+    * **1.2.4.5.** Admins shall be able to see users reported by registered users.
     * **1.2.4.5.** Admins shall be able to see profiles of all users.
     * **1.2.4.6.** Admins shall be able to ban registered users permanently (or for a specific time?).
     * **1.2.4.7.** Admins shall be able to see verification requests of doctors
     * **1.2.4.8.** Admins shall be able to verify doctor profiles.
     * **1.2.4.9.** Admins should be able to see their past activity history.
-    * **1.2.4.10.** Admins shall be able to communicate with registered users and doctors via messaging system? 
-    * **1.2.4.11.** Admins should get notifications for reported posts and verification requests of doctors.
-    * **1.2.4.12.** Admins should be able to send notifications to registrated users?
+    * **1.2.4.10.** Admins shall be able to communicate with registered users via messaging system? 
+    * **1.2.4.11.** Admins should get notifications for new reports and verification requests of doctors.
+    * **1.2.4.12.** Admins should be able to send notifications to registered users?
 
 * ### 1.2.2 Social Platforms Requirements
     * #### 1.2.2.1 Forum
