@@ -156,8 +156,9 @@
 # 2. Non-Functional Requirements
 
 ## 2.1 Availability
-* ### 2.1.1 
-* ### 2.1.2
+* 2.1.1 The system shall have a web application/interface, available through web browsers such as Chrome (and support relatively newer versions) & and it shall have a native Android application, available through Android systems(, and support relatively newer versions).
+* 2.1.2 Both interfaces should provide the same features.
+* 2.1.2 The system language shall be English.
 
 ## 2.2 Security
 * 2.2.1 User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
