@@ -84,8 +84,10 @@
     * #### 1.1.2.2 Messaging systems
         * Users shall be able to communicate via chatting.
     * #### 1.1.2.3 Chat Bot
-        * **1.1.2.1.17** Admins should be able to delete any post or comment.
-* **1.1.2.1.17** Admins should be able to delete any post or comment.
+        * **1.1.2.3.1** Registered users shall be able to ask a question to the chatbot at any time.
+        * **1.1.2.3.2** Registered users shall be able to see previous conversations with chatbot.
+        * **1.1.2.3.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
+
 * ### 1.1.3 Notifications
     * **1.1.3.1** The system shall send notifications to the users.
     * **1.1.3.2** Users shall get notification after signed up.
