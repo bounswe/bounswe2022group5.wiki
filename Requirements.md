@@ -191,8 +191,7 @@
 * 2.2.3 User shall be notified via e-mail if the password is changed.
 * 2.2.4 System shall store hashed passwords.
 * 2.2.5 System shall use HTTPS protocol.
-* 2.2.6 User data shall be processed according to the Law on the Protection of Personal Data (KVKK).
-* 2.2.7 System shall have a human verification tool (reCAPTCHA) to prevent bots.
+* 2.2.6 System shall have a human verification tool (reCAPTCHA) to prevent bots.
 
 ## 2.3 Privacy
 * 2.3.1 The System shall ensure that it will store personal data in accordance with the General Data Protection Regulation(GDPR) and KVKK.
