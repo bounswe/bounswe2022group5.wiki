@@ -1,29 +1,35 @@
 # Glossary
+
+_Plese keep alphabetic order while editing._
+
 - **Admin**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 - **Ban**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
 - **Comment**: Responses given to a post. 
 - **Discussion thread**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
+- **Doctor**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
+- **Downvote**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
 - **Forum**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
+- **Guest User**: A user who hasn't registered to the application and does not have an account.
+- **Member**: A registered user who has registered as a member.
+- **Personal Information**: A registered user's location, medical history, weight, height and age informations.
 - **Post**: Starting content of a discussion thread in which a general user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
 - **Post-owner**: Registered user who creates the post in the forum.
-- **User**: A user is someone who uses the application. Users are divided into two sub-categories. These are Registered User and Guest User.
-- **Registered User**: A registered user is a user who has registered to the application and has an account. Registered Users are divided into two sub-categories. These are Doctor and Member.
-- **Doctor**: A doctor is a registered user who has registered as a doctor and has verified that he/she is a doctor.
-- **Member**: A member is a registered user who has registered as a member.
-- **Guest User**: A guest user is a user who hasn't registered to the application and does not have an account.
-- **Personal Information**: A registered user's location, medical history, weight, height and age informations.
-- **Public Personal Information**: Personal information that is visible to all the users in the system.
-- **Protected Personal Information**: Personal information that is only visible to the doctors in the system.
 - **Private Personal Information**: Personal information that is not visible to any user in the system other than the owner of the information.
-
-
+- **Protected Personal Information**: Personal information that is only visible to the doctors in the system.
+- **Public Personal Information**: Personal information that is visible to all the users in the system.
+- **Registered User**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
+- **Upvote**: A feature in the forum where registered users can use when they think a post or a comment contributes to the discussion, or they like or endorse it. 
+- **User**: Someone who uses the application. Users are divided into two sub-categories: _Registered User_ and _Guest User_.
+  
 
 # 1. Functional Requirements
 
 ## 1.1 User Requirements
 
 * ### 1.1.1 User Profile
+
     * ### 1.1.1.1 Sign-up
+
         * **1.1.1.1.1** Users shall select their user-types while registering.
         * **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
         * **1.1.1.1.3** Members shall prove that they are a real person with authentication while registering.
@@ -41,7 +47,6 @@
         * **1.1.1.1.15** Members should be able to select an avatar while registering.
         * **1.1.1.1.16** Users shall be able to make their personal information public/private/protected while rgistering.
        
-
     * ### 1.1.1.2 Sign-in
 
         * **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
@@ -58,8 +63,7 @@
         * **1.1.1.3.6** Registered users shall have their posts visible in their profiles. 
         * **1.1.1.3.7** Registered users shall be able to see their activity history in their profile pages.
         * **1.1.1.3.8** Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
-        * **1.1.1.4.9** Doctors shall have the name of the hospitals that they work most recently in their profile pages.
-           
+        * **1.1.1.4.9** Doctors shall have the name of the hospitals that they work most recently in their profile pages.    
 
     * ### 1.1.1.4 Settings
       
@@ -74,33 +78,38 @@
 
 
 * ### 1.1.2 Social Interactions
-    * #### 1.1.2.1 Forum
-        * **1.1.2.1.1** General users shall be able to create discussion threads by creating a post in the forum.
+
+    * ### 1.1.2.1 Forum
+
+        * **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.
         * **1.1.2.1.2** Registered users shall add a title and body while creating a post.
-        * **1.1.2.1.3** Guest users and doctors shall not be able to create any posts. _(?)_
+        * **1.1.2.1.3** Guest users shall not be able to create any posts. 
         * **1.1.2.1.4** Guest users shall not be able to comment on any posts in the forum.
         * **1.1.2.1.5** All users shall be able to see discussion threads.
         * **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
         * **1.1.2.1.7** Registered users shall be able to add images to their posts and comments.
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
         * **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
-        * **1.1.2.1.10** Registered users shall be able to add text-annotations to their posts by an URI to any content in the web. _(?)_
-        * **1.1.2.1.11** Registered users shall be able to rate a comment by giving a score out of 5 to it in a discussion thread where a higher rate means higher approval rate. _(?)_
-        * **1.1.2.1.12** Registered users shall be able to report a post or comment to an admin if it contains inappropriate/misleading content.
-        * **1.1.2.1.13** Registered users should be able to edit their posts.
-        * **1.1.2.1.14** Registered users should be able to delete their posts.
-        * **1.1.2.1.15** Registered users should be able to edit their comments.
-        * **1.1.2.1.16** Registered users should be able to delete their comments.
-        * **1.1.2.1.17** Admins should be able to delete any post or comment.
+        * **1.1.2.1.10** Users shall be able to filter discussion threads by several tags given by post-owners while creating these dicussion threds.
+        * **1.1.2.1.11** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
+        * **1.1.2.1.12** Registered users shall be able to upvote or downvote a post or a comment.
+        * **1.1.2.1.13** Registered users shall be able to report a post or comment to an admin if it contains inappropriate or misleading content.
+        * **1.1.2.1.14** Registered users should be able to edit their posts.
+        * **1.1.2.1.15** Registered users should be able to delete their posts.
+        * **1.1.2.1.16** Registered users should be able to edit their comments.
+        * **1.1.2.1.17** Registered users should be able to delete their comments.
+        * **1.1.2.1.18** Admins should be able to delete any post or comment.
 
-    * #### 1.1.2.2 Messaging systems
-        * Users shall be able to communicate via chatting.
-    * #### 1.1.2.3 Chat Bot
+    * ### 1.1.2.2 Messaging systems _(?)_
+
+    * ### 1.1.2.3 Chat Bot
+
         * **1.1.2.3.1** Registered users shall be able to ask a question to the chatbot at any time.
         * **1.1.2.3.2** Registered users shall be able to see previous conversations with chatbot.
         * **1.1.2.3.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
 
 * ### 1.1.3 Notifications
+
     * **1.1.3.1** The system shall send notifications to the users.
     * **1.1.3.2** Users shall get notification after signed up.
     * **1.1.3.3** Users shall get notification when their posts have commented.
@@ -111,45 +120,55 @@
     * **1.1.3.8** Users shall modify their notification preferences.
 
 ## 1.2 System Requirements
+
 * ### 1.2.1 Interface Requirements
-    *  1.2.1.1 System shall has a home page.
-    *  1.2.1.2 Users shall have a profile page.
-    *  1.2.1.3 System shall has a message page.
-    *  1.2.1.4 System shall has a notification page.
-    *  1.2.1.5 System shall has a login page.
-    *  1.2.1.6 System shall has an admin login page.
-    *  1.2.1.7 System shall has a mobile page.
-    *  1.2.1.8 System shall has a Privacy Policy page.
-    *  1.2.1.9 System shall has a FAQ page.
-    *  1.2.1.10 System shall has a post page.
-    *  1.2.1.11 System shall has a search page.
+
+    *  **1.2.1.1** System shall has a home page.
+    *  **1.2.1.2** Users shall have a profile page.
+    *  **1.2.1.3** System shall has a message page.
+    *  **1.2.1.4** System shall has a notification page.
+    *  **1.2.1.5** System shall has a login page.
+    *  **1.2.1.6** System shall has an admin login page.
+    *  **1.2.1.7** System shall has a mobile page.
+    *  **1.2.1.8** System shall has a Privacy Policy page.
+    *  **1.2.1.9** System shall has a FAQ page.
+    *  **1.2.1.10** System shall has a post page.
+    *  **1.2.1.11** System shall has a search page.
+
 * ### 1.2.2 Search Requirements
-    * #### 1.2.2.1 Searching Mechanism
-        * 1.2.2.1.1 System shall provide a searching mechanism that all users can use to search.
-        * 1.2.2.1.2 System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
-        * 1.2.2.1.3 System shall provide a searching mechanism by the names of the doctors.
-        * 1.2.2.1.4 System shall provide a searching mechanism by the usernames.
-        * 1.2.2.1.5 System shall provide a searching mechanism that allows searches among posts with the titles, authors, dates of the posts.
-        * 1.2.2.1.6 System shall provide a recent search history for the users.
-        * 1.2.2.1.7 System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
-        * 1.2.2.1.8 System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
-        * 1.2.2.1.9 System shall provide a searching mechanism by the types of the posts.
-        * 1.2.2.1.10 System shall provide a searching mechanism with a given geolocation and radius.
-    * #### 1.2.2.2 Listing
+
+    * ### 1.2.2.1 Searching Mechanism
+
+        * **1.2.2.1.1** System shall provide a searching mechanism that all users can use to search.
+        * **1.2.2.1.2** System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
+        * **1.2.2.1.3** System shall provide a searching mechanism by the names of the doctors.
+        * **1.2.2.1.4** System shall provide a searching mechanism by the usernames.
+        * **1.2.2.1.5** System shall provide a searching mechanism that allows searches among posts with the titles, authors, dates of the posts.
+        * **1.2.2.1.6** System shall provide a recent search history for the users.
+        * **1.2.2.1.7** System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
+        * **1.2.2.1.8** System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
+        * **1.2.2.1.9** System shall provide a searching mechanism by the types of the posts.
+        * **1.2.2.1.10** System shall provide a searching mechanism with a given geolocation and radius.
+
+    * ### 1.2.2.2 Listing _(?)_
+
         * 1.2.2.2.1 System shall list illnesses with an option of 10, 20, 50 items per page.
         * 1.2.2.2.2 System shall list drugs with an option of 10, 20, 50 items per page.
         * 1.2.2.2.3 System shall list doctors with an option of 10, 20, 50 items per page.
         * 1.2.2.2.4 System shall list the results of the search with an option of 10, 20, 50 items per page.
-    * #### 1.2.3.3 Sorting
+
+    * ### 1.2.2.3 Sorting _(?)_
+
         * 1.2.2.3.1 System shall sort illnesses alphabetically.
         * 1.2.2.3.2 System shall sort drugs alphabetically.
         * 1.2.2.3.3 System shall sort posts by the number of comments.
         * 1.2.2.3.4 System shall sort posts by the number of user reviews.
         * 1.2.2.3.5 System shall sort posts by the date of creation.
         * 1.2.2.3.6 System shall sort posts alphabetically in ascending or descending order.
-* ### 1.2.3 Database Requirements of Ontologies
-    * #### 1.2.3.3 Retrieving Data
-        * ##### 1.2.3.3.1
+
+* ### 1.2.3 Database Requirements of Ontologies 
+
+    * ### 1.2.3.3 Retrieving Data
 
 * ### 1.2.4 Admin Requirements
 
@@ -167,63 +186,69 @@
     * **1.2.4.11.** Admins should get notifications for new reports and verification requests of doctors.
     * **1.2.4.12.** Admins should be able to send notifications to registered users?
 
-* ### 1.2.2 Social Platforms Requirements
-    * #### 1.2.2.1 Forum
-        * **1.2.2.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
-        * **1.2.2.1.2** System shall point out post-owner's comments in a discussion thread.
-        * **1.2.2.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.2.1.4** System should show previous versions of a post if it is edited by a registered user.
-        * **1.2.2.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.2.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
-        * **1.2.2.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
-        * **1.2.2.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+* ### 1.2.5 Social Platforms Requirements
 
+    * ### 1.2.5.1 Forum
 
-    * #### 1.2.2.2 Messaging Systems
+        * **1.2.5.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
+        * **1.2.5.1.2** System shall point out post-owner's comments in a discussion thread.
+        * **1.2.5.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.5.1.4** System should show previous versions of a post if it is edited by a registered user.
+        * **1.2.5.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.5.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
+        * **1.2.5.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
+        * **1.2.5.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+        * **1.2.5.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
+        * **1.2.5.1.9** System should show number of downvotes given to a post or a comment in that post or comment.
 
-    * #### 1.2.2.3 Chat Bot
-        * **1.2.2.3.1** Chatbot shall be able to determine keywords of the complex user messages including several sentences even if sentences are grammatically incorrect.
-        * **1.2.2.3.2** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 3 or less solutions to the users’ questions.
-        * **1.2.2.3.3** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
-        * **1.2.2.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
-        * **1.2.2.3.5** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.2.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
+    * ### 1.2.5.2 Messaging Systems _(?)_
+
+    * ### 1.2.5.3 Chat Bot
+
+        * **1.2.5.3.1** Chatbot shall be able to determine keywords of the complex user messages including several sentences even if sentences are grammatically incorrect.
+        * **1.2.5.3.2** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 3 or less solutions to the users’ questions.
+        * **1.2.5.3.3** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
+        * **1.2.5.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
+        * **1.2.5.3.5** Chatbot shall be able to run for multiple users at the same time.
+        * **1.2.5.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
 
 
 # 2. Non-Functional Requirements
 
 ## 2.1 Availability
-* 2.1.1 The system shall have a web application/interface, available through web browsers such as Chrome (and support relatively newer versions) & and it shall have a native Android application, available through Android systems(, and support relatively newer versions).
-* 2.1.2 Both interfaces should provide the same features.
-* 2.1.3 The system language shall be English.
+
+* **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome (and support relatively newer versions) & and it shall have a native Android application, available through Android systems(, and support relatively newer versions).
+* **2.1.2** Both interfaces should provide the same features.
+* **2.1.3** The system language shall be English.
 
 ## 2.2 Security
-* 2.2.1 User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
-* 2.2.2 User shall be notified via e-mail if the password entry is unsuccessful three consecutive times.
-* 2.2.3 User shall be notified via e-mail if the password is changed.
-* 2.2.4 System shall store hashed passwords.
-* 2.2.5 System shall use HTTPS protocol.
-* 2.2.6 System shall have a human verification tool (reCAPTCHA) to prevent bots.
+
+* **2.2.1** User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
+* **2.2.2** User shall be notified via e-mail if the password entry is unsuccessful three consecutive times.
+* **2.2.3** User shall be notified via e-mail if the password is changed.
+* **2.2.4** System shall store hashed passwords.
+* **2.2.5** System shall use HTTPS protocol.
+* **2.2.6** System shall have a human verification tool (reCAPTCHA) to prevent bots.
 
 ## 2.3 Privacy
-* 2.3.1 The System shall ensure that it will store personal data in accordance with the General Data Protection Regulation(GDPR) and KVKK.
-* 2.3.2 The system shall always provide clear and accessible information regarding what type of data you collect (both personal data and health data) to users before they install the app.
-* 2.3.3 The system shall inform the user in terms of policy and make sure that the user accepts this policy while registering to the system.
-* 2.3.4 The system shall allow the user to make some information private and leave some public.
 
+* **2.3.1** The System shall ensure that it will store personal data in accordance with the General Data Protection Regulation(GDPR) and KVKK.
+* **2.3.2** The system shall always provide clear and accessible information regarding what type of data you collect (both personal data and health data) to users before they install the app.
+* **2.3.3** The system shall inform the user in terms of policy and make sure that the user accepts this policy while registering to the system.
+* **2.3.4** The system shall allow the user to make some information private and leave some public.
 
 ## 2.4 Performance
-* 2.4.1 The system shall be capable of serving 1000 users per second/at the same time.
-* 2.4.2 The system shall back-up user-expert messages once a month.
-* 2.4.3 The system shall respond to each user in less than 3 seconds.
-* 2.4.4 The system shall block an excessive amount of access requests made in a short amount of time.
-* 2.4.5 The system should work 7/24 with no more than 2% downtime.
+
+* **2.4.1** The system shall be capable of serving 1000 users per second/at the same time.
+* **2.4.2** The system shall back-up user-expert messages once a month.
+* **2.4.3** The system shall respond to each user in less than 3 seconds.
+* **2.4.4** The system shall block an excessive amount of access requests made in a short amount of time.
+* **2.4.5** The system should work 7/24 with no more than 2% downtime.
 
 ## 2.5 Accessibility
+
 * ### 2.5.1
 
 ## 2.6 Annotations and Standards
+
 * ### 2.6.1
-
-
-***
