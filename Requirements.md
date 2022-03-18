@@ -11,7 +11,7 @@
 - **Doctor**: A doctor is a registered user who has registered as a doctor and has verified that he/she is a doctor.
 - **Member**: A member is a registered user who has registered as a member.
 - **Guest User**: A guest user is a user who hasn't registered to the application and does not have an account.
-- **Personal Information**: A registered user's location, medical history and age informations.
+- **Personal Information**: A registered user's location, medical history, weight, height and age informations.
 - **Public Personal Information**: Personal information that is visible to all the users in the system.
 - **Protected Personal Information**: Personal information that is only visible to the doctors in the system.
 - **Private Personal Information**: Personal information that is not visible to any user in the system other than the owner of the information.
