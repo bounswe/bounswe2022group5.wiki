@@ -199,7 +199,7 @@ _Plese keep alphabetic order while editing._
         * **1.2.5.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
         * **1.2.5.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
         * **1.2.5.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
-        * **1.2.5.1.9** System should show number of downvotes given to a post or a comment in that post or comment.
+        * **1.2.5.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
 
     * ### 1.2.5.2 Messaging Systems _(?)_
 
