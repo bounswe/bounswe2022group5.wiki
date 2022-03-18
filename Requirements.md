@@ -6,6 +6,17 @@
 - **Forum**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
 - **Post**: Starting content of a discussion thread in which a general user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
 - **Post-owner**: Registered user who creates the post in the forum.
+- **User**: A user is someone who uses the application. Users are divided into two sub-categories. These are Registered User and Guest User.
+- **Registered User**: A registered user is a user who has registered to the application and has an account. Registered Users are divided into two sub-categories. These are Doctor and Member.
+- **Doctor**: A doctor is a registered user who has registered as a doctor and has verified that he/she is a doctor.
+- **Member**: A member is a registered user who has registered as a member.
+- **Guest User**: A guest user is a user who hasn't registered to the application and does not have an account.
+- **Personal Information**: A registered user's location, medical history and age informations.
+- **Public Personal Information**: Personal information that is visible to all the users in the system.
+- **Protected Personal Information**: Personal information that is only visible to the doctors in the system.
+- **Private Personal Information**: Personal information that is not visible to any user in the system other than the owner of the information.
+
+
 
 # 1. Functional Requirements
 
@@ -14,51 +25,52 @@
 * ### 1.1.1 User Profile
     * ### 1.1.1.1 Sign-up
         * **1.1.1.1.1** Users shall select their user-types while registering.
-        * **1.1.1.1.2** Users shall verify their doctor identity if they selected doctor as their user-type.
-        * **1.1.1.1.3** Users shall verify they are a patient by proving they are a real person with authentication if they selected patient as their user-type.
-        * **1.1.1.1.4** Users shall have a private username which is their real name.
-        * **1.1.1.1.5** Users shall have a public and unique nickname so that they can choose to hide their identity from other users.
-        * **1.1.1.1.6** Users shall have a secure password which is longer than 6 characters and contains at least one upper-case, one lower-case, one special character and one number.
-        * **1.1.1.1.7** Users shall register their unique phone number to the system.
-        * **1.1.1.1.8** Users shall confirm their phone number via text message authentication while registering.
-        * **1.1.1.1.9** Users shall register their unique e-mail to the system.
-        * **1.1.1.1.10** Users shall confirm their e-mail addresses via e-mail authentication while registering.
-        * **1.1.1.1.11** Users shall register their date of birth to the system.
-        * **1.1.1.1.12** Users shall be able to register their previous medical conditions to the system.
-        * **1.1.1.1.13** Users should be able to provide a profile picture while registering.
+        * **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
+        * **1.1.1.1.3** Members shall prove that they are a real person with authentication while registering.
+        * **1.1.1.1.4** Members shall provide a private username which is their real name.
+        * **1.1.1.1.5** Doctors shall provide a public username which is their real name.
+        * **1.1.1.1.6** Members shall provide a public and unique nickname so that they can choose to hide their identity from other users while registering.
+        * **1.1.1.1.7** Users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
+        * **1.1.1.1.8** Users shall register their unique phone number to the system while registering.
+        * **1.1.1.1.9** Users shall confirm their phone number via text message authentication while registering.
+        * **1.1.1.1.10** Users shall register their unique e-mail to the system while registering.
+        * **1.1.1.1.11** Users shall confirm their e-mail addresses via e-mail authentication while registering.
+        * **1.1.1.1.12** Users shall register their date of birth to the system while registering.
+        * **1.1.1.1.13** Users shall be able to register their medical history to the system while registering.
+        * **1.1.1.1.14** Doctors should be able to provide a profile picture while registering.
+        * **1.1.1.1.15** Members should be able to select an avatar while registering.
+        * **1.1.1.1.16** Users shall be able to make their personal information public/private/protected while rgistering.
+       
 
     * ### 1.1.1.2 Sign-in
 
-        * **1.1.1.2.1** Users shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-        * **1.1.1.2.2** Users shall be able to sign-in if they forget their password with _forgot password_ mechanism.
+        * **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
+        * **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail or phone number and their password.
+        * **1.1.1.2.3** Users shall be able to sign-in if they forgot their password with _forgot password_ mechanism.
 
     * ### 1.1.1.3 Profile Pages
 
-        * **1.1.1.3.1** Every user shall have a profile page.
-        * **1.1.1.3.2** Users shall be able to sign-out.
-        * **1.1.1.3.3** Users shall have their user type visible in their profile pages.
-        * **1.1.1.3.4** Users shall have their nicknames visible in their profile pages.
-        * **1.1.1.3.5** Users shall have their posts visible in their profiles. 
-        * **1.1.1.3.6** Users shall be able to see their activity history in their profile pages.
+        * **1.1.1.3.1** Every registered user shall have a profile page.
+        * **1.1.1.3.2** Registered users shall be able to sign-out.
+        * **1.1.1.3.3** Registered users shall have their user type visible in their profile pages.
+        * **1.1.1.3.4** Members shall have their nicknames visible in their profile pages.
+        * **1.1.1.3.5** Doctors shall have their real names visible in their profile pages.
+        * **1.1.1.3.6** Registered users shall have their posts visible in their profiles. 
+        * **1.1.1.3.7** Registered users shall be able to see their activity history in their profile pages.
+        * **1.1.1.3.8** Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
+        * **1.1.1.4.9** Doctors shall have the name of the hospitals that they work most recently in their profile pages.
+           
 
-    * ### 1.1.1.4 User Types
-
-        * #### 1.1.1.4.1 Patient
-            * **1.1.1.4.1.1** _To do_
-        * #### 1.1.1.4.2 Doctor
-            * **1.1.1.4.2.1** Doctors shall prove that he/she is a doctor by providing a document while registering.
-            * **1.1.1.4.2.2** Doctors shall have stethoscope icons in their profiles showing that their accounts are verified.
-            * **1.1.1.4.2.3** Doctors shall have the name of the hospitals that they work most recently in their profile pages.
-
-    * ### 1.1.1.5 Settings
+    * ### 1.1.1.4 Settings
       
-        * **1.1.1.5.1** Users shall be able to access settings page from their profile page. 
-        * **1.1.1.5.2** Users shall be able to add/delete/change profile pictures.
-        * **1.1.1.5.3** Users shall be able to modify their personal information. 
-        * **1.1.1.5.4** Users shall be able to modify their nicknames to other valid nicknames.
-        * **1.1.1.5.5** Users shall be able to make their personal information, previous medical conditions and location public/private.
-        * **1.1.1.5.6** Users shall be able to delete their accounts.
-        * **1.1.1.5.7** Users shall be able to modify their passwords confirming their old passwords.
+        * **1.1.1.4.1** Registered users shall be able to access settings page from their profile page. 
+        * **1.1.1.4.2** Doctors shall be able to add/delete/change profile pictures.
+        * **1.1.1.4.2** Members shall be able to add/delete/change avatars.
+        * **1.1.1.4.3** Registered users shall be able to modify their personal information. 
+        * **1.1.1.4.4** Members shall be able to modify their nicknames to other valid nicknames.
+        * **1.1.1.4.5** Registered users shall be able to make their personal information public/private/protected.
+        * **1.1.1.4.6** Registered users be able to delete their accounts.
+        * **1.1.1.4.7** Registered users be able to modify their passwords confirming their old passwords.
 
 
 * ### 1.1.2 Social Interactions
