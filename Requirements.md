@@ -3,6 +3,7 @@
 _Plese keep alphabetic order while editing._
 
 - **Admin**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
+- **Article**: Wiki contents in which doctors give information about medical-related subjects. Articles may be about ilnneses, drugs, therapeutic approaches etc.
 - **Ban**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
 - **Chatbot** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
 - **Comment**: Responses given to a post. 
@@ -21,6 +22,7 @@ _Plese keep alphabetic order while editing._
 - **Registered User**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
 - **Upvote**: A feature in the forum where registered users can use when they think a post or a comment contributes to the discussion, or they like or endorse it. 
 - **User**: Someone who uses the application. Users are divided into two sub-categories: _Registered User_ and _Guest User_.
+- **Wiki**: A platform in the project where doctors can write articles about any medical subject.
   
 
 # 1. Functional Requirements
@@ -108,6 +110,18 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.3.1** Registered users shall be able to ask a question to the chatbot at any time.
         * **1.1.2.3.2** Registered users shall be able to see previous conversations with chatbot.
         * **1.1.2.3.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
+
+     * ### 1.1.2.4 Wiki
+        
+        * **1.1.2.4.1** Doctors shall be able to create articles in Wiki.
+        * **1.1.2.4.2** Unregistered users and members shall not be able to create articles in Wiki.
+        * **1.1.2.4.3** Doctors shall add a title to their articles.
+        * **1.1.2.4.4** Doctors shall be able to edit articles they created.
+        * **1.1.2.4.5** Doctors shall be able to delete articles they created.
+        * **1.1.2.4.6** Users shall be able to read articles.
+        * **1.1.2.4.7** Doctors shall add tags that describes which medical major the article they are creating is about while creating articles.
+        * **1.1.2.4.8** Users shall be able to filter articles by tags which describes which medical major the article is about.
+        * **1.1.2.4.9** Users shall be able to do semantic search in Wiki.
 
 * ### 1.1.3 Notifications
 
