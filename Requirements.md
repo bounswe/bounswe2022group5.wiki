@@ -121,96 +121,82 @@ _Plese keep alphabetic order while editing._
 
 ## 1.2 System Requirements
 
-* ### 1.2.1 Interface Requirements
+* ### 1.2.1 Search Requirements
 
-    *  **1.2.1.1** System shall has a home page.
-    *  **1.2.1.2** Users shall have a profile page.
-    *  **1.2.1.3** System shall has a message page.
-    *  **1.2.1.4** System shall has a notification page.
-    *  **1.2.1.5** System shall has a login page.
-    *  **1.2.1.6** System shall has an admin login page.
-    *  **1.2.1.7** System shall has a mobile page.
-    *  **1.2.1.8** System shall has a Privacy Policy page.
-    *  **1.2.1.9** System shall has a FAQ page.
-    *  **1.2.1.10** System shall has a post page.
-    *  **1.2.1.11** System shall has a search page.
+    * ### 1.2.1.1 Searching Mechanism
 
-* ### 1.2.2 Search Requirements
+        * **1.2.1.1.1** System shall provide a searching mechanism that all users can use to search.
+        * **1.2.1.1.2** System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
+        * **1.2.1.1.3** System shall provide a searching mechanism by the names of the doctors.
+        * **1.2.1.1.4** System shall provide a searching mechanism by the usernames.
+        * **1.2.1.1.5** System shall provide a searching mechanism that allows searches among posts with the titles, authors, dates of the posts.
+        * **1.2.1.1.6** System shall provide a recent search history for the users.
+        * **1.2.1.1.7** System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
+        * **1.2.1.1.8** System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
+        * **1.2.1.1.9** System shall provide a searching mechanism by the types of the posts.
+        * **1.2.1.1.10** System shall provide a searching mechanism with a given geolocation and radius.
 
-    * ### 1.2.2.1 Searching Mechanism
+    * ### 1.2.1.2 Listing _(?)_
 
-        * **1.2.2.1.1** System shall provide a searching mechanism that all users can use to search.
-        * **1.2.2.1.2** System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
-        * **1.2.2.1.3** System shall provide a searching mechanism by the names of the doctors.
-        * **1.2.2.1.4** System shall provide a searching mechanism by the usernames.
-        * **1.2.2.1.5** System shall provide a searching mechanism that allows searches among posts with the titles, authors, dates of the posts.
-        * **1.2.2.1.6** System shall provide a recent search history for the users.
-        * **1.2.2.1.7** System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
-        * **1.2.2.1.8** System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
-        * **1.2.2.1.9** System shall provide a searching mechanism by the types of the posts.
-        * **1.2.2.1.10** System shall provide a searching mechanism with a given geolocation and radius.
+        * 1.2.1.2.1 System shall list illnesses with an option of 10, 20, 50 items per page.
+        * 1.2.1.2.2 System shall list drugs with an option of 10, 20, 50 items per page.
+        * 1.2.1.2.3 System shall list doctors with an option of 10, 20, 50 items per page.
+        * 1.2.1.2.4 System shall list the results of the search with an option of 10, 20, 50 items per page.
 
-    * ### 1.2.2.2 Listing _(?)_
+    * ### 1.2.1.3 Sorting _(?)_
 
-        * 1.2.2.2.1 System shall list illnesses with an option of 10, 20, 50 items per page.
-        * 1.2.2.2.2 System shall list drugs with an option of 10, 20, 50 items per page.
-        * 1.2.2.2.3 System shall list doctors with an option of 10, 20, 50 items per page.
-        * 1.2.2.2.4 System shall list the results of the search with an option of 10, 20, 50 items per page.
+        * 1.2.1.3.1 System shall sort illnesses alphabetically.
+        * 1.2.1.3.2 System shall sort drugs alphabetically.
+        * 1.2.1.3.3 System shall sort posts by the number of comments.
+        * 1.2.1.3.4 System shall sort posts by the number of user reviews.
+        * 1.2.1.3.5 System shall sort posts by the date of creation.
+        * 1.2.1.3.6 System shall sort posts alphabetically in ascending or descending order.
 
-    * ### 1.2.2.3 Sorting _(?)_
+* ### 1.2.2 Database Requirements of Ontologies 
 
-        * 1.2.2.3.1 System shall sort illnesses alphabetically.
-        * 1.2.2.3.2 System shall sort drugs alphabetically.
-        * 1.2.2.3.3 System shall sort posts by the number of comments.
-        * 1.2.2.3.4 System shall sort posts by the number of user reviews.
-        * 1.2.2.3.5 System shall sort posts by the date of creation.
-        * 1.2.2.3.6 System shall sort posts alphabetically in ascending or descending order.
+    * ### 1.2.2.3 Retrieving Data
 
-* ### 1.2.3 Database Requirements of Ontologies 
+* ### 1.2.3 Admin Requirements
 
-    * ### 1.2.3.3 Retrieving Data
+    * **1.2.3.1.** Admins shall be able to log in with their usernames and passwords from the admin login page.
+    * **1.2.3.2.** Admins shall be able to see all posts and comments in the system.
+    * **1.2.3.3.** Admins shall be able to see posts and comments reported by registered users.
+    * **1.2.3.4.** Admins shall be able to remove posts and comments.
+    * **1.2.3.5.** Admins shall be able to see users reported by registered users.
+    * **1.2.3.5.** Admins shall be able to see profiles of all users.
+    * **1.2.3.6.** Admins shall be able to ban registered users permanently (or for a specific time?).
+    * **1.2.3.7.** Admins shall be able to see verification requests of doctors
+    * **1.2.3.8.** Admins shall be able to verify doctor profiles.
+    * **1.2.3.9.** Admins should be able to see their past activity history.
+    * **1.2.3.10.** Admins shall be able to communicate with registered users via messaging system? 
+    * **1.2.3.11.** Admins should get notifications for new reports and verification requests of doctors.
+    * **1.2.3.12.** Admins should be able to send notifications to registered users?
 
-* ### 1.2.4 Admin Requirements
+* ### 1.2.4 Social Platforms Requirements
 
-    * **1.2.4.1.** Admins shall be able to log in with their usernames and passwords from the admin login page.
-    * **1.2.4.2.** Admins shall be able to see all posts and comments in the system.
-    * **1.2.4.3.** Admins shall be able to see posts and comments reported by registered users.
-    * **1.2.4.4.** Admins shall be able to remove posts and comments.
-    * **1.2.4.5.** Admins shall be able to see users reported by registered users.
-    * **1.2.4.5.** Admins shall be able to see profiles of all users.
-    * **1.2.4.6.** Admins shall be able to ban registered users permanently (or for a specific time?).
-    * **1.2.4.7.** Admins shall be able to see verification requests of doctors
-    * **1.2.4.8.** Admins shall be able to verify doctor profiles.
-    * **1.2.4.9.** Admins should be able to see their past activity history.
-    * **1.2.4.10.** Admins shall be able to communicate with registered users via messaging system? 
-    * **1.2.4.11.** Admins should get notifications for new reports and verification requests of doctors.
-    * **1.2.4.12.** Admins should be able to send notifications to registered users?
+    * ### 1.2.4.1 Forum
 
-* ### 1.2.5 Social Platforms Requirements
+        * **1.2.4.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
+        * **1.2.4.1.2** System shall point out post-owner's comments in a discussion thread.
+        * **1.2.4.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.4.1.4** System should show previous versions of a post if it is edited by a registered user.
+        * **1.2.4.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.4.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
+        * **1.2.4.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
+        * **1.2.4.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+        * **1.2.4.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
+        * **1.2.4.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
 
-    * ### 1.2.5.1 Forum
+    * ### 1.2.4.2 Messaging Systems _(?)_
 
-        * **1.2.5.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
-        * **1.2.5.1.2** System shall point out post-owner's comments in a discussion thread.
-        * **1.2.5.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.5.1.4** System should show previous versions of a post if it is edited by a registered user.
-        * **1.2.5.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.5.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
-        * **1.2.5.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
-        * **1.2.5.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
-        * **1.2.5.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
-        * **1.2.5.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
+    * ### 1.2.4.3 Chat Bot
 
-    * ### 1.2.5.2 Messaging Systems _(?)_
-
-    * ### 1.2.5.3 Chat Bot
-
-        * **1.2.5.3.1** Chatbot shall be able to determine keywords of the complex user messages including several sentences even if sentences are grammatically incorrect.
-        * **1.2.5.3.2** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 3 or less solutions to the users’ questions.
-        * **1.2.5.3.3** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
-        * **1.2.5.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
-        * **1.2.5.3.5** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.5.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
+        * **1.2.4.3.1** Chatbot shall be able to determine keywords of the complex user messages including several sentences even if sentences are grammatically incorrect.
+        * **1.2.4.3.2** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 3 or less solutions to the users’ questions.
+        * **1.2.4.3.3** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
+        * **1.2.4.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
+        * **1.2.4.3.5** Chatbot shall be able to run for multiple users at the same time.
+        * **1.2.4.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
 
 
 # 2. Non-Functional Requirements
