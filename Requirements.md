@@ -4,6 +4,7 @@ _Plese keep alphabetic order while editing._
 
 - **Admin**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 - **Ban**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
+- **Chatbot** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
 - **Comment**: Responses given to a post. 
 - **Discussion thread**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
 - **Doctor**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
