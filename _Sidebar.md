@@ -35,6 +35,7 @@
 ### 📌 Project
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
 - [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-%232)
 
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
