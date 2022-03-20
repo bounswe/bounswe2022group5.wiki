@@ -45,7 +45,7 @@
 
 |#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
 |---|---|---|---|---|---|
-|1|Scenarios HW: Patient opening a post scenario. |Alper Canberk Balcı, Burak Mert, Kardelen Demiral, Oğuzhan Demirel|Mehmet Emre Akbulut, Yavuz Samet Topçuoğlu, Sinan Kerem Gündüz, Halil Burak Pala|21.03.2022 - 20:00|21.03.2022 - 18:00|
+|1|Scenarios HW: Patient creating a post scenario. |Alper Canberk Balcı, Burak Mert, Kardelen Demiral, Oğuzhan Demirel|Mehmet Emre Akbulut, Yavuz Samet Topçuoğlu, Sinan Kerem Gündüz, Halil Burak Pala|21.03.2022 - 20:00|21.03.2022 - 18:00|
 |2|Scenarios HW: Doctor opening a post and commenting scenario. |Mehmet Emre Akbulut, Yavuz Samet Topçuoğlu, Sinan Kerem Gündüz, Halil Burak Pala|Baver Bengin Beştaş, Buse Tolunay, Mehmet Akif, Oğuzhan Şenol|21.03.2022 - 20:00|21.03.2022 - 18:00|
 |3|Scenarios HW: Patient opening a wiki/encyclopedia article and rate the page. |Baver Bengin Beştaş, Buse Tolunay, Mehmet Akif, Oğuzhan Şenol|Alper Canberk Balcı, Burak Mert, Kardelen Demiral, Oğuzhan Demirel|21.03.2022 - 20:00|21.03.2022 - 18:00|
 |4|Requirements: Non-Functional, Accessibility |Alper Canberk Balcı|Halil Burak Pala|21.03.2022 - 20:00|21.03.2022 - 18:00|
