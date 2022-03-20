@@ -1,6 +1,6 @@
 # User Persona
 - Photo:
-![avatar-9dc4092788865830868a39b42c956549](https://user-images.githubusercontent.com/47902320/159157035-ab119765-51d4-410c-9e4f-384e9fb5678c.jpg)
+<img width=200 src="https://user-images.githubusercontent.com/47902320/159157035-ab119765-51d4-410c-9e4f-384e9fb5678c.jpg">
 
 - **Name**: Micheal Typhoon
 - **Age**: 28
