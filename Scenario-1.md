@@ -31,14 +31,14 @@
 # Acceptence Criteria
 - **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
 - **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.  
-- **1.1.2.1.2 **Registered users shall add a title and body while creating a post.
-- **1.1.2.1.5 **All users shall be able to see discussion threads.
-- **1.1.2.1.9 **Registered users shall be able to add tags to their posts and comments.
-- **1.2.1.1.1 **System shall provide a searching mechanism that all users can use to search.
-- **1.2.1.1.2 **System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
-- **1.2.4.1.9 **System shall show number of upvotes given to a post or a comment in that post or comment.
-- **1.2.4.1.10 **System should show number of downvotes given to a post or a comment in that post or comment.
-- **2.1.1 **The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
+- **1.1.2.1.2** Registered users shall add a title and body while creating a post.
+- **1.1.2.1.5** All users shall be able to see discussion threads.
+- **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
+- **1.2.1.1.1** System shall provide a searching mechanism that all users can use to search.
+- **1.2.1.1.2** System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
+- **1.2.4.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
+- **1.2.4.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
+- **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
 
 # Mockups
 (Without mockups for mobile)
