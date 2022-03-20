@@ -224,7 +224,7 @@ _Plese keep alphabetic order while editing._
 
 ## 2.2 Security
 
-* **2.2.1** User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, and one numeric character.
+* **2.2.1** User password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, one special character, and one numeric character.
 * **2.2.2** User shall be notified via e-mail if the password entry is unsuccessful three consecutive times.
 * **2.2.3** User shall be notified via e-mail if the password is changed.
 * **2.2.4** System shall store hashed passwords.
