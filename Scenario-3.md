@@ -1,4 +1,4 @@
-# Scenario
+
 ## User Persona
 - **Photo:**
 <img width=200 src="https://user-images.githubusercontent.com/77230368/159191232-27dcab42-6941-417c-8441-303f152d31c2.jpg">
