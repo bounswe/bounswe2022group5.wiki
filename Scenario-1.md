@@ -6,11 +6,11 @@
 - **Age**: 28
 - **Job**: Security Guard at a Bank
 - **Micheal's Story**: 
-1. He loves playing basketball with his workfriends on the weekends.
-2. He took a bank loan to invest in his side project lately.
-3. He wants to lose weight, lately. Started a calorie deficit diet and exercising more intensely.
-4. He had been playing basketball for 20 minutes and he became dizzy and fainted.
-5. Next day at the work he felt dizzy again and started to see blurry.
+  - He loves playing basketball with his workfriends on the weekends.
+  - He took a bank loan to invest in his side project lately.
+  - He wants to lose weight, lately. Started a calorie deficit diet and exercising more intensely.
+  - He had been playing basketball for 20 minutes and he became dizzy and fainted.
+  - Next day at the work he felt dizzy again and started to see blurry.
 
 # Preconditions
 - Micheal is already a registered user and a member of the site.
