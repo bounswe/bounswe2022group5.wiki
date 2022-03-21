@@ -210,14 +210,14 @@ _Plese keep alphabetic order while editing._
         * **1.2.4.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
 
 
-* # 2. Non-Functional Requirements
+# 2. Non-Functional Requirements
 
-    * ## 2.1 Availability & Accessibility
+    ## 2.1 Availability & Accessibility
 
-        * **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
-        * **2.1.2** Both interfaces shall provide the same features.
-        * **2.1.3** The system language shall be English.
-        * **2.1.4** The System shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
+        **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
+        **2.1.2** Both interfaces shall provide the same features.
+        **2.1.3** The system language shall be English.
+        **2.1.4** The System shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
 
 ## 2.2 Security
 
