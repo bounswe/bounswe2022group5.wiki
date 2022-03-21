@@ -124,15 +124,14 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.4.9** Users shall be able to do semantic search in Wiki.
 
 * ### 1.1.3 Notifications
+    * ### 1.1.3.1 Notifications
 
-    * **1.1.3.1** The system shall send notifications to the users.
-    * **1.1.3.2** Users shall get notification after signed up.
-    * **1.1.3.3** Users shall get notification when their posts have commented.
-    * **1.1.3.4** Users shall get notification when other users comment a post that they commented.
-    * **1.1.3.5** Users shall get notification when other users rate their comments.
-    * **1.1.3.6** Users shall get notification when other users follow them. (?)
-    * **1.1.3.7** Users shall get notification when other users sent messages via chatting.
-    * **1.1.3.8** Users shall modify their notification preferences.
+      * **1.1.3.1.1** The system shall send notifications to the users.
+      * **1.1.3.1.2** Users shall get notification after signed up.
+      * **1.1.3.1.3** Users shall get notification when their posts have commented.
+      * **1.1.3.1.4** Users shall get notification when other users comment a post that they commented.
+      * **1.1.3.1.5** Users shall get notification when other users rate their comments.
+      * **1.1.3.1.6** Users shall modify their notification preferences.
 
 ## 1.2 System Requirements
 
