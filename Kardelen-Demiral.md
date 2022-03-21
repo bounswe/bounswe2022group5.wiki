@@ -44,6 +44,19 @@ Here is a photo of me 😊
 |6|Updated my personal wiki page adding weekly effort table.  |15 minutes |Documentation|
 
 
+## Week #3 (15/03/2022 - 21/03/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1). Discussion about the requirement elicitation phase.| 130 minutes  |Meeting, Discussion|
+|2|Opened the [issue #33](https://github.com/bounswe/bounswe2022group5/issues/33). | 5 minutes | Documentation|
+|3|Looked into the old repositories to see how they wrote the requirements, scenarios and mockups.  | 30 minutes| Research |
+|3|Filled in [Functional/User Requirements section](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1-functional-requirements). Made modifications according to my teammates' feedback.  | 100 minutes| Documentation |
+|4| Reviewed the [issue #34](https://github.com/bounswe/bounswe2022group5/issues/34). | 20 minutes  |Review|
+|5| Had a meeting with 3 of my teammates to create the [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1) as the [issue #44](https://github.com/bounswe/bounswe2022group5/issues/44) says. Discussed about the user persona, preconditions, goals, actions and acceptance criteria for our scenario. Participated the preparation of the images for [Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1#mockups). | 270 minutes  |Meeting, Discussion, Documentation|
+|6|Updated my personal wiki page adding weekly effort table.  |15 minutes |Documentation|
+
+
 
 
 
