@@ -45,3 +45,4 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |3|Reviewed issues [#33](https://github.com/bounswe/bounswe2022group5/issues/33), [#45](https://github.com/bounswe/bounswe2022group5/issues/45) |30 minutes |Review|
 |4|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1): Took the meeting notes. Created the page and added it to the _Sidebar. |2.5 hours  |Meeting|
 |5|Attended a meeting for issue [#44] with the assignees. Discussed ideas for [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1), created the Scenario 1 and Mockups for it with teamwork. Opened the page, filled it except mobile mockups. |5 hours  |Meeting, Documentation|
+|6|Attended [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1): Took the meeting notes. Created the page and added it to the _Sidebar. |1 hour  |Meeting|
