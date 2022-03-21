@@ -48,8 +48,8 @@
 - **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
 - **1.2.4.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
 - **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
-- **1.1.2.1.10** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads.
-- **1.1.2.1.11** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
+- **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads.
+- **1.1.2.1.12** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
 
 
 
