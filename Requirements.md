@@ -48,7 +48,7 @@ _Plese keep alphabetic order while editing._
         * **1.1.1.1.13** Users shall be able to register their medical history to the system while registering.
         * **1.1.1.1.14** Doctors should be able to provide a profile picture while registering.
         * **1.1.1.1.15** Members should be able to select an avatar while registering.
-        * **1.1.1.1.16** Users shall be able to make their personal information public/private/protected while rgistering.
+        * **1.1.1.1.16** Users shall be able to make their personal information public/private/protected while registering.
        
     * ### 1.1.1.2 Sign-in
 
