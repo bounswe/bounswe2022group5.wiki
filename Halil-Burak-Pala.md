@@ -4,12 +4,25 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 
 <img width="450" src="https://user-images.githubusercontent.com/61624884/157100374-40037c23-328b-4054-9d7a-4655339ae3e4.jpg">
 
+
 # Contact Me
 - LinkedIn: [linkedin.com/in/palahb](https://www.linkedin.com/in/palahb/)
 - Github: [github.com/palahb](https://www.github.com/palahb)
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 3 (15/03/2022 - 21/03/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2)|3 hours|Communication|
+|2|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/32) for Forum requirements.|20 minutes|Documentation|
+|3|Wrote [User-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1121-forum) and [System-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1241-forum) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|2.5 hours|Documentation|
+|4|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/42) for Articles requirements.|15 minutes|Documentation|
+|5|Wrote [User-Wiki](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1124-wiki) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|1 hours|Documentation|
+|6|Met two times with my teammates to create [Scenario 2 and related Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-%232). We discussed the scenerio and created mockups together. ([Related issue](https://github.com/bounswe/bounswe2022group5/issues/43))|4 hours|Communication|
+
+
 ## Week 2 (08/03/2022 - 14/03/2022)
 
 | #  | Task | Duration | Type of Work |
