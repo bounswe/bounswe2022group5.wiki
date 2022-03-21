@@ -32,13 +32,13 @@
 
 ## Actions
 * She opens the app or website and clicks the forum page button.
-* Maddy filtered the categories in sidebar and chooses "Dermatology".
+* Maddy filters the categories in sidebar and chooses "Dermatology".
 * Maddy opens a post that has several comments.
 * Maddy reviews other doctor's comment.
 * Maddy clicks on a button to create a comment.
 * Maddy writes her suggestions and gives some external links about the topic.
 * Maddy adds tags to the comment.
-* Madde clicks on submit button.
+* Maddy clicks on submit button.
 
 
 ## Acceptance Criteria
