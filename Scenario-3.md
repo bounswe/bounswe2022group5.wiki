@@ -57,6 +57,6 @@
 ![4](https://user-images.githubusercontent.com/100302192/159302015-3fa7596c-d02c-4147-a384-462e25bcb5a6.png)
 5 - He chooses one of the results for his search on "smoking" and "Thoraric Surgery".
 ![5](https://user-images.githubusercontent.com/100302192/159302076-0ff8e647-19d0-4fa9-a244-77f9875c8c06.png)
-6 - He reads the article and rates it after reading.
-![6](https://user-images.githubusercontent.com/100302192/159302143-78daa25d-aec9-4fdc-a2e6-b53746cc6ba5.png)
+6 - He reads the article and rates it after reading. He closes the app.
+![6](https://user-images.githubusercontent.com/100302192/159347051-78ef8b73-8f20-4d79-b3e2-1719fdebbc9c.png)
 
