@@ -92,16 +92,17 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
         * **1.1.2.1.7** Registered users shall be able to add images to their posts and comments.
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
-        * **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
-        * **1.1.2.1.10** Users shall be able to filter discussion threads by several tags given by post-owners while creating these dicussion threds.
-        * **1.1.2.1.11** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
-        * **1.1.2.1.12** Registered users shall be able to upvote or downvote a post or a comment.
-        * **1.1.2.1.13** Registered users shall be able to report a post or comment to an admin if it contains inappropriate or misleading content.
-        * **1.1.2.1.14** Registered users should be able to edit their posts.
-        * **1.1.2.1.15** Registered users should be able to delete their posts.
-        * **1.1.2.1.16** Registered users should be able to edit their comments.
-        * **1.1.2.1.17** Registered users should be able to delete their comments.
-        * **1.1.2.1.18** Admins should be able to delete any post or comment.
+        * **1.1.2.1.9** Registered users shall be able to add tags to their posts.
+        * **1.1.2.1.10** Doctors shall be able to add or remove tags from an existing post.
+        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these dicussion threds.
+        * **1.1.2.1.12** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
+        * **1.1.2.1.13** Registered users shall be able to upvote or downvote a post or a comment.
+        * **1.1.2.1.14** Registered users shall be able to report a post or comment to an admin if it contains inappropriate or misleading content.
+        * **1.1.2.1.15** Registered users should be able to edit their posts.
+        * **1.1.2.1.16** Registered users should be able to delete their posts.
+        * **1.1.2.1.17** Registered users should be able to edit their comments.
+        * **1.1.2.1.18** Registered users should be able to delete their comments.
+        * **1.1.2.1.19** Admins should be able to delete any post or comment.
 
     * ### 1.1.2.2 Messaging systems _(?)_
 
