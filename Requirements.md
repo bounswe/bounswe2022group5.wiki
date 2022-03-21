@@ -248,4 +248,5 @@ _Plese keep alphabetic order while editing._
 
 ## 2.6 Annotations and Standards
 
-* ### 2.6.1
+* **2.6.1** Annotations shall be compliant with the W3C Web Annotation Data Model and follow W3C standards.
+* **2.6.2** Implementation of web design and application shall obey the guidelines of [W3C Web Design and Application Standards](https://www.w3.org/standards/webdesign/).
