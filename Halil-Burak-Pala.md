@@ -20,7 +20,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |3|Wrote [User-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1121-forum) and [System-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1241-forum) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|2.5 hours|Documentation|
 |4|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/42) for Articles requirements.|15 minutes|Documentation|
 |5|Wrote [User-Wiki](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1124-wiki) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|1 hours|Documentation|
-|6|Met two times with my teammates to create [Scenario 2 and related Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-%232). We discussed the scenerio and created mockups together. ([Related issue](https://github.com/bounswe/bounswe2022group5/issues/43))|4 hours|Communication|
+|6|Met two times with my teammates to create [Scenario 2 and related Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2). We discussed the scenerio and created mockups together. ([Related issue](https://github.com/bounswe/bounswe2022group5/issues/43))|4 hours|Communication|
 
 
 ## Week 2 (08/03/2022 - 14/03/2022)
