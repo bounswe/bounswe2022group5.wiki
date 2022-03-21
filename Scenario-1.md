@@ -1,4 +1,4 @@
-# User Persona
+## User Persona
 - Photo:
 <img width=200 src="https://user-images.githubusercontent.com/47902320/159157035-ab119765-51d4-410c-9e4f-384e9fb5678c.jpg">
 
@@ -12,23 +12,23 @@
   - He had been playing basketball for 20 minutes and he became dizzy and fainted.
   - Next day at the work he felt dizzy again and started to see blurry.
 
-# Preconditions
+## Preconditions
 - Micheal is already a registered user and a member of the site.
 - He has logged in to his account.
 - Home Page is opened on his device.
 
-# Goals
+## Goals
 - He wants to find out the reason of his discomfort and possible solutions.
 - He wants to acquire knowledge from verified entities/professionals.
 
-# Actions
+## Actions
 1. He is on the Home Page and clicks on the Forum, the Forum Page is opened.  
 2. He clicks the "Ask to a doctor" button. Page for creating a post is opened.  
 3. He fills the title and body parts of the post.  
 4. He adds category and tags for the post.  
 5. He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
 
-# Acceptence Criteria
+## Acceptence Criteria
 - **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
 - **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.  
 - **1.1.2.1.2** Registered users shall add a title and body while creating a post.
@@ -40,7 +40,7 @@
 - **1.2.4.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
 - **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
 
-# Mockups
+## Mockups
 (Without mockups for mobile)
 1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.
 ![1](https://user-images.githubusercontent.com/47902320/159164771-38dc9a9a-413c-41f5-b626-aa3166027b6e.png)
