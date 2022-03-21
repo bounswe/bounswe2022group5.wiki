@@ -45,4 +45,16 @@
 - **1.2.1.2.1**: System shall list articles with an option of 10, 20, 50 items per page.
 - **1.2.1.2.2**: System shall list the results of the search with an option of 10, 20, 50 items per page.
 # Mockups
+1 - He opens the home page of the web site.
+![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
+2 - He clicks on "Article" on top of the page and the page for Articles is opened.
+![2](https://user-images.githubusercontent.com/100302192/159301843-1d04efd2-2bc7-425a-a67d-9b411187199b.png)
+3 - He searches for "Thoraric Surgery" in the search field for areas and adds the filter for "Thoraric Surgery".
+![3](https://user-images.githubusercontent.com/100302192/159301952-363d4b78-874c-42b0-a6cc-d8085b9fa057.png)
+4 - He searches for the keyword "Smoking" and adds the keyword "smoking" to the filters.
+![4](https://user-images.githubusercontent.com/100302192/159302015-3fa7596c-d02c-4147-a384-462e25bcb5a6.png)
+5 - He chooses one of the results for his search on "smoking" and "Thoraric Surgery".
+![5](https://user-images.githubusercontent.com/100302192/159302076-0ff8e647-19d0-4fa9-a244-77f9875c8c06.png)
+6 - He reads the article and rates it after reading.
+![6](https://user-images.githubusercontent.com/100302192/159302143-78daa25d-aec9-4fdc-a2e6-b53746cc6ba5.png)
 
