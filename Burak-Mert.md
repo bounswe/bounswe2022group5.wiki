@@ -28,7 +28,7 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in wiki. | 1 hour | Research |
 | 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to another group member and me. | 30 minutes | Communication |
 | 5 | Participated group meetings and got to know each other. | 3 hours | Communication |
-| 6 | Filling weekly effort table for second week. | 20 minutes | Documentation |
+| 6 | Filling weekly effort table for first week. | 20 minutes | Documentation |
 
 ## Week2 (08/03/2022 - 14/03/2022):</h2>
 
@@ -49,4 +49,4 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 3 | Looking old repositories to get an idea about requirements similar to Chatbot. | 30 minutes | Research |
 | 4 | Having a meeting to create a scenario and mockup with a subgroup of our team. | 3 hours | Documentation, Communication |
 | 5 | Participating [Meeting3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2), discussing about our scenarios and mockup design. | 1 hour | Communication |
-| 6 | Filling weekly effort table for second week. | 20 minutes | Documentation |
+| 6 | Filling weekly effort table for third week. | 20 minutes | Documentation |
