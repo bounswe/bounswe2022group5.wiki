@@ -3,7 +3,7 @@
 ### About Me
 <p align="center">
 <img width="750" src="https://user-images.githubusercontent.com/74512010/158789784-c06945b8-e4b2-4fb6-84fb-e6af288609fd.jpeg">
-</p>
+<\p>
 
 
 Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in Bogazici University. Interested in machine learning and web development. Besides these, I like watching movies and seeing theaters, playing football, and solving puzzles.
@@ -48,3 +48,18 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |4|Reviewed the issues [#23](https://github.com/bounswe/bounswe2022group5/issues/23) and [#20](https://github.com/bounswe/bounswe2022group5/issues/20). | 10 minutes | Review|
 |5|Attended the second meeting of the week. Which is the [Meeting 2.2](). Discussed about how we are going to manage the requirements page and the elicitation phase. Briefly reviewed the answers received by TA. Distributed the tasks of writing project requirements.| 80 minutes |Meeting|
 |6|Updated my personal wiki page and filled the weekly efforts table for the second week. |20 minutes | Documentation|
+
+## Week #3 (15/03/2022 - 21/03/2022):
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the issue [#34](https://github.com/bounswe/bounswe2022group5/issues/34). According to the task of writing Search requirements that is assigned to me at the last week's meeting.| 5 minutes| Documentation|
+|2|Filled in the [search requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#121-search-requirements) of the project.| 90 minutes| Documentation|
+|3|Reviewed the issue [#31](https://github.com/bounswe/bounswe2022group5/issues/31).| 15 minutes| Review|
+|4|Attended the first meeting, [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) with the group. We have discussed about the elicitation of the requirements. | 130 minutes | Meeting|
+|5|Reviewed the search requirements again according to the feedback that my group mates gave in the meeting. Made some rearrangements.| 40 minutes| Documentation|
+|6|Researched about last years' repos in terms of scenarios and mockups. Formed an opinion about the structure.| 30 minutes| Research|
+|7|Had a meeting with 3 of my group mates. Discussed about the [scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) and how we can manage it. We have opened the issue [#43](https://github.com/bounswe/bounswe2022group5/issues/43). Some content of the [scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)'s page was filled during the meeting such as user persona, story, preconditions, goals, actions, and acceptance criteria.| 120 minutes| Meeting & Documentation|
+|8|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2) with the whole group. Reviewed the completed parts of the scenarios and mockups. Discussed about the ongoing processes.| 50 minutes| Meeting|
+|9|Prepared the website mockups with my group mate [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).| 120 minutes| Documentation|
+|10|Reviewed the issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). |10 minutes|Review| 
+|11|Updated my personal wiki page and filled the weekly efforts table for the third week. | 15 minutes | Documentation|
