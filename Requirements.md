@@ -212,11 +212,12 @@ _Plese keep alphabetic order while editing._
 
 # 2. Non-Functional Requirements
 
-## 2.1 Availability
+## 2.1 Availability & Accessibility
 
 * **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome (and support relatively newer versions) & and it shall have a native Android application, available through Android systems(, and support relatively newer versions).
 * **2.1.2** Both interfaces should provide the same features.
 * **2.1.3** The system language shall be English.
+* **2.1.4** System should support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
 
 ## 2.2 Security
 
@@ -242,11 +243,7 @@ _Plese keep alphabetic order while editing._
 * **2.4.4** The system shall block an excessive amount of access requests made in a short amount of time.
 * **2.4.5** The system should work 7/24 with no more than 2% downtime.
 
-## 2.5 Accessibility
+## 2.5 Annotations and Standards
 
-* ### 2.5.1
-
-## 2.6 Annotations and Standards
-
-* **2.6.1** Annotations shall be compliant with the W3C Web Annotation Data Model and follow W3C standards.
-* **2.6.2** Implementation of web design and application shall obey the guidelines of [W3C Web Design and Application Standards](https://www.w3.org/standards/webdesign/).
+* **2.5.1** Annotations shall be compliant with the W3C Web Annotation Data Model and follow W3C standards.
+* **2.5.2** Implementation of web design and application shall obey the guidelines of [W3C Web Design and Application Standards](https://www.w3.org/standards/webdesign/).
