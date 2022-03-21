@@ -24,6 +24,8 @@
 ## Actions
 **1.** Brad opens the website home page and clicks the Articles button on the top.
 
+**2.** Brad filters articles in the field of Thoraric Surgery.
+
 **2.** Brad searches articles about smoking.
 
 **3.** Brad examines the articles that appear and clicks on one
