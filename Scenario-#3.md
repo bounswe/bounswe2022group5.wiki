@@ -8,9 +8,11 @@
 - **Job**: Tire Factory Owner
 - **His Story**:
   - Brad has been smoking for 40 years.
-  - Brad wants to see his grandchildren grow up.
-  - Brad is waking up with a big lung pain lately.
   - Brad lost a friend to lung cancer.
+  - Brad wants to see his grandchildren grow up.
+  - Brad lost a friend to lung cancer.
+  - Brad has been waking up with a big lung pain lately.
+  - Brad thinks about quitting smoking.
 ## Preconditions 
 - Brad is a member of the website and already registered.
 - Brad entered their information into the system and logged in.
@@ -18,7 +20,7 @@
 ## Goals
   - Brad aims to quit smoking.
   - Brad aims to learn about the harms of smoking and ways to quit smoking.
-  - Brad aims those who want to learn about the same issue to find the right source.
+  - Brad aims for those who want to learn about the same issue to find the right source.
 ## Actions
 **1.** Brad opens the website home page and clicks the Articles button on the top.
 
@@ -26,21 +28,21 @@
 
 **3.** Brad examines the articles that appear and clicks on one
 
-**4.** Brad finds and opens an article which is related with his issue.
+**4.** Brad finds and opens an article that is related to his issue.
 
-**5.** Brad reads the details of harms of smoking and how to quit it.
+**5.** Brad reads the details of the harms of smoking and how to quit it.
 
 **6.** Brad gets knowledged about his issue and rates the article.
 ## Acceptance Criteria
-- _**1.1.1.1**:_
-- _**1.1.1.2**:_ 
-- _**1.1.1.3**:_ 
+- **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
+- **1.1.2.4.2**: Unregistered users and members shall not be able to create articles in Wiki.
+- **1.1.2.4.6**: Users shall be able to read articles.
+- **1.1.2.4.8**: Users shall be able to filter articles by tags which describes which medical major the article is about.
+- **1.1.2.4.9**: Users shall be able to do semantic search in Wiki.
+- **1.2.1.1.1**: System shall provide a searching mechanism that all users can use to search.
+- **1.2.1.1.2**: System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
+- **1.2.1.1.7**: System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
+- **1.2.1.2.1**: System shall list articles with an option of 10, 20, 50 items per page.
+- **1.2.1.2.2**: System shall list the results of the search with an option of 10, 20, 50 items per page.
 # Mockups
-**1.** _He goes to Home Page._
-![Photo1](Photo1 URL)
 
-**2.** _He goes to Home Page._
-![Photo2](Photo2 URL)
-
-**3.** _He goes to Home Page._
-![Photo3](Photo3 URL)
