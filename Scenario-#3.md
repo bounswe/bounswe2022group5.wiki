@@ -49,7 +49,7 @@
 # Mockups
 1 - He opens the home page of the web site.
 ![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
-2 - He clicks on "Article" on top of the page and the page for Articles is opened.
+2 - He clicks on "Articles" on top of the page and the page for Articles is opened.
 ![2](https://user-images.githubusercontent.com/100302192/159301843-1d04efd2-2bc7-425a-a67d-9b411187199b.png)
 3 - He searches for "Thoraric Surgery" in the search field for areas and adds the filter for "Thoraric Surgery".
 ![3](https://user-images.githubusercontent.com/100302192/159301952-363d4b78-874c-42b0-a6cc-d8085b9fa057.png)
