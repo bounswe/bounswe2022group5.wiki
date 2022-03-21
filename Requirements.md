@@ -174,14 +174,14 @@ _Plese keep alphabetic order while editing._
     * **1.2.3.3.** Admins shall be able to see posts and comments reported by registered users.
     * **1.2.3.4.** Admins shall be able to remove posts and comments.
     * **1.2.3.5.** Admins shall be able to see users reported by registered users.
-    * **1.2.3.5.** Admins shall be able to see profiles of all users.
-    * **1.2.3.6.** Admins shall be able to ban registered users permanently or for 1-7 days according to admins decision.
-    * **1.2.3.7.** Admins shall be able to see verification requests of doctors
-    * **1.2.3.8.** Admins shall be able to verify doctor profiles.
-    * **1.2.3.9.** Admins should be able to see their past activity history.
-    * **1.2.3.10.** Admins shall be able to communicate with registered users via messaging system. 
-    * **1.2.3.11.** Admins should get notifications for new reports and verification requests of doctors.
-    * **1.2.3.12.** Admins should be able to send e-mail notifications to registered users.
+    * **1.2.3.6.** Admins shall be able to see profiles of all users.
+    * **1.2.3.7.** Admins shall be able to ban registered users permanently or for 1-7 days according to admins decision.
+    * **1.2.3.8.** Admins shall be able to see verification requests of doctors
+    * **1.2.3.9.** Admins shall be able to verify doctor profiles.
+    * **1.2.3.10.** Admins should be able to see their past activity history.
+    * **1.2.3.11.** Admins shall be able to communicate with registered users via messaging system. 
+    * **1.2.3.12.** Admins should get notifications for new reports and verification requests of doctors.
+    * **1.2.3.13.** Admins should be able to send e-mail notifications to registered users.
 
 * ### 1.2.4 Social Platforms Requirements
 
