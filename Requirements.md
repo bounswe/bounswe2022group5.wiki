@@ -153,19 +153,16 @@ _Plese keep alphabetic order while editing._
 
     * ### 1.2.1.2 Listing _(?)_
 
-        * 1.2.1.2.1 System shall list illnesses with an option of 10, 20, 50 items per page.
-        * 1.2.1.2.2 System shall list drugs with an option of 10, 20, 50 items per page.
-        * 1.2.1.2.3 System shall list doctors with an option of 10, 20, 50 items per page.
-        * 1.2.1.2.4 System shall list the results of the search with an option of 10, 20, 50 items per page.
+        * 1.2.1.2.1 System shall list articles with an option of 10, 20, 50 items per page.
+        * 1.2.1.2.2 System shall list the results of the search with an option of 10, 20, 50 items per page.
 
     * ### 1.2.1.3 Sorting _(?)_
 
-        * 1.2.1.3.1 System shall sort illnesses alphabetically.
-        * 1.2.1.3.2 System shall sort drugs alphabetically.
-        * 1.2.1.3.3 System shall sort posts by the number of comments.
-        * 1.2.1.3.4 System shall sort posts by the number of user reviews.
-        * 1.2.1.3.5 System shall sort posts by the date of creation.
-        * 1.2.1.3.6 System shall sort posts alphabetically in ascending or descending order.
+        * 1.2.1.3.1 System shall sort posts by the number of comments.
+        * 1.2.1.3.2 System shall sort posts by the number of user reviews.
+        * 1.2.1.3.3 System shall sort posts by the date of creation.
+        * 1.2.1.3.4 System shall sort posts by the date of the last comment.
+        * 1.2.1.3.5 System shall sort posts alphabetically in ascending or descending order.
 
 * ### 1.2.2 Database Requirements of Ontologies 
 
