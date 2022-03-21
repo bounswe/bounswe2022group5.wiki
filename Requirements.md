@@ -2,27 +2,27 @@
 
 _Plese keep alphabetic order while editing._
 
-- **Admin**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
-- **Article**: Wiki contents in which doctors give information about medical-related subjects. Articles may be about ilnneses, drugs, therapeutic approaches etc.
-- **Ban**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
-- **Chatbot** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
-- **Comment**: Responses given to a post. 
-- **Discussion thread**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
-- **Doctor**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
-- **Downvote**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
-- **Forum**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
-- **Guest User**: A user who hasn't registered to the application and does not have an account.
-- **Member**: A registered user who has registered as a member.
-- **Personal Information**: A registered user's location, medical history, weight, height and age informations.
-- **Post**: Starting content of a discussion thread in which a general user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
-- **Post-owner**: Registered user who creates the post in the forum.
-- **Private Personal Information**: Personal information that is not visible to any user in the system other than the owner of the information.
-- **Protected Personal Information**: Personal information that is only visible to the doctors in the system.
-- **Public Personal Information**: Personal information that is visible to all the users in the system.
-- **Registered User**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
-- **Upvote**: A feature in the forum where registered users can use when they think a post or a comment contributes to the discussion, or they like or endorse it. 
-- **User**: Someone who uses the application. Users are divided into two sub-categories: _Registered User_ and _Guest User_.
-- **Wiki**: A platform in the project where doctors can write articles about any medical subject.
+- **_Admin_**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
+- **_Article_**: Wiki contents in which doctors give information about medical-related subjects. Articles may be about ilnneses, drugs, therapeutic approaches etc.
+- **_Articles_**: A platform in the project where doctors can write articles about any medical subject.
+- **_Ban_**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
+- **_Chatbot_** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
+- **_Comment_**: Responses given to a post. 
+- **_Discussion thread_**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
+- **_Doctor_**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
+- **_Downvote_**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
+- **_Forum_**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
+- **_Guest User_**: A user who hasn't registered to the application and does not have an account.
+- **_Member_**: A registered user who has registered as a member.
+- **_Personal Information_**: A registered user's location, medical history, weight, height and age informations.
+- **_Post_**: Starting content of a discussion thread in which a general user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
+- **_Post-owner_**: Registered user who creates the post in the forum.
+- **_Private Personal Information_**: Personal information that is not visible to any user in the system other than the owner of the information.
+- **_Protected Personal Information_**: Personal information that is only visible to the doctors in the system.
+- **_Public Personal Information_**: Personal information that is visible to all the users in the system.
+- **_Registered User_**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
+- **_Upvote_**: A feature in the forum where registered users can use when they think a post or a comment contributes to the discussion, or they like or endorse it. 
+- **_User_**: Someone who uses the application. Users are divided into two sub-categories: _Registered User_ and _Guest User_.
   
 
 # 1. Functional Requirements
@@ -111,17 +111,17 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.3.2** Registered users shall be able to see previous conversations with chatbot.
         * **1.1.2.3.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
 
-     * ### 1.1.2.4 Wiki
+     * ### 1.1.2.4 Articles
         
-        * **1.1.2.4.1** Doctors shall be able to create articles in Wiki.
-        * **1.1.2.4.2** Unregistered users and members shall not be able to create articles in Wiki.
+        * **1.1.2.4.1** Doctors shall be able to create articles in _Articles_.
+        * **1.1.2.4.2** Unregistered users and members shall not be able to create articles in _Articles_.
         * **1.1.2.4.3** Doctors shall add a title to their articles.
         * **1.1.2.4.4** Doctors shall be able to edit articles they created.
         * **1.1.2.4.5** Doctors shall be able to delete articles they created.
         * **1.1.2.4.6** Users shall be able to read articles.
         * **1.1.2.4.7** Doctors shall add tags that describes which medical major the article they are creating is about while creating articles.
         * **1.1.2.4.8** Users shall be able to filter articles by tags which describes which medical major the article is about.
-        * **1.1.2.4.9** Users shall be able to do semantic search in Wiki.
+        * **1.1.2.4.9** Users shall be able to do semantic search in _Articles_.
 
 * ### 1.1.3 Notifications
     * ### 1.1.3.1 Notifications
