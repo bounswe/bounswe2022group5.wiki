@@ -148,8 +148,9 @@ _Plese keep alphabetic order while editing._
         * **1.2.1.1.6** System shall provide a recent search history for the users.
         * **1.2.1.1.7** System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
         * **1.2.1.1.8** System shall provide a searching mechanism that allows semantic search based on the similar words in the posts, synonyms, and similar concepts of the posts.
-        * **1.2.1.1.9** System shall provide a searching mechanism by the categories of the posts.
+        * **1.2.1.1.9** System shall provide a searching mechanism by the categories of the posts and articles.
         * **1.2.1.1.10** System shall provide a searching mechanism with a given geolocation and radius.
+        * **1.2.1.1.11** System shall provide a searching mechanism that allows searches among articles with the titles and the name of the authors or contributors.
 
     * ### 1.2.1.2 Listing _(?)_
 
