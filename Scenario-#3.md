@@ -26,15 +26,15 @@
 
 **2.** Brad filters articles in the field of Thoraric Surgery.
 
-**2.** Brad searches articles about smoking.
+**3.** Brad searches articles about smoking.
 
-**3.** Brad examines the articles that appear and clicks on one
+**4.** Brad examines the articles that appear and clicks on one
 
-**4.** Brad finds and opens an article that is related to his issue.
+**5.** Brad finds and opens an article that is related to his issue.
 
-**5.** Brad reads the details of the harms of smoking and how to quit it.
+**6.** Brad reads the details of the harms of smoking and how to quit it.
 
-**6.** Brad gets knowledged about his issue and rates the article.
+**7.** Brad gets knowledged about his issue and rates the article.
 ## Acceptance Criteria
 - **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
 - **1.1.2.4.2**: Unregistered users and members shall not be able to create articles in Wiki.
