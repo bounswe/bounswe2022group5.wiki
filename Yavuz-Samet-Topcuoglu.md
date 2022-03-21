@@ -30,6 +30,7 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 |6|Found a [nice repository](https://github.com/tensorflow/compression) about data compression and added explanatory information about it to [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) wiki page.  |30 minutes |Research|
 |7|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
 </details>
+
 <details>
 <summary>Week #2 (08/03/2022 - 14/03/2022):</summary>
 
@@ -42,3 +43,20 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 |5|Reviewed the [issue #24](https://github.com/bounswe/bounswe2022group5/issues/24) and gave negative feedback.  |5 minutes |Comment|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
+
+<details>
+<summary>Week #3 (15/03/2022 - 21/03/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2).  |180 minutes  |Meeting|
+|2|Created [issue #31](https://github.com/bounswe/bounswe2022group5/issues/31) in order to assign [myself](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) to edit [Non-functional, Security requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#22-security) of the project.  |10 minutes  |Documentation|
+|3|Researched what should be the security requirements, examined several security requirement examples and decided the security requirements of our project. |70 minutes |Research|
+|4|Made additions to the [Non-functional, Security requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#22-security) of the project according to my research.  |35 minutes |Documentation|
+|5|Reviewed the [issue #35](https://github.com/bounswe/bounswe2022group5/issues/35) and gave positive feedback.  |5 minutes |Comment|
+|6|Attended [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) meetings. Some content of the page was filled during the meeting such as user persona, story, preconditions, goals, actions, and acceptance criteria.  |120 minutes |Meeting|
+|7|Prepared website mockups for [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) with [Kerem](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz).  |120 minutes |Documentation|
+|8|Edited the [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) page with adding the website mockups and changing the actions of the persona.  |40 minutes |Documentation|
+|9|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
+
