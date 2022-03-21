@@ -28,6 +28,7 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
 - [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)
 - [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1)
+- [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2)
 ## Research
 * [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
 * [Git and GitHub](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
