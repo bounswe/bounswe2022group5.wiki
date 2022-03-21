@@ -28,6 +28,7 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 3 | Found a great repository about instance segmentation and added some comment about it on [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in wiki. | 1 hour | Research |
 | 4 | Assigned an [issue](https://github.com/bounswe/bounswe2022group5/issues/9) about creating a communication channel on Discord for our weekly meetings to another group member and me. | 30 minutes | Communication |
 | 5 | Participated group meetings and got to know each other. | 3 hours | Communication |
+| 6 | Filling weekly effort table for second week. | 20 minutes | Documentation |
 
 ## Week2 (08/03/2022 - 14/03/2022):</h2>
 
@@ -36,5 +37,16 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 1 | Participating [Meeting2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1), discussing about Requirements Elicitacion page and deciding on questions we will ask to the assistant about Requirements. | 2 hour | Communication |
 | 2 | Opening an [issue](https://github.com/bounswe/bounswe2022group5/issues/20) and self-assinging it for creating a new [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project) to gather research items related Project description. | 30 minutes | Documentation | 
 | 3 | Reviewing issues [#19](https://github.com/bounswe/bounswe2022group5/issues/19) and [#25](https://github.com/bounswe/bounswe2022group5/issues/25) | 15 minutes | Review |
-| 4 | Participating [Meeting2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2), discussing about Requirements page sub-sections, user types in the application and distribution of sub-sections to the members. | 2 hour | Communication |
+| 4 | Participating [Meeting2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2), discussing about Requirements page sub-sections, user types in the application and distribution of sub-sections to the members. | 2 hours | Communication |
 | 5 | Filling weekly effort table for second week. | 20 minutes | Documentation |
+
+## Week3 (15/03/2022 - 21/03/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1), discussing about Requirements Elicitacion page and reviewing our effort on Requirements. | 2 hours | Communication |
+| 2 | Opening an [issue](https://github.com/bounswe/bounswe2022group5/issues/35) and self-assinging it for making a research about Chatbot and its requirements. Filling related [subsection](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1243-chat-bot) for Chatbot Requirements. | 2 hours | Research, Documentation | 
+| 3 | Looking old repositories to get an idea about requirements similar to Chatbot. | 30 minutes | Research |
+| 4 | Having a meeting to create a scenario and mockup with a subgroup of our team. | 3 hours | Documentation, Communication |
+| 5 | Participating [Meeting3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2), discussing about our scenarios and mockup design. | 1 hour | Communication |
+| 6 | Filling weekly effort table for second week. | 20 minutes | Documentation |
