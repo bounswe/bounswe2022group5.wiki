@@ -24,7 +24,7 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 |3|Reviewed [issue #23](https://github.com/bounswe/bounswe2022group5/issues/23)  and closed it|30 min|Review|
 |4|Read the [Research Items about Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project) to learn about unknown points in the project |30 min|Research|
 |5|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)|1 hour|Meeting|
-|8|Edited my personal wiki page by adding [weekly effort table](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz#week-2-08032022---14032022) for week 2|30 min|Documentation|
+|6|Edited my personal wiki page by adding [weekly effort table](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz#week-2-08032022---14032022) for week 2|30 min|Documentation|
 
 ### Week 1 (01/03/2022 - 07/03/2022)
 |#| Task |Duration|Type of Work|
