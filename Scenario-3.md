@@ -49,14 +49,28 @@
 # Mockups
 1 - He opens the home page of the web site.
 ![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
+![1-app](https://user-images.githubusercontent.com/73584121/159528123-0ff0e1f6-d045-497c-98fc-e4fd254c5483.png)
+
+
 2 - He clicks on "Articles" on top of the page and the page for Articles is opened.
 ![2](https://user-images.githubusercontent.com/100302192/159301843-1d04efd2-2bc7-425a-a67d-9b411187199b.png)
+![2-app](https://user-images.githubusercontent.com/73584121/159526582-d59155df-3c67-4fbf-b961-f7a9151b0d62.png)
+
 3 - He searches for "Thoraric Surgery" in the search field for areas and adds the filter for "Thoraric Surgery".
 ![3](https://user-images.githubusercontent.com/100302192/159301952-363d4b78-874c-42b0-a6cc-d8085b9fa057.png)
+![3.1-app](https://user-images.githubusercontent.com/73584121/159527251-3a003e50-fe0c-44da-a864-71ef36c7b347.png)
+
+![3.2-app](https://user-images.githubusercontent.com/73584121/159526626-8278b5cf-c8aa-40f4-91f4-345035434836.png)
+
 4 - He searches for the keyword "Smoking" and adds the keyword "smoking" to the filters.
 ![4](https://user-images.githubusercontent.com/100302192/159302015-3fa7596c-d02c-4147-a384-462e25bcb5a6.png)
+![4.1-app](https://user-images.githubusercontent.com/73584121/159526653-aa1346e0-0ce2-4419-9602-167c81ac97a7.png)
+![4.2-app](https://user-images.githubusercontent.com/73584121/159526677-b9e1473a-6c59-4162-92e6-6ac61343f047.png)
 5 - He chooses one of the results for his search on "smoking" and "Thoraric Surgery".
 ![5](https://user-images.githubusercontent.com/100302192/159302076-0ff8e647-19d0-4fa9-a244-77f9875c8c06.png)
+![5-app](https://user-images.githubusercontent.com/73584121/159528473-4585df0b-879e-4932-8b74-bf9242301e11.png)
+
 6 - He reads the article and rates it after reading. He closes the app.
 ![6](https://user-images.githubusercontent.com/100302192/159347051-78ef8b73-8f20-4d79-b3e2-1719fdebbc9c.png)
+![6-app](https://user-images.githubusercontent.com/73584121/159528497-84de3e3c-eee6-4807-a9ea-e8d9d0079dd2.png)
 
