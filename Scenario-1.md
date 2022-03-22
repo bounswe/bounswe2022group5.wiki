@@ -42,7 +42,7 @@
 
 ## Mockups
 
-1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.  
+1. He is on the Home Page that is actually the Forum. In the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
   
 ![1changedagain](https://user-images.githubusercontent.com/47902320/159528410-7ca5427c-6bf2-4d2c-bb4e-aa1c97828971.jpg)
 
