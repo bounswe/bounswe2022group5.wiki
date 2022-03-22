@@ -2,7 +2,7 @@
 Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineering student and also having a minor with Computer Engineering at Boğaziçi University. This page will include my weekly effort and contact information.
 ## Contact
 * Mail : mehmet.yilmaz1@boun.edu.tr
-* [Github](https://github.com/makifyilmaz)
+* Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
 ### Week 3 (15/03/2022 - 21/03/2022)
