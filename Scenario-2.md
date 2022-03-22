@@ -51,7 +51,7 @@
 
 
 ## Mockups
-### Website
+
 
 1. Maddy opens the app or website. 
 ![image](https://user-images.githubusercontent.com/73655554/159378027-c180adcf-dffb-460c-912b-a821c1f33db8.png)
