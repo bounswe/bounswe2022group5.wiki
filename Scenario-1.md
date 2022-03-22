@@ -43,8 +43,8 @@
 ## Mockups
 
 1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.  
-
-![1_changed](https://user-images.githubusercontent.com/47902320/159524999-0d1d83a1-ff0e-41e9-8144-09691f01cabd.jpg)  
+  
+![1changedagain](https://user-images.githubusercontent.com/47902320/159528410-7ca5427c-6bf2-4d2c-bb4e-aa1c97828971.jpg)
 
 ![mobil1](https://user-images.githubusercontent.com/47902320/159526942-f4e99655-8672-4bfb-b20b-f8aa7d227410.jpg)
 
