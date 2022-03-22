@@ -36,12 +36,12 @@
 3. Maddy opens a post that has several comments and clicks on a button to create a comment.
 4. Maddy writes her suggestions about the topic.
 5. Maddy clicks on submit button.
-6. Maddy reviews other doctor's comment.
+6. Maddy reviews other doctor's comment and closes the comment.
 
 
 ## Acceptance Criteria
 - **1.1.1.1.5** Doctors shall provide a public username which is their real name.
-- **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
+- **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail or phone number and their password.
 - **1.1.2.1.5** All users shall be able to see discussion threads.
 - **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
 - **1.1.2.1.9** Registered users shall be able to add tags to their posts and comments.
@@ -86,11 +86,11 @@
 ![image](https://user-images.githubusercontent.com/73655554/159378162-5ed9f96f-a7dd-4356-95f6-cd4082986f69.png)
 ![image](https://user-images.githubusercontent.com/74511892/159441689-88dcde06-ea37-4422-9855-ba60d44d816f.png)
 
-5. Maddy clicks on submit button.
+5. Maddy clicks on comment button.
 ![image](https://user-images.githubusercontent.com/73655554/159378197-886b09cd-c49d-4cf1-8649-17932757bf89.png)
 ![image](https://user-images.githubusercontent.com/74511892/159440900-a2c76e3c-5cfe-4231-a49a-0ee8554e6e14.png)
 
-6. Maddy reviews other doctor's comment.
+6. Maddy reviews other doctor's comment and closes the app.
 ![image](https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png)
 ![image](https://user-images.githubusercontent.com/74511892/159441871-7ae48112-f388-4752-84b7-96801aea4023.png)
 
