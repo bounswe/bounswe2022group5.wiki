@@ -33,10 +33,10 @@
 ## Actions
 1. Maddy opens the app or website.
 2. Maddy filters the categories in the sidebar and chooses "Dermatology".
-3. Maddy opens a post that has several comments and clicks on a button to create a comment.
+3. Maddy opens a post that has several comments, looks other comments and clicks on a button to create a comment.
 4. Maddy writes her suggestions about the topic.
-5. Maddy clicks on submit button.
-6. Maddy reviews other doctor's comment and closes the comment.
+5. Maddy clicks on comment button.
+6. Maddy reviews and upvotes other doctor's comment and closes the app.
 
 
 ## Acceptance Criteria
@@ -53,50 +53,46 @@
 ## Mockups
 
 
-1. Maddy opens the app or website. 
-![image](https://user-images.githubusercontent.com/73655554/159378027-c180adcf-dffb-460c-912b-a821c1f33db8.png)
-![image](https://user-images.githubusercontent.com/74511892/159437368-ddfb3e16-61a9-497b-bd76-76727e7467ec.png)
+**1**. _Maddy opens the app or website_: 
+
+<img width=900 src="https://user-images.githubusercontent.com/73655554/159378027-c180adcf-dffb-460c-912b-a821c1f33db8.png" alt="Snow" style="width:100%">
+
+<img width=400 src="https://user-images.githubusercontent.com/74511892/159437368-ddfb3e16-61a9-497b-bd76-76727e7467ec.png" alt="Forest" style="width:100%">
 
 
+**2**. _Maddy filters the categories in the sidebar and chooses "Dermatology"_:
 
-2. Maddy filters the categories in the sidebar and chooses "Dermatology".
-![image](https://user-images.githubusercontent.com/73655554/159378077-217097b8-c6c9-49da-9688-33469ef533fa.png)
-<div class="row" style="display: flex">
-  <div class="column" style="flex: 33.33%;
-  padding: 5px">
-    <img src="https://user-images.githubusercontent.com/74511892/159437454-988fc1c9-3c02-4386-ba91-a1282f74690d.png" alt="Snow" style="width:100%">
-  </div>
-  <div class="column" style="flex: 33.33%;
-  padding: 5px">
-    <img src="https://user-images.githubusercontent.com/74511892/159438801-0dabdc33-92bb-49b2-baf9-cfc6fd6a2796.png" alt="Forest" style="width:100%">
-  </div>
-</div>
+<img width=900 src="https://user-images.githubusercontent.com/73655554/159378077-217097b8-c6c9-49da-9688-33469ef533fa.png" alt="Snow" style="width:100%">
+
+<img width=400 src="https://user-images.githubusercontent.com/74511892/159437454-988fc1c9-3c02-4386-ba91-a1282f74690d.png" alt="Snow" style="width:100%">
+
+<img width=400 src="https://user-images.githubusercontent.com/74511892/159438801-0dabdc33-92bb-49b2-baf9-cfc6fd6a2796.png" alt="Forest" style="width:100%">
 
 
+**3**. _Maddy opens a post that has several comments and clicks on a button to create a comment_:
 
-3. Maddy opens a post that has several comments and clicks on a button to create a comment.
-![image](https://user-images.githubusercontent.com/73655554/159378126-f05761b7-32a5-4c9f-bb8c-70b161447657.png)
-![image](https://user-images.githubusercontent.com/74511892/159439774-d9b7ab6e-55ee-4667-bd3c-518a327a8b74.png)
+<img width=900 src="https://user-images.githubusercontent.com/73655554/159378126-f05761b7-32a5-4c9f-bb8c-70b161447657.png" alt="Snow" style="width:100%">
 
-
-
+<img width=400 src="https://user-images.githubusercontent.com/61624884/159507662-1b1f16c5-58f5-4f6d-b0e9-2a937abc2de0.png" alt="Forest" style="width:100%">
 
 
-4. Maddy writes her suggestions about the topic.
-![image](https://user-images.githubusercontent.com/73655554/159378162-5ed9f96f-a7dd-4356-95f6-cd4082986f69.png)
-![image](https://user-images.githubusercontent.com/74511892/159441689-88dcde06-ea37-4422-9855-ba60d44d816f.png)
+**4**. _Maddy writes her suggestions about the topic_:
 
-5. Maddy clicks on comment button.
-![image](https://user-images.githubusercontent.com/73655554/159378197-886b09cd-c49d-4cf1-8649-17932757bf89.png)
-![image](https://user-images.githubusercontent.com/74511892/159440900-a2c76e3c-5cfe-4231-a49a-0ee8554e6e14.png)
+<img width=900 src="https://user-images.githubusercontent.com/73655554/159378162-5ed9f96f-a7dd-4356-95f6-cd4082986f69.png" alt="Snow" style="width:100%">
 
-6. Maddy reviews other doctor's comment and closes the app.
-![image](https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png)
-![image](https://user-images.githubusercontent.com/74511892/159441871-7ae48112-f388-4752-84b7-96801aea4023.png)
+<img width=400 src="https://user-images.githubusercontent.com/61624884/159501153-05788466-cef4-4017-a942-35aec6eadd37.png" alt="Forest" style="width:100%">
 
 
+**5**. _Maddy clicks on comment button_:
+
+<img width=900 src="https://user-images.githubusercontent.com/73655554/159378197-886b09cd-c49d-4cf1-8649-17932757bf89.png" alt="Snow" style="width:100%">
+
+<img width="400" src="https://user-images.githubusercontent.com/61624884/159506211-3230772a-89ae-4c71-9d37-aa33b3c85ea9.png">
 
 
+**6**. _Maddy reviews other doctor's comment and closes the app_.
 
+<img width="900" src="https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png">
 
+<img width="400" src="https://user-images.githubusercontent.com/61624884/159506320-4ca138a1-53b7-47d9-9e2d-90f6af6a226a.png">
 
