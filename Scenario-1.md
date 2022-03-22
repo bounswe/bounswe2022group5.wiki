@@ -41,19 +41,34 @@
 - **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.
 
 ## Mockups
-(Without mockups for mobile)
-1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.
-![1](https://user-images.githubusercontent.com/47902320/159164771-38dc9a9a-413c-41f5-b626-aa3166027b6e.png)
+
+1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.  
+
+![1_changed](https://user-images.githubusercontent.com/47902320/159524999-0d1d83a1-ff0e-41e9-8144-09691f01cabd.jpg)  
+
+![mobil1](https://user-images.githubusercontent.com/47902320/159526942-f4e99655-8672-4bfb-b20b-f8aa7d227410.jpg)
 
 2. He clicks the "Ask to a doctor" button. Page for creating a post is opened.  
-![2](https://user-images.githubusercontent.com/47902320/159164845-970666dd-6783-4261-a762-25cb5b5b87e9.jpg)
+
+![2](https://user-images.githubusercontent.com/47902320/159164845-970666dd-6783-4261-a762-25cb5b5b87e9.jpg)  
+
+![mobil2](https://user-images.githubusercontent.com/47902320/159526968-488cb2d1-7492-4a33-a6d0-0140eccbbaab.jpg)
 
 3. He fills the title and body parts of the post.  
-![3](https://user-images.githubusercontent.com/47902320/159164850-215f5ad1-19a2-4515-af58-b6eae8299f27.jpg)
+
+![3](https://user-images.githubusercontent.com/47902320/159164850-215f5ad1-19a2-4515-af58-b6eae8299f27.jpg)  
+
+![mobil3](https://user-images.githubusercontent.com/47902320/159527026-059f72fc-9c39-4551-9c88-cf1f5bd42894.jpg)
 
 4. He adds category and tags for the post.  
-![4](https://user-images.githubusercontent.com/47902320/159164852-2c2df36d-91f8-4484-9449-b8c25487b2cf.jpg)
+
+![4](https://user-images.githubusercontent.com/47902320/159164852-2c2df36d-91f8-4484-9449-b8c25487b2cf.jpg)  
+
+![mobil4](https://user-images.githubusercontent.com/47902320/159527066-08f125ae-24e0-4e14-b2e5-7cac2f4699c8.jpg)
 
 5. He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
-![5](https://user-images.githubusercontent.com/47902320/159164857-85792eb4-c32f-4bd1-b5e2-c164fecb4d1e.jpg)
+
+![5](https://user-images.githubusercontent.com/47902320/159164857-85792eb4-c32f-4bd1-b5e2-c164fecb4d1e.jpg)  
+
+![mobil5](https://user-images.githubusercontent.com/47902320/159527080-58f4a024-c271-49b8-b71e-9e9e848268fe.jpg)
 
