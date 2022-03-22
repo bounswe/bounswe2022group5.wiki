@@ -36,7 +36,7 @@
 3. Maddy opens a post that has several comments, looks other comments and clicks on a button to create a comment.
 4. Maddy writes her suggestions about the topic.
 5. Maddy clicks on comment button.
-6. Maddy reviews and upvotes other doctor's comment and closes the app.
+6. Maddy reviews and upvotes other doctor's comment. Then she closes the app.
 
 
 ## Acceptance Criteria
@@ -90,9 +90,8 @@
 <img width="400" src="https://user-images.githubusercontent.com/61624884/159506211-3230772a-89ae-4c71-9d37-aa33b3c85ea9.png">
 
 
-**6**. _Maddy reviews other doctor's comment and closes the app_.
+**6**. _Maddy reviews and upvotes other doctor's comment. Then she closes the app._.
 
 <img width="900" src="https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png">
 
-<img width="400" src="https://user-images.githubusercontent.com/61624884/159506320-4ca138a1-53b7-47d9-9e2d-90f6af6a226a.png">
-
+<img width="400" src="https://user-images.githubusercontent.com/61624884/159532318-c7a18b6b-f2a9-4cd7-9afd-78b670f42f94.png">
