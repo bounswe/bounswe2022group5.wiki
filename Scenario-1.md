@@ -22,7 +22,7 @@
 - He wants to acquire knowledge from verified entities/professionals.
 
 ## Actions
-1. He is on the Home Page and clicks on the Forum, the Forum Page is opened.  
+1. He is on the Home Page that is actually the Forum. And he can see on the top: Forum, Articles, and Chatbot buttons.  
 2. He clicks the "Create a Post" button. Page for creating a post is opened.  
 3. He fills the title and body parts of the post.  
 4. He adds category and tags for the post.  
