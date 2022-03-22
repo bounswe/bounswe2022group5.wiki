@@ -2,23 +2,23 @@
 
 
 ## User and Their Persona
-* Photo 
+* **Photo** 
 <img widht=200 height=200 src="https://user-images.githubusercontent.com/74511892/159156754-84b18f2e-5c64-4e8e-9671-a24c6b2d8050.png">
 
-* Name: Maddy Garrett
-* Age: 42
-* Job: Doctor / Dermatologist
+* **Name**: Maddy Garrett
+* **Age**: 42
+* **Job**: Doctor / Dermatologist
 * Graduated from Cerrahpasa Faculty of Medicine
 * Works in Sisli Etfal Hospital
-* Research Fields:
+* **Research Fields**:
     * Acne and rosacea
     * Cosmetic dermatology
     * Cutaneous aging
-## Story
-* Maddy observes misdiagnosis and wrong treatments of illnesses among patients.
-* Maddy wants to help and inform people about these illnesses.
-* Maddy has searched the web sites and apps that she can help people.
-* Maddy has decided to join our platform for this purpose.
+* **Maddy's Story**:
+    * Maddy observes misdiagnosis and wrong treatments of illnesses among patients.
+    * Maddy wants to help and inform people about these illnesses.
+    * Maddy has searched the web sites and apps that she can help people.
+    * Maddy has decided to join our platform for this purpose.
 
 ## Preconditions
 * Maddy is registered and sent her doctor certificates to admin.
@@ -31,7 +31,7 @@
 * Maddy aims to see suggestions of other doctors about diseases.
 
 ## Actions
-1. Maddy opens the app or website and clicks the forum page button.
+1. Maddy opens the app or website.
 2. Maddy filters the categories in the sidebar and chooses "Dermatology".
 3. Maddy opens a post that has several comments and clicks on a button to create a comment.
 4. Maddy writes her suggestions about the topic.
@@ -53,23 +53,47 @@
 ## Mockups
 ### Website
 
-1. Maddy opens the app or website and clicks the forum page button.
+1. Maddy opens the app or website. 
 ![image](https://user-images.githubusercontent.com/73655554/159378027-c180adcf-dffb-460c-912b-a821c1f33db8.png)
+![image](https://user-images.githubusercontent.com/74511892/159437368-ddfb3e16-61a9-497b-bd76-76727e7467ec.png)
+
+
 
 2. Maddy filters the categories in the sidebar and chooses "Dermatology".
 ![image](https://user-images.githubusercontent.com/73655554/159378077-217097b8-c6c9-49da-9688-33469ef533fa.png)
+<div class="row" style="display: flex">
+  <div class="column" style="flex: 33.33%;
+  padding: 5px">
+    <img src="https://user-images.githubusercontent.com/74511892/159437454-988fc1c9-3c02-4386-ba91-a1282f74690d.png" alt="Snow" style="width:100%">
+  </div>
+  <div class="column" style="flex: 33.33%;
+  padding: 5px">
+    <img src="https://user-images.githubusercontent.com/74511892/159438801-0dabdc33-92bb-49b2-baf9-cfc6fd6a2796.png" alt="Forest" style="width:100%">
+  </div>
+</div>
+
+
 
 3. Maddy opens a post that has several comments and clicks on a button to create a comment.
 ![image](https://user-images.githubusercontent.com/73655554/159378126-f05761b7-32a5-4c9f-bb8c-70b161447657.png)
+![image](https://user-images.githubusercontent.com/74511892/159439774-d9b7ab6e-55ee-4667-bd3c-518a327a8b74.png)
+
+
+
+
 
 4. Maddy writes her suggestions about the topic.
 ![image](https://user-images.githubusercontent.com/73655554/159378162-5ed9f96f-a7dd-4356-95f6-cd4082986f69.png)
+![image](https://user-images.githubusercontent.com/74511892/159441689-88dcde06-ea37-4422-9855-ba60d44d816f.png)
 
 5. Maddy clicks on submit button.
 ![image](https://user-images.githubusercontent.com/73655554/159378197-886b09cd-c49d-4cf1-8649-17932757bf89.png)
+![image](https://user-images.githubusercontent.com/74511892/159440900-a2c76e3c-5cfe-4231-a49a-0ee8554e6e14.png)
 
 6. Maddy reviews other doctor's comment.
 ![image](https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png)
+![image](https://user-images.githubusercontent.com/74511892/159441871-7ae48112-f388-4752-84b7-96801aea4023.png)
+
 
 
 
