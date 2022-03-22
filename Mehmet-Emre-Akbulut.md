@@ -60,3 +60,18 @@ I'm excited for next week 🚀 🚀
 |8|Also added new pages to [wiki page](https://github.com/bounswe/bounswe2022group5/wiki) and sidebar. |30 minutes  |Documentation|
 |9|Updated [Personal Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
+<details>
+<summary>Week #3 (15/03/2022 - 21/03/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2).  |180 minutes  |Meeting|
+|2|Created [issue #46](https://github.com/bounswe/bounswe2022group5/issues/46) to edit [Non-functional, Annotations and Standards requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#25-annotations-and-standards) of the project.  |20 minutes  |Documentation|
+|3|Researched what is the required annotations and standards provided by W3C |70 minutes |Research|
+|4|Created [issue #40](https://github.com/bounswe/bounswe2022group5/issues/40) to edit [Non-functional, Privacy requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#23-privacy) of the project.  |30 minutes  |Documentation|
+|5|Reviewed the [issue #41](https://github.com/bounswe/bounswe2022group5/issues/41).  |10 minutes |Comment|
+|6|Attended [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) meetings. Some content of the page was filled during the meeting such as user persona, story, preconditions, goals, actions, and acceptance criteria.  |120 minutes |Meeting|
+|7|Prepared mobile mockups for [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) with [Halil](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala).  |100 minutes |Documentation|
+|8|Actions are reviewed in [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) page with adding the mobile mockups and changing the story of the persona.  |40 minutes |Documentation|
+|9|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
