@@ -72,5 +72,5 @@
 
 6 - He reads the article and rates it after reading. He closes the app.
 ![6](https://user-images.githubusercontent.com/100302192/159347051-78ef8b73-8f20-4d79-b3e2-1719fdebbc9c.png)
-![6-app](https://user-images.githubusercontent.com/73584121/159528497-84de3e3c-eee6-4807-a9ea-e8d9d0079dd2.png)
+![6-app](https://user-images.githubusercontent.com/73584121/159535182-67a90870-f46b-43b8-8312-67d40b48f169.png)
 
