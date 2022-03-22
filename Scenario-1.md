@@ -23,7 +23,7 @@
 
 ## Actions
 1. He is on the Home Page and clicks on the Forum, the Forum Page is opened.  
-2. He clicks the "Ask to a doctor" button. Page for creating a post is opened.  
+2. He clicks the "Create a Post" button. Page for creating a post is opened.  
 3. He fills the title and body parts of the post.  
 4. He adds category and tags for the post.  
 5. He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
@@ -48,7 +48,7 @@
 
 ![mobil1](https://user-images.githubusercontent.com/47902320/159526942-f4e99655-8672-4bfb-b20b-f8aa7d227410.jpg)
 
-2. He clicks the "Ask to a doctor" button. Page for creating a post is opened.  
+2. He clicks the "Create a Post" button. Page for creating a post is opened.  
 
 ![2](https://user-images.githubusercontent.com/47902320/159164845-970666dd-6783-4261-a762-25cb5b5b87e9.jpg)  
 
