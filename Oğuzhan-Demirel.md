@@ -37,3 +37,13 @@ Mail: oguzhan.demirel@boun.edu.tr
 |3| I added the research results to the [Research Page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)|45 minutes |Documentation|
 |4|Reviewed the issue [#25](https://github.com/bounswe/bounswe2022group5/issues/25).  |20 minutes |Review|
 |5|Added weekly effort table.  |45 minutes |Documentation|
+
+## Week 3 (15/03/2022 - 21/03/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Participated [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2).   |3 hours 30 minutes|Meeting|
+|2|Opened an [issue](https://github.com/bounswe/bounswe2022group5/issues/36) and researched about Interface and its requirements.|2 Hours|Research, Documentation|
+|3|Meeting for issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). Created Scenario 1 and its mockup with subgroup of our team. |5 hours |Meeting, Documentation|
+|4|Reviewed the issue [#32](https://github.com/bounswe/bounswe2022group5/issues/32).  |20 minutes |Review|
+|5|Added weekly effort table.  |45 minutes |Documentation|
