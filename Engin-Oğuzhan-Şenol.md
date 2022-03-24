@@ -32,7 +32,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
 |4|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
 
-## Week 1 (15.03.2022 - 22.03.2022)
+## Week 3 (15.03.2022 - 22.03.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1).Took responsibility for scenario and mockups for a patient which opens an article and read it.|130 minutes|Meeting|
