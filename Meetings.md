@@ -8,3 +8,5 @@ Meeting m.n represents: Meeting done in the week m and it is the nth meeting of 
 - [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
 - [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2)
 - [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1)
+- [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2)
+- [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1)
