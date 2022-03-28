@@ -4,6 +4,7 @@ _Plese keep alphabetic order while editing._
 
 - **_Admin_**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 - **_Article_**: Wiki contents in which doctors give information about medical-related subjects. Articles may be about ilnneses, drugs, therapeutic approaches etc.
+- **_Article-owner_**: Registered user who creates the article in the _Articles_.
 - **_Articles_**: A platform in the project where doctors can write articles about any medical subject.
 - **_Ban_**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
 - **_Chatbot_** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
@@ -115,14 +116,16 @@ _Plese keep alphabetic order while editing._
      * ### 1.1.2.4 Articles
         
         * **1.1.2.4.1** Doctors shall be able to create articles in _Articles_.
-        * **1.1.2.4.2** Unregistered users and members shall not be able to create articles in _Articles_.
-        * **1.1.2.4.3** Doctors shall add a title to their articles.
-        * **1.1.2.4.4** Doctors shall be able to edit articles they created.
-        * **1.1.2.4.5** Doctors shall be able to delete articles they created.
-        * **1.1.2.4.6** Users shall be able to read articles.
-        * **1.1.2.4.7** Doctors shall add tags that describes which medical major the article they are creating is about while creating articles.
-        * **1.1.2.4.8** Users shall be able to filter articles by tags which describes which medical major the article is about.
-        * **1.1.2.4.9** Users shall be able to do semantic search in _Articles_.
+        * **1.1.2.4.2** Members shall be able to propose articles in _Articles_.
+        * **1.1.2.4.3** Articles created by members shall need to be reviewed and approved by a doctor to be published.
+        * **1.1.2.4.4** Unregistered users shall not be able to create articles in _Articles_.
+        * **1.1.2.4.5** Article-owners shall add a title to their articles.
+        * **1.1.2.4.6** Article-owners shall be able to edit articles they created.
+        * **1.1.2.4.7** Article-owners shall be able to delete articles they created.
+        * **1.1.2.4.8** Users shall be able to read articles.
+        * **1.1.2.4.9** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
+        * **1.1.2.4.10** Users shall be able to filter articles by tags which describes which medical major the article is about.
+        * **1.1.2.4.11** Users shall be able to do semantic search in _Articles_.
 
 * ### 1.1.3 Notifications
     * ### 1.1.3.1 Notifications
@@ -210,7 +213,6 @@ _Plese keep alphabetic order while editing._
         * **1.2.4.3.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
         * **1.2.4.3.5** Chatbot shall be able to run for multiple users at the same time.
         * **1.2.4.3.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
-
 
 # 2. Non-Functional Requirements
 
