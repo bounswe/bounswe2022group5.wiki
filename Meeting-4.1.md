@@ -52,7 +52,7 @@
 
 |#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
 |---|---|---|---|---|---|
-|1|Customer Meeting Notes page and uploading|Emre, Halil pala|Canberk|28|28|
+|1|Creating a Customer Meeting Notes page and uploading meeting notes|Mehmet Emre Akbulut, Halil Burak Pala|Canberk|28.03.2022 - 20:00|28.03.2022 - 18:00|
 
 
 ## Additional Notes
