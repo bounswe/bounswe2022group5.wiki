@@ -41,43 +41,43 @@
 
 ## Feedbacks From Customer
 
-- You should consider the case where a patient does not know under which category should he/she post his/her post. **Solutions**:
+1. You should consider the case where a patient does not know under which category should he/she post his/her post. **Solutions**:
 	- There can be some helper means.
 	- Can be solved by tags.
 	- Selecting more than 1 categories can be implemented.
 	- There can be a general category which contains these kind of posts.
 	- Doctors can change the category of a post.
 
-- Tag change of a post by a doctor can be shown in the Scenario 2. (No need to add this in mockups.)
+2. Tag change of a post by a doctor can be shown in the Scenario 2. (No need to add this in mockups.)
 
-- You should consider the case where there is no enough number of doctors in the system. In such a case who will write articles in the _Articles_ section?  **Solutions**:
+3. You should consider the case where there is no enough number of doctors in the system. In such a case who will write articles in the _Articles_ section?  **Solutions**:
 	- Creating articles in the Articles section should be done also by users other than doctors:
 	- Number of Upvotes-Downvotes can be an indicator of the quality of an article created by an user.
 	- There can be a verification system in which doctors verify other users' articles. Users who get some number of verifications can also add articles to _Articles_ section without verification.
 
-- You can consider adding a personalized homepage. There can be some recommendations, or users can be able to follow some tags or categories.
+4. You can consider adding a personalized homepage. There can be some recommendations, or users can be able to follow some tags or categories.
 
 
 ## Questions to Customer
 
-- Should activity history be private (can be seen by user himself only)?
+1. Should activity history be private (can be seen by user himself only)?
 
     - **Answer**: This is up to you.
 
-- We think that a messaging system is not appropriate for this type of platform since there can be promotion of illegal drugs etc. What do you think? Is implementing a messaging system an obligation? 
+2. We think that a messaging system is not appropriate for this type of platform since there can be promotion of illegal drugs etc. What do you think? Is implementing a messaging system an obligation? 
     - **Answer**: Your reasoning is logical. I will ask this to Prof. Uskudarlı.
 
 
-- Should we keep separate sections for Listing and Sorting Requirements?
+3. Should we keep separate sections for Listing and Sorting Requirements?
     - **Answer**: You can. This can provide you ease while coding.
 
 
-- What can we do about chatbot? We are still not sure about the functionality of it.
+4. What can we do about chatbot? We are still not sure about the functionality of it.
     - **Answer**: You can use it for advanced search in the website, or you can use it for informing users.
 
 
-- Is documentation of our requirements correct? Should we organize this page according to Software Requirements Specification?
+5. Is documentation of our requirements correct? Should we organize this page according to Software Requirements Specification?
      - **Answer**: There is no problem with current organization. Later maybe Prof. Uskudarlı can give you an assignment about SRS. 
 
-- We think that users can add some public personal info like age, height etc. Is there any problem with that?
+6. We think that users can add some public personal info like age, height etc. Is there any problem with that?
      - **Answer**: No, on the contrary it is a good idea. 
