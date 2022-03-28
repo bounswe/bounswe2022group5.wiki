@@ -78,3 +78,6 @@
 
 - Is documentation of our requirements correct? Should we organize this page according to Software Requirements Specification?
      - **Answer**: There is no problem with current organization. Later maybe Prof. Uskudarlı can give you an assignment about SRS. 
+
+- We think that users can add some public personal info like age, height etc. Is there any problem with that?
+     - **Answer**: No, on the contrary it is a good idea. 
