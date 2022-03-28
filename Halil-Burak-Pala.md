@@ -11,6 +11,18 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 4 (22/03/2022 - 28/03/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1).|30 minutes|Communication|
+|2|Edited [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) and completed creation of mobile mockups with Emre.|2 hours|Documentation|
+|3|Attended [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) and took notes during the meeting.|2 hours|Communication|
+|4|Created an (issue)[https://github.com/bounswe/bounswe2022group5/issues/47] about creating a page for Customer Meeting 1 and uploading meeting notes.|10 minutes|Documentation|
+|5|Created a page for [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) and uploaded meeting notes.|15 minutes|Documentation|
+|6|Edited requirements related to _Articles_ part according to the feedback given by the customer.|30 minutes|Documentation|
+
+
 ## Week 3 (15/03/2022 - 21/03/2022)
 
 | #  | Task | Duration | Type of Work |
@@ -20,7 +32,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |3|Wrote [User-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1121-forum) and [System-Forum](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1241-forum) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|2.5 hours|Documentation|
 |4|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/42) for Articles requirements.|15 minutes|Documentation|
 |5|Wrote [User-Wiki](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#1124-wiki) requirements and added some terms to the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary).|1 hours|Documentation|
-|6|Met two times with my teammates to create [Scenario 2 and related Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2). We discussed the scenerio and created mockups together. ([Related issue](https://github.com/bounswe/bounswe2022group5/issues/43))|4 hours|Communication|
+|6|Met two times with my teammates to create [Scenario 2 and related Mockups](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2). We discussed the scenario and created mockups together. ([Related issue](https://github.com/bounswe/bounswe2022group5/issues/43))|4 hours|Communication|
 
 
 ## Week 2 (08/03/2022 - 14/03/2022)
