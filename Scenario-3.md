@@ -37,10 +37,10 @@
 **7.** Brad gets knowledged about his issue and rates the article.
 ## Acceptance Criteria
 - **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-- **1.1.2.4.2**: Unregistered users and members shall not be able to create articles in Wiki.
-- **1.1.2.4.6**: Users shall be able to read articles.
-- **1.1.2.4.8**: Users shall be able to filter articles by tags which describes which medical major the article is about.
-- **1.1.2.4.9**: Users shall be able to do semantic search in Wiki.
+- **1.1.2.4.4**: Unregistered users and members shall not be able to create articles in _Articles_.
+- **1.1.2.4.8**: Users shall be able to read articles.
+- **1.1.2.4.10**: Users shall be able to filter articles by tags which describes which medical major the article is about.
+- **1.1.2.4.11**: Users shall be able to do semantic search in _Articles_.
 - **1.2.1.1.1**: System shall provide a searching mechanism that all users can use to search.
 - **1.2.1.1.2**: System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
 - **1.2.1.1.7**: System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
