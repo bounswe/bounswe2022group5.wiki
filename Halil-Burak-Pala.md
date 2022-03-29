@@ -18,7 +18,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1).|30 minutes|Communication|
 |2|Edited [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) and completed creation of mobile mockups with Emre.|2 hours|Documentation|
 |3|Attended [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) and took notes during the meeting.|2 hours|Communication|
-|4|Created an (issue)[https://github.com/bounswe/bounswe2022group5/issues/47] about creating a page for Customer Meeting 1 and uploading meeting notes.|10 minutes|Documentation|
+|4|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/47) about creating a page for Customer Meeting 1 and uploaded meeting notes.|10 minutes|Documentation|
 |5|Created a page for [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) and uploaded meeting notes.|15 minutes|Documentation|
 |6|Edited requirements related to _Articles_ part according to the feedback given by the customer.|30 minutes|Documentation|
 
