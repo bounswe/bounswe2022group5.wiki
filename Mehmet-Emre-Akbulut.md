@@ -75,3 +75,12 @@ I'm excited for next week 🚀 🚀
 |8|Actions are reviewed in [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) page with adding the mobile mockups and changing the story of the persona.  |40 minutes |Documentation|
 |9|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
+<details>
+<summary>Week #4 (22/03/2022 - 28/03/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed the requirements, scenarios and mockups together with the group members.| 1 hour  |Meeting|
+|2|Attended the customer meeting in the PS session. Received feedback for our requirements, scenarios and mockups. Took a note of the feedback given. After the TA left the meeting room, made a discussion about the given feedback and what to do next with the group members. | 2 hours | Meeting, Discussion|
+|3| [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala) and I have opened the issue [#47](https://github.com/bounswe/bounswe2022group5/issues/47) and created a page for customer meeting documentation. | 1 hour | Documentation|
+</details>
