@@ -5,6 +5,12 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+### Week 4 (22/03/2022 - 28/03/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Participated [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1) and discussed about the feedback given in the customer meeting.|2 hours|Meeting|
+|1|Participated [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) and got feedback about the project requirements and the scenarios.|2 hours|Meeting|
+
 ### Week 3 (15/03/2022 - 21/03/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
