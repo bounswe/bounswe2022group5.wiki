@@ -9,7 +9,7 @@ _Plese keep alphabetic order while editing._
 - **_Ban_**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
 - **_Chatbot_** Chatbot is the software application used to conduct an on-line chat conversation via text with users.
 - **_Comment_**: Responses given to a post. 
-- **_Discussion thread_**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can creates comments below that. *It consists of one post and zero or more comments*.
+- **_Discussion thread_**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can create comments below that. *It consists of one post and zero or more comments*.
 - **_Doctor_**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
 - **_Downvote_**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
 - **_Forum_**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
