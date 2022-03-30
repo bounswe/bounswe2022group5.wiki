@@ -22,6 +22,7 @@ _Plese keep alphabetic order while editing._
 - **_Protected Personal Information_**: Personal information that is only visible to the doctors in the system.
 - **_Public Personal Information_**: Personal information that is visible to all the users in the system.
 - **_Registered User_**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
+- **_Tag_**: A label to help categorization of posts and articles.
 - **_Upvote_**: A feature in the forum where registered users can use when they think a post or a comment contributes to the discussion, or they like or endorse it. 
 - **_User_**: Someone who uses the application. Users are divided into two sub-categories: _Registered User_ and _Guest User_.
   
@@ -221,7 +222,7 @@ _Plese keep alphabetic order while editing._
 * **2.1.1** The system shall have a web application/interface, available through web browsers such as Chrome & and it shall have a native Android application, available through Android systems.  
 * **2.1.2** Both interfaces shall provide the same features.  
 * **2.1.3** The system language shall be English.  
-* **2.1.4** The System shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.  
+* **2.1.4** The system shall support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.  
 
 ## 2.2 Security
 
