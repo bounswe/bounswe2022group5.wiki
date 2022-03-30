@@ -41,8 +41,8 @@
 - Tags are helpful describing issues. May use 3D body figure to help users.
 - Users may find which tags to put via chatbot. But, achieving accuracy is hard.
 - Chatbot decision tree data is hard to upload and implement. We may do it as a formality.
-- Chatbot may be a pop up on the corner
-- Messaging requirements will be discussed with prof. uskudarli
+- Chatbot may be a pop up on the corner.
+- Messaging requirements will be discussed with prof. uskudarli.
 - If allowed, messaging requirements to be deleted. When deleted, numbers will change below it.
 - Glossary to be extended.
 - Customer meeting notes will be uploaded
@@ -52,7 +52,7 @@
 
 |#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
 |---|---|---|---|---|---|
-|1|Creating a Customer Meeting Notes page and uploading meeting notes|Mehmet Emre Akbulut, Halil Burak Pala|Canberk|28.03.2022 - 20:00|28.03.2022 - 18:00|
+|1|Creating a Customer Meeting Notes page and uploading meeting notes|Mehmet Emre Akbulut, Halil Burak Pala|Alper Canberk Balcı|28.03.2022 - 20:00|28.03.2022 - 18:00|
 
 
 ## Additional Notes
