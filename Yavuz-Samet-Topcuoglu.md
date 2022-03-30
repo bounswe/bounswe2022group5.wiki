@@ -60,3 +60,13 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 |9|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
 
+<details>
+<summary>Week #4 (22/03/2022 - 28/03/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) during PS hours. Received feedback from Burak Suyunu for the project requirements, scenarios, and mockups. Took notes of the feedback given and discuss the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
+|2|Attented [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). We talked about SRS and went over customer meeting notes. |30 minutes  |Meeting|
+|3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |10 minutes  |Documentation|
+</details>
+
