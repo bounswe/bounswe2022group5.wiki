@@ -50,3 +50,11 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 4 | Having a meeting to create a scenario and mockup with a subgroup of our team. | 3 hours | Documentation, Communication |
 | 5 | Participating [Meeting3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2), discussing about our scenarios and mockup design. | 1 hour | Communication |
 | 6 | Filling weekly effort table for third week. | 20 minutes | Documentation |
+
+
+## Week4 (22/03/2022 - 28/03/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), discussing about Requirements, reviewing scenario and mockups. | 1 hours | Communication |
+| 2 | Participating PS session to meet customer, getting feedback related scenario and mockups. Asking questions about undecided Requirements items to the customer | 2 hours | Communication |
