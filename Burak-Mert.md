@@ -56,5 +56,5 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
-| 1 | Participating [Meeting4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), discussing about Requirements, reviewing scenario and mockups. | 1 hours | Communication |
-| 2 | Participating PS session to meet customer, getting feedback related scenario and mockups. Asking questions about undecided Requirements items to the customer | 2 hours | Communication |
+| 1 | Participating [Meeting4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), discussing about Requirements, reviewing scenarios and mockups. | 1 hours | Communication |
+| 2 | Participating PS session to meet customer, getting feedback about scenarios and mockups. Asking questions about undecided Requirements items to the customer. | 2 hours | Communication |
