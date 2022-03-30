@@ -30,7 +30,9 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 
 # Weekly Personal Efforts
 
-## Week #1 (01/03/2022 - 07/03/2022):
+<details>
+<summary> Week #1 (01/03/2022 - 07/03/2022): </summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Researched and learned about Git and GitHub  |1.5 hours |Research|
@@ -38,8 +40,11 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |3|Created my personal wiki page| 20 minutes |Documentation|
 |4|Edited the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page in the wiki. Added template. Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/15) in order to invite my group mates to share their favorite repos. |25 minutes | Documentation|
 |5|Researched and found a useful GitHub repository and shared it with my group mates on the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) |30 minutes |Research & Documentation|
+</details>
 
-## Week #2 (08/03/2022 - 14/03/2022):
+<details>
+<summary> Week #2 (08/03/2022 - 14/03/2022):</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the first meeting of the week with the group. Which is the [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1). Get the categorization of the requirements task. | 80 minutes | Meeting|
@@ -49,7 +54,11 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |5|Attended the second meeting of the week. Which is the [Meeting 2.2](). Discussed about how we are going to manage the requirements page and the elicitation phase. Briefly reviewed the answers received by TA. Distributed the tasks of writing project requirements.| 80 minutes |Meeting|
 |6|Updated my personal wiki page and filled the weekly efforts table for the second week. |20 minutes | Documentation|
 
-## Week #3 (15/03/2022 - 21/03/2022):
+</details>
+
+<details>
+<summary> Week #3 (15/03/2022 - 21/03/2022):</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Opened the issue [#34](https://github.com/bounswe/bounswe2022group5/issues/34). According to the task of writing Search requirements that is assigned to me at the last week's meeting.| 5 minutes| Documentation|
@@ -64,9 +73,15 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |10|Reviewed the issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). |10 minutes|Review| 
 |11|Updated my personal wiki page and filled the weekly efforts table for the third week. | 15 minutes | Documentation|
 
-## Week #4 (22/03/2022 - 28/03/2022):
+</details>
+
+<details>
+<summary> Week #4 (22/03/2022 - 28/03/2022):</summary>
+
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended customer meeting with Burak Suyunu. Received some feedback about the current situation of the project. Discussed about the requirements, scenarios and mockups. After the customer meeting, we stayed a bit in order to discuss about what we are going to do with respect to the given feedback. | 120 minutes | Meeting |
 |2|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Discussed about SRS, and talked about the feedback that was given by the customer again. |30 minutes |Meeting |
 |3|Updated my personal wiki page and filled the weekly efforts table for the fourth week. | 5 minutes| Documentation|
+
+</details>
