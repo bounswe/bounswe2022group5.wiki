@@ -63,3 +63,10 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |9|Prepared the website mockups with my group mate [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).| 120 minutes| Documentation|
 |10|Reviewed the issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). |10 minutes|Review| 
 |11|Updated my personal wiki page and filled the weekly efforts table for the third week. | 15 minutes | Documentation|
+
+## Week #4 (22/03/2022 - 28/03/2022):
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended customer meeting with Burak Suyunu. Received some feedback about the current situation of the project. Discussed about the requirements, scenarios and mockups. After the customer meeting, we stayed a bit in order to discuss about what we are going to do with respect to the given feedback. | 120 minutes | Meeting |
+|2|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Discussed about SRS, and talked about the feedback that was given by the customer again. |30 minutes |Meeting |
+|3|Updated my personal wiki page and filled the weekly efforts table for the fourth week. | 5 minutes| Documentation|
