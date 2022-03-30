@@ -54,3 +54,9 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1): Took the meeting notes. Created the page and added it to the _Sidebar etc. |1 hour  |Meeting|
 |2|Attended Customer Meeting in the PS |2 hours  |Meeting|
 |3|Reviewed issues [#47](https://github.com/bounswe/bounswe2022group5/issues/47) |10 minutes |Review|
+
+### Week 5 (29/03/2022 - 04/04/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Reviewed [Glossary](https://github.com/bounswe/bounswe2022group2/wiki/Requirements#glossary), edited some typos. Added words into glossary: Tag |20 minutes |Review, Documentation|
