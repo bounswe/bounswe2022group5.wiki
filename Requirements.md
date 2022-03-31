@@ -88,7 +88,7 @@ _Plese keep alphabetic order while editing._
         * **1.1.1.1.13** Doctors should be able to provide a profile picture while registering.
         * **1.1.1.1.14** Members should be able to select an avatar while registering.
         * **1.1.1.1.15** Registered users shall be able to make their personal information public/private/protected while registering.
-        * **1.1.1.1.16** Doctors shall provide categories that they are specialized whle registering.
+        * **1.1.1.1.16** Doctors shall provide categories that they are specialized while registering.
        
     * ### 1.1.1.2 Sign-in & Sign-out
 
