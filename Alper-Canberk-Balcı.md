@@ -60,3 +60,4 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Reviewed [Glossary](https://github.com/bounswe/bounswe2022group2/wiki/Requirements#glossary), edited some typos. Added words into glossary: Tag |20 minutes |Review, Documentation|
+|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), during which we designed Use Case Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
