@@ -38,6 +38,8 @@ _Plese keep alphabetic order while editing._
 
 - **_Member_**: A registered user who has registered as a member.
 
+- **_Notification Preferences_**: A registered user's choices of whether or not getting notifications about his/her posts, or his/her comments, or his/her articles.
+
 - **_Personal Information_**: A registered user's full-name, location, medical history, weight, height and age informations.
 
 - **_Post_**: Starting content of a discussion thread in which a registered user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
@@ -140,7 +142,6 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
-        * **1.1.2.1.19** Admins should be able to delete any post or comment.
 
     * ### 1.1.2.2 Chat Bot (**)
 
@@ -161,14 +162,13 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.3.9** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
 
 * ### 1.1.3 Notifications
-    * ### 1.1.3.1 Notifications
 
-      * **1.1.3.1.1** The system shall send notifications to the users.
-      * **1.1.3.1.2** Users shall get notification after signed up.
-      * **1.1.3.1.3** Users shall get notification when their posts have commented.
-      * **1.1.3.1.4** Users shall get notification when other users comment a post that they commented.
-      * **1.1.3.1.5** Users shall get notification when other users rate their comments.
-      * **1.1.3.1.6** Users shall modify their notification preferences.
+   * **1.1.3.1** Registered users shall get notification after signed up.
+   * **1.1.3.2** Registered users shall get notification when their posts have commented.
+   * **1.1.3.3** Registered users shall get notification when other users comment a post that they commented.
+   * **1.1.3.4** Registered users shall get notification when other users upvoted their comments.
+   * **1.1.3.5** Registered users shall get notification when other users upvoted their articles.
+   * **1.1.3.6** Registered users shall be able to modify their notification preferences.
 
 ## 1.2 System Requirements
 
