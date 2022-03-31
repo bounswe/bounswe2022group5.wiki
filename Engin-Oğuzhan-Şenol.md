@@ -40,5 +40,9 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |3|Created [issue #45](https://github.com/bounswe/bounswe2022group5/issues/45) for the scenario and mockups.|15 minutes |Task|
 |4|Created a template for the [Scenario #3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3).|1 hour|Task|
 |5|Created a persona and scenario for the use case|90 minutes |Task|
-|6|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1). Discussed what we have done this week.|25 minutes|Meeting|
+|6|Attended [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2). Discussed what we have done this week.|25 minutes|Meeting|
 
+## Week 2 (23.03.2022 - 30.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
