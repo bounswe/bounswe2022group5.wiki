@@ -37,15 +37,12 @@
 **7.** Brad gets knowledged about his issue and rates the article.
 ## Acceptance Criteria
 - **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-- **1.1.2.4.4**: Unregistered users and members shall not be able to create articles in _Articles_.
-- **1.1.2.4.8**: Users shall be able to read articles.
-- **1.1.2.4.10**: Users shall be able to filter articles by tags which describes which medical major the article is about.
-- **1.1.2.4.11**: Users shall be able to do semantic search in _Articles_.
+- **1.1.2.3.4**: Unregistered users and members shall not be able to create articles in _Articles_.
+- **1.1.2.3.8**: Users shall be able to read articles.
 - **1.2.1.1.1**: System shall provide a searching mechanism that all users can use to search.
-- **1.2.1.1.2**: System shall provide a searching mechanism that searches content in the context of illnesses, symptoms, and drugs.
-- **1.2.1.1.7**: System shall provide a searching mechanism that allows searches among posts with semantic tags and keywords.
-- **1.2.1.2.1**: System shall list articles with an option of 10, 20, 50 items per page.
-- **1.2.1.2.2**: System shall list the results of the search with an option of 10, 20, 50 items per page.
+- **1.2.1.1.2**: System shall provide a searching mechanism that searches discussion threads and articles by categories.
+- **1.2.1.1.3**: System shall provide a searching mechanism that searches discussion threads and articles by tags.
+- **1.2.1.1.9**: System shall provide a searching mechanism that allows searches among discussion threads and articles with semantic tags and keywords.
 # Mockups
 1 - He opens the home page of the web site.
 ![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
