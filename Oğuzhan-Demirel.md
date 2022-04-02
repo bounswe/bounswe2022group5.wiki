@@ -47,3 +47,9 @@ Mail: oguzhan.demirel@boun.edu.tr
 |3|Meeting for issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). Created Scenario 1 and its mockup with subgroup of our team. |5 hours |Meeting, Documentation|
 |4|Reviewed the issue [#32](https://github.com/bounswe/bounswe2022group5/issues/32).  |20 minutes |Review|
 |5|Added weekly effort table.  |45 minutes |Documentation|
+
+## Week 4 (22/03/2022 - 28/03/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Participated [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed the project requirements, also scenarios and mockups.  |1 hour|Meeting|
