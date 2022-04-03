@@ -52,7 +52,7 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1): Took the meeting notes. Created the page and added it to the _Sidebar etc. |1 hour  |Meeting|
-|2|Attended Customer Meeting in the PS |2 hours  |Meeting|
+|2|Attended [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1) in the PS |2 hours  |Meeting|
 |3|Reviewed issues [#47](https://github.com/bounswe/bounswe2022group5/issues/47) |10 minutes |Review|
 
 ### Week 5 (29/03/2022 - 04/04/2022)
@@ -60,4 +60,8 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Reviewed [Glossary](https://github.com/bounswe/bounswe2022group2/wiki/Requirements#glossary), edited some typos. Added words into glossary: Tag |20 minutes |Review, Documentation|
-|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), during which we designed Use Case Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
+|2|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) in the PS. |2 hours  |Meeting|
+|3|Took some meeting notes in the Customer Meeting 2 and shared the screen afterwards. I made my additions to the [Customer Meeting 2 Meeting Notes](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) according to the issue [#49](https://github.com/bounswe/bounswe2022group5/issues/49). |20 minutes |Documentation|
+|4|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), during which we designed Use Case Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
+
+
