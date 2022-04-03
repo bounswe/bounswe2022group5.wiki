@@ -31,8 +31,8 @@ My E-Mail: bestasbengin@gmail.com
 |2|Analyzed last year's Requirements Elacitation pages.|30 Minutes|Research|
 |3|Contributed to Requirements Elicitation by filling the User requirements.|1.5 Hours|Task|
 |4|Set up a template for Requirements Elicitation page and organized it.|1 Hour|Documentation|
-|5|Created issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|10 Minutes|Documentation|
-|6|Closed issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|5 Minutes|Documentation|
+|5|Created issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|20 Minutes|Documentation|
+|6|Closed issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|15 Minutes|Documentation|
 
 ## Week 3 (15.03.2022 - 21.03.2022)
 |#|Task|Duration|Type of Work|
