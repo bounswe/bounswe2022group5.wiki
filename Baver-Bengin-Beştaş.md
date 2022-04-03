@@ -40,7 +40,7 @@ My E-Mail: bestasbengin@gmail.com
 |1|Attended to [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2).|3.5 Hours|Meeting|
 |2|Discovered various discord bots through the web.|40 Minutes|Research|
 |3|Edited User Requirements section of Requirements Elacitation.|1 Hour|Task|
-|4|Organized the positions of the sentences.|20 Minutes|Documentation|
+|4|Organized the positions of the sentences in User Requirements.|20 Minutes|Documentation|
 |5|Got assigned to issue [#33](https://github.com/bounswe/bounswe2022group5/issues/33) and commented on it.|15 Minutes|Documentation|
 |6|Reviewed issue [#38](https://github.com/bounswe/bounswe2022group5/issues/38) and commented my opinions as a reviewer.|30 Minutes|Documentation|
 
