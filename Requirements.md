@@ -148,6 +148,7 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.2.1** Registered users shall be able to ask a question to the chatbot at any time.
         * **1.1.2.2.2** Registered users shall be able to see previous conversations with chatbot.
         * **1.1.2.2.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
+        * **1.1.2.2.4** Registered users shall be able to ask some sort of questions that lead to related posts and articles.
 
      * ### 1.1.2.3 Articles
         
@@ -240,6 +241,7 @@ _Plese keep alphabetic order while editing._
         * **1.2.4.2.4** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
         * **1.2.4.2.5** Chatbot shall be able to run for multiple users at the same time.
         * **1.2.4.2.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
+        * **1.2.4.2.7** Chatbot shall use labels to find posts and articles related to questions.
 
     * ### 1.2.4.3 Articles
 
