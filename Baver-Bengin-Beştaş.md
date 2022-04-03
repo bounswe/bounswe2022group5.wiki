@@ -44,3 +44,8 @@ My E-Mail: bestasbengin@gmail.com
 |5|Got assigned to issue [#33](https://github.com/bounswe/bounswe2022group5/issues/33) and commented on it.|15 Minutes|Documentation|
 |6|Reviewed issue [#38](https://github.com/bounswe/bounswe2022group5/issues/38) and commented my opinions as a reviewer.|30 Minutes|Documentation|
 
+## Week 4 (22.03.2022 - 28.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1).|1 Hour|Meeting|
+|2|Added two bots to our Discord channel that we needed.|20 Minutes|Research|
