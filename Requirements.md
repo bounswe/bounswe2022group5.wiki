@@ -243,7 +243,7 @@ _Plese keep alphabetic order while editing._
         * **1.2.4.2.5** Chatbot shall be able to run for multiple users at the same time.
         * **1.2.4.2.6** Chatbot shall collect information about user behavior from conversations to advance chatbot accuracy and performance.
         * **1.2.4.2.7** Chatbot shall use labels to find posts and articles related to questions.
-        * **1.2.4.2.8** Chatbot shall offer some suggestions after the query including related tags to the discomfort and links to related articles and post under the given tags.
+        * **1.2.4.2.8** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
 
     * ### 1.2.4.3 Articles
 
