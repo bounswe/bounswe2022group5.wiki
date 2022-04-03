@@ -31,6 +31,7 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2)
 - [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1)
 - [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1)
+- [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2)
 ## Customer Meeting Notes
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
 - [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2)
