@@ -64,5 +64,6 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |3|Took some meeting notes in the Customer Meeting 2 and shared the screen afterwards. I made my additions to the [Customer Meeting 2 Meeting Notes](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) according to the issue [#49](https://github.com/bounswe/bounswe2022group5/issues/49). |20 minutes |Documentation|
 |4|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), during which we designed Use Case Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
 |5|Reviewed issues [#48](https://github.com/bounswe/bounswe2022group5/issues/48) |20 minutes |Review|
+|6|Made my contributions to issue [#50](https://github.com/bounswe/bounswe2022group5/issues/50), where I documented my actions in the comments. We edited Chatbot Requirements via discussing about it with Emre. |40 minutes |Documentation|
 
 
