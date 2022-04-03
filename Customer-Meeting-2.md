@@ -55,6 +55,12 @@ ask follow up questions until it reaches a leaf node/answer."
 
 4. Make clear what will be the sorting mechanism of comments in the Forum. Will you use date or number of upvotes?
 
+5. Make the terms; User, Registered User, Member more clear in the requirements.
+
+6. In requirement 1.1.1.1.5 change the requirement of sign-up with real names in terms of members. It is not consistent with the anonymousness property.
+
+7. Elaborate more that the terms synonyms and similar words in the search requirements.
+
 
 ## Questions to Customer
 
