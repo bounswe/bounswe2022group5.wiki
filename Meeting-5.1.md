@@ -50,7 +50,7 @@
 |#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
 |---|---|---|---|---|---|
 |1|Creating a Customer Meeting Notes page and uploading gathered meeting notes for Customer Meeting 2. |Sinan Kerem Gündüz, Halil Burak Pala, Alper Canberk Balcı|Oğuzhan Demirel, Burak Mert|03.04.2022 - 20:00|03.04.2022 - 18:00|
-|2|Chatbot Requirements will be edited according to the recent Meetings and Customer Meetings. |Mehmet Emre Akbulut, Alper Canberk Balcı|Bengin, Oğuzhan Şenol|03.04.2022 - 20:00|03.04.2022 - 18:00|
+|2|Chatbot Requirements will be edited according to the recent Meetings and Customer Meetings. |Mehmet Emre Akbulut, Alper Canberk Balcı|Baver Bengin Beştaş, Oğuzhan Şenol|03.04.2022 - 20:00|03.04.2022 - 18:00|
 |3|Accepted Criteria of Scenarios and Mockups will be reviewed because of the changes in the requirements. |Buse Tolunay, Yavuz Samet Topcuoglu|Alper Canberk Balcı, Kardelen Demiral|03.04.2022 - 20:00|03.04.2022 - 18:00|
 |4|Requirements: Following Tags, which provides personilized home/forum page. |Mehmet Akif, Oğuzhan Şenol |Oğuzhan Demirel|03.04.2022 - 20:00|03.04.2022 - 18:00|
 
