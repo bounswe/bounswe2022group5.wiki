@@ -29,11 +29,19 @@
 
 ## Agenda
 
-- Getting feedbacks about requirements
-- Asking some questions about the project
+- A team discussion to review requirements until the customer came.
+- Getting feedbacks about requirements.
+- Asking some questions about the project.
 
 ## Discussion
 
+- Review on the requirements:
+   - Some of the chatbot requirements (1.2.4.2.1, 1.2.4.2.6) assumes chatbot will have NLP and relearning, which we decide the opposite and have a simple decision tree.
+   - For example, "chatbot will propose questions to find out what is the discomfort registered user has, and 
+ask follow up questions until it reaches a leaf node/answer."
+   - It will ask questions to the user, which they will choose their response via clicking on the given answers, and new questions comes until an answer is reached.
+   - Answer will be **tags**, which the user can look under for the posts that has that tags. Also, **suggested posts or articles** in the form of links to them in the application.
+   - Appropriate naming complying to the glossary is a needed review.
 - Requirements were presented and feedbacks were taken.
 - Some unclear parts were asked
 
