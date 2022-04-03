@@ -26,7 +26,7 @@ My E-Mail: bestasbengin@gmail.com
 
 ## Week 2 (08.03.2022 - 14.03.2022)
 |#|Task|Duration|Type of Work|
-|---|---|---|---|
+|---|:---:|---|---|
 |1|Attended to [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).|4 Hours|Meeting|
 |2|Analyzed last year's Requirements Elacitation pages.|30 Minutes|Research|
 |3|Contributed to Requirements Elicitation by filling the User requirements.|1.5 Hours|Task|
@@ -49,3 +49,12 @@ My E-Mail: bestasbengin@gmail.com
 |---|---|---|---|
 |1|Attended to [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1).|1 Hour|Meeting|
 |2|Added two bots to our Discord channel that we needed.|20 Minutes|Research|
+
+## Week 5 (09.03.2022 - 04.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) and [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2).|5 Hours|Meeting|
+|2|Attended to [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2).|2 Hours|Meeting|
+|3|Organized the Discord channel and added necessary text/voice channels that we needed.|15 Minutes|Research|
+|4|Helped designing the Use Case Diagram in the meetings.|5 Hours|Meeting, Documentation|
+|5|Reviewed issue [#50](https://github.com/bounswe/bounswe2022group5/issues/50) and commented my opinions as a reviewer.|30 Minutes|Documentation|
