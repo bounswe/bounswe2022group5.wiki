@@ -65,7 +65,7 @@
 
 ## Next Meeting Info
 
-### Date : 02/04/2022 21:00
+### Date : 03/04/2022 21:00
 ### Duration: 60 minutes
 
 ### Platform : Discord
