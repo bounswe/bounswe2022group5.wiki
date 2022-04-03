@@ -142,6 +142,9 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
+        * **1.1.2.1.19** Registered users should be able to follow tags and categories.
+        * **1.1.2.1.20** Registered users should be able to view their followed tags and categories.
+        * **1.1.2.1.21** Registered users should be able to unfollow previously followed tags and categories.
 
     * ### 1.1.2.2 Chat Bot (**)
 
@@ -233,6 +236,7 @@ _Plese keep alphabetic order while editing._
         * **1.2.4.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
         * **1.2.4.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
         * **1.2.4.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
+        * **1.2.4.1.11** System shall provide a personalized home page to registered users including posts about their followed tags and categories.
 
     * ### 1.2.4.2 Chat Bot (**)
 
