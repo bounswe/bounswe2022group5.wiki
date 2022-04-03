@@ -17,9 +17,19 @@ My E-Mail: bestasbengin@gmail.com
 ## Week 1 (01.03.2022 - 07.03.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Researched the web and got to know github in general.|2 Hours|Research|
-|2|Attended to [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). We met and introduced ourselves, and I got my personal tasks.|3 Hours|Meeting|
-|3|Created and modified my [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F).|40 Minutes|Documentation|
-|4|Added my favorite repository to [Repositories We Like](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).|1 Hour|Documentation|
-|5|Created our Discord server with [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert). Closed the issue about creating our Discord communication channel.|1 Hour|Task|
+|1|Attended to [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). We met and introduced ourselves, and I got my personal tasks.|3 Hours|Meeting|
+|2|Researched the web and got to know github in general.|2 Hours|Research|
+|3|Created our Discord server with [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert). Closed the issue about creating our Discord communication channel.|1 Hour|Task|
+|4|Created and modified my [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F).|40 Minutes|Documentation|
+|5|Added my favorite repository to [Repositories We Like](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).|1 Hour|Documentation|
 |6|Created an issue about the state of our Discord channel and what we can do to improve it. Assigned necessary people.|10 Minutes|Communication|
+
+## Week 2 (08.03.2022 - 14.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).|4 Hours|Meeting|
+|2|Analyzed last year's Requirements Elacitation pages.|30 Minutes|Research|
+|3|Contributed to Requirements Elicitation by filling the User requirements.|1.5 Hours|Task|
+|4|Set up a template for Requirements Elicitation page and organized it.|1 Hour|Documentation|
+|5|Created issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|10 Minutes|Documentation|
+|6|Closed issues [#26](https://github.com/bounswe/bounswe2022group5/issues/26), [#28](https://github.com/bounswe/bounswe2022group5/issues/28), and [#29](https://github.com/bounswe/bounswe2022group5/issues/29).|5 Minutes|Documentation|
