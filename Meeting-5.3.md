@@ -41,6 +41,7 @@
 ## Action Items 
 
 |#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
+|---|---|---|---|---|---|
 |1|Sequence Diagram: Doctor Verification|Engin Oğuzhan Şenol, Halil Burak Pala, Sinan Kerem Gündüz|Buse Tolunay|06.04.2022 15.00|06.04.2022 12.00|
 |2|Sequence Diagram: Propose article|Kardelen Demiral, Buse Tolunay,Mehmet Emre Akbulut|Sinan Kerem Gündüz|06.04.2022 15.00|06.04.2022 12.00|
 |3|Sequence Diagram: Approve article|Mehmet Emre Akbulut, Alper Canberk Balcı, Engin Oğuzhan Şenol|Halil Burak Pala|06.04.2022 15.00|06.04.2022 12.00|
