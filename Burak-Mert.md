@@ -58,3 +58,12 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | :---: | :---: | :---: | :---: |
 | 1 | Participating [Meeting4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1), discussing about Requirements, reviewing scenarios and mockups. | 1 hours | Communication |
 | 2 | Participating PS session to meet customer, getting feedback about scenarios and mockups. Asking questions about undecided Requirements items to the customer. | 2 hours | Communication |
+
+
+## Week5 (29/03/2022 - 04/04/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1), reviewing customer meeting results, first thoughts on Software Design, thinking about new Chatbot requirements. | 2.5 hours | Communication |
+| 2 | Participating [Meeting5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2), creating Use Case Diagram with all team members, personally concentrating on sign-up part and view settings hierarchy, starting to think about Class Diagram. | 2 hours | Communication, Documentation |
+| 3 | Participating [Meeting5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2), reviewing our effort on Use Case Diagram, creating Class Diagram with all team members, discussing about controversial parts of the Class Diagram, personally concentrating on Image, Date and NotificationSystem classes, deciding on Sequence Diagram cases and distributing them among us. | 4 hours | Communication, Documentation |
