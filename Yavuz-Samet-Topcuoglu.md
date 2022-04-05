@@ -70,3 +70,18 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 |3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |10 minutes  |Documentation|
 </details>
 
+<details>
+<summary>Week #5 (29/03/2022 - 04/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) during PS hours. Asked some questions and received feedback from Burak Suyunu on the project requirements. Took notes of the feedback given and discuss the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
+|2|Attented [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). We discussed the homework given and started to draw Use Case Diagram during the meeting on a collective online chart. |150 minutes  |Meeting|
+|3|I edited the Acceptance Criteria of Scenarios and Mockups as I covered in [issue #48](https://github.com/bounswe/bounswe2022group5/issues/48). The reason of the editing was contradictions between Use Case Diagram and requirements. Some requirements are changed during the [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) which led to need of change of Acceptance Criteria. |60 minutes  |Documentation|
+|4|Attented [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). The Use Case Diagram is finished and drawing of Class Diagram is started during the meeting on a collective online chart. |120 minutes  |Meeting|
+|5|Attented [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). The Class Diagram is finished during the meeting on a collective online chart and division of labour is done for Sequence Diagrams in which I am an assignee for 3 of them, as well as 2 review tasks. |240 minutes  |Meeting|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+
+Note: Additional efforts on Diagrams can be found on Week #6 since some work is done on the following Tuesday. 
+</details>
+
