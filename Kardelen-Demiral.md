@@ -75,6 +75,7 @@ Here is a photo of me 😊
 |5|Attended [meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Worked on the use-case diagram together with the group members. Asked questions that comes to our minds about how to design it correctly to the instructer through Slack. Got response. Finished the use-case diagram. |2 hours| Meeting, Documentation|
 |6|Attended [meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Worked on the class diagrams together with the group members. Finished it. |4 hours| Meeting, Documentation|
 |7|Opened the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54) for creating a sequence diagram for proposing an article. Assigned it to myself and two other teammates. |10 minutes| Documentation|
+|8|Updated my personal wiki page adding weekly effort table.  |30 minutes |Documentation|
 
 
 
