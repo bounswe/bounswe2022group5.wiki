@@ -11,6 +11,18 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 5 (29/03/2022 - 04/04/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Added, edited and deleted some requirements to create a consistent notation in [Requirements page](https://github.com/bounswe/bounswe2022group5/wiki/Requirements), added some words to the glossary. |2 hours|Documentation|
+|2|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) and took notes during the meeting.|2 hours|Communication|
+|3|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/49) about creating a page for Customer Meeting 2 and uploaded meeting notes.|10 minutes|Documentation|
+|4|Created a page for [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) and uploaded meeting notes.|20 minutes|Documentation|
+|5|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) in which we started creating the use case diagram. I contributed to the creation of use cases.|3 hours|Communication, Documentation|
+|6|Attended [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) in which we continued and finished creating the use case diagram. I contributed to the creation of use cases.|2.5 hours|Communication, Documentation|
+|7|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) in which westarted and finished creating the class diagram. I contributed to the creation of the class diagram.|4 hours|Communication, Documentation|
+
 ## Week 4 (22/03/2022 - 28/03/2022)
 
 | #  | Task | Duration | Type of Work |
