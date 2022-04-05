@@ -82,6 +82,6 @@ Hi, I am Yavuz Samet. I am a 3rd-year computer engineering student at [Bogazici 
 |5|Attented [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). The Class Diagram is finished during the meeting on a collective online chart and division of labour is done for Sequence Diagrams in which I am an assignee for 3 of them, as well as 2 review tasks. |240 minutes  |Meeting|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
 
-Note: Additional efforts on Diagrams can be found on Week #6 since some work is done on the following Tuesday. 
+Note: Additional efforts on Diagrams can be found on Week #6 since some work is done on the following week after extension. 
 </details>
 
