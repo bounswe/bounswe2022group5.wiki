@@ -32,7 +32,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
 |4|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
 
-## Week 3 (15.03.2022 - 22.03.2022)
+## Week 3 (15.03.2022 - 21.03.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1).Took responsibility for scenario and mockups for a patient which opens an article and read it.|130 minutes|Meeting|
@@ -42,7 +42,15 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |5|Created a persona and scenario for the use case|90 minutes |Task|
 |6|Attended [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2). Discussed what we have done this week.|25 minutes|Meeting|
 
-## Week 4 (23.03.2022 - 30.03.2022)
+## Week 4 (22.03.2022 - 28.03.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
+
+## Week 5 (29.03.2022 - 04.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Get feedback about requirements.|2 hours|Meeting|
+|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Designed the Use-Case Diagram as a group for our project.|2.5 hours|Meeting|
+|3|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Designed the Class Diagram as a group for our project.|4 hours|Meeting|
+|4|Created [Issue #57](https://github.com/bounswe/bounswe2022group5/issues/57) for creating a sequence diagram for doctor verification.|5 minutes|Task|
