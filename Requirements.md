@@ -30,13 +30,13 @@ _Plese keep alphabetic order while editing._
 
 - **_Downvote_**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
 
-- **_Follow_**: To be interested about a tag/category and want to track new posts and comments about this tag/category. 
+- **_Follow_**: To be interested about a tag/category and want to track new discussion threads and articles about this tag/category. 
 
 - **_Forum_**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
 
 - **_Guest User_**: A user who hasn't registered to the application and does not have an account.
 
-- **_Home Page_**: The first page users see when they open the website/app. It is a forum page including recent posts.
+- **_Home Page_**: The first page users see when they open the website/app. It is a personalized page for registered users including recent discussion threads and articles about their followed tags.
 
 - **_Medical History_**: A member's past illnesses, allergies, chronic diseases, undergone operations, and used drugs. Registered users can add these information to their profile pages.
 
@@ -125,6 +125,10 @@ _Plese keep alphabetic order while editing._
         * **1.1.1.4.7** Registered users be able to delete their accounts.
         * **1.1.1.4.8** Registered users be able to modify their passwords confirming their old passwords.
 
+    * ### 1.1.1.5 Following Tags/Categories
+        * **1.1.1.5.1** Registered users shall be able to follow tags and categories.
+        * **1.1.1.5.2** Registered users shall be able to view their followed tags and categories.
+        * **1.1.1.5.3** Registered users shall be able to unfollow previously followed tags and categories.
 
 * ### 1.1.2 Platforms
 
@@ -148,9 +152,6 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
-        * **1.1.2.1.19** Registered users shall be able to follow tags and categories.
-        * **1.1.2.1.20** Registered users shall be able to view their followed tags and categories.
-        * **1.1.2.1.21** Registered users shall be able to unfollow previously followed tags and categories.
 
     * ### 1.1.2.2 Chat Bot (**)
 
@@ -257,6 +258,10 @@ _Plese keep alphabetic order while editing._
 
         * **1.2.4.3.1** System shall provide an article proposal mechanism for members.
         * **1.2.4.3.2** System shall provide an article approval mechanism for articles written by members.
+
+* ### 1.2.5 Home Page
+    * **1.2.5.1** System shall provide a personalized home page to registered users including recent discussion threads and articles about their followed tags and categories.
+
 
 # 2. Non-Functional Requirements
 
