@@ -84,3 +84,17 @@ I'm excited for next week 🚀 🚀
 |2|Attended the customer meeting in the PS session. Received feedback for our requirements, scenarios and mockups. Took a note of the feedback given. After the TA left the meeting room, made a discussion about the given feedback and what to do next with the group members. | 2 hours | Meeting, Discussion|
 |3| [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala) and I have opened the issue [#47](https://github.com/bounswe/bounswe2022group5/issues/47) and created a page for customer meeting documentation. | 1 hour | Documentation|
 </details>
+<details>
+<summary>Week #5 (29/03/2022 - 04/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) during PS hours. Asked some questions and received feedback from Burak Suyunu on the project requirements. Took notes of the feedback given and discuss the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
+|2|Attented [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). We discussed the homework given and started to draw Use Case Diagram during the meeting on a collective online chart. |150 minutes  |Meeting|
+|3|I have edited Chatbot Requirements with [Canberk](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1) [issue #50](https://github.com/bounswe/bounswe2022group5/issues/50). After the customer meeting we did some changes related to feedbacks. Also we reviewed the requirements in [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) |60 minutes  |Documentation|
+|4|Attented [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). The Use Case Diagram is finished and drawing of Class Diagram is started during the meeting on a collective online chart. |120 minutes  |Meeting|
+|5|Attented [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). The Class Diagram is finished during the meeting on a collective online chart and division of labour is done for Sequence Diagrams in which I am an assignee for 3 of them, as well as 2 review tasks. |220 minutes  |Meeting|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
+
+Note: Additional efforts on Diagrams can be found on Week #6 since some work is done on the following week after extension. 
+</details>
