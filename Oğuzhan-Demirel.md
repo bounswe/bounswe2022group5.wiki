@@ -21,8 +21,8 @@ Mail: oguzhan.demirel@boun.edu.tr
 |---|---|---|---|
 |1|Participated [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1) and met with the team.   |3 hours  |Meeting|
 |2|Created my personal wiki page.  |45 minutes |Documentation|
-|3|Researched about the Git and Github and found a nice video: [Git vs. GitHub: What's the difference?](https://www.youtube.com/watch?v=wpISo9TNjfU). |75 minutes  |Research|
-|4|Learned markdown language basics such as creating a code segment, making lists etc.|60 minutes|Research|
+|3|Researched about the Git and Github and found a nice video: [Git vs. GitHub: What's the difference?](https://www.youtube.com/watch?v=wpISo9TNjfU). |1 hour 15 minutes  |Research|
+|4|Learned markdown language basics such as creating a code segment, making lists etc.|1 hour|Research|
 |5|Suggested an open source project to our [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).  |1 hour |Research|
 |6|Participated [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2).|1 hour|Meeting|
 |7|Edited communication plan page and closed the [issue](https://github.com/bounswe/bounswe2022group5/issues/3).|45 minutes|Documentation| 
@@ -33,7 +33,7 @@ Mail: oguzhan.demirel@boun.edu.tr
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Participated [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).   |2 hours 30 minutes|Meeting|
-|2|Opened an [issue](https://github.com/bounswe/bounswe2022group5/issues/19) and researched about the W3C Web Data Model.|3 Hours|Research|
+|2|Opened an [issue](https://github.com/bounswe/bounswe2022group5/issues/19) and researched about the W3C Web Data Model.|3 hours|Research|
 |3| I added the research results to the [Research Page](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)|45 minutes |Documentation|
 |4|Reviewed the issue [#25](https://github.com/bounswe/bounswe2022group5/issues/25).  |20 minutes |Review|
 |5|Added weekly effort table.  |45 minutes |Documentation|
@@ -43,7 +43,7 @@ Mail: oguzhan.demirel@boun.edu.tr
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Participated [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1) and [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2).   |3 hours 30 minutes|Meeting|
-|2|Opened an [issue](https://github.com/bounswe/bounswe2022group5/issues/36) and researched about Interface and its requirements.|2 Hours|Research, Documentation|
+|2|Opened an [issue](https://github.com/bounswe/bounswe2022group5/issues/36) and researched about Interface and its requirements.|2 hours|Research, Documentation|
 |3|Meeting for issue [#44](https://github.com/bounswe/bounswe2022group5/issues/44). Created Scenario 1 and its mockup with subgroup of our team. |5 hours |Meeting, Documentation|
 |4|Reviewed the issue [#32](https://github.com/bounswe/bounswe2022group5/issues/32).  |20 minutes |Review|
 |5|Added weekly effort table.  |45 minutes |Documentation|
@@ -53,3 +53,14 @@ Mail: oguzhan.demirel@boun.edu.tr
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Participated [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed the project requirements, also scenarios and mockups.  |1 hour|Meeting|
+
+## Week 5 (29/03/2022 - 04/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Got feedback about requirements and discussed with the team.  |2 hours|Meeting|
+|2|Participated [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) and discussed about chatbot requirements. Reviewed customer meeting notes. |2 hours 30 minutes|Meeting|
+|3|Looked over the old repositories for use case, class and sequence diagram. |1 hour |Research|
+|4|Participated [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Created Use Case Diagram with the team. I focused on creating post and articles hierarchy. |2 hours |Meeting, Documentation|
+|5|Participated [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Reviewed Use Case Diagram and started Class Diagram with the team. I focused on Comment and Post classes. Decided sequence diagrams and distribute among the team members. |4 hours |Meeting, Documentation|
+|6|Added weekly effort table.  |45 minutes |Documentation|
