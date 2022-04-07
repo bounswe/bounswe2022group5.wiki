@@ -5,6 +5,17 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+### Week 5 (29/03/2022 - 04/04/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Participated [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) and got feedback about the requirements and the state of the project. Discussed with team members about the feedback.|2 hours|Meeting|
+|2|Participated [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) and beginned with other group members to work on the use case diagram.|2.5 hours|Meeting|
+|3|Done research about how to prepare use case and class diagrams, inspecting examples in the old repositories.|1 hour|Research|
+|4|Participated [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2) and finished use case diagrams with group members. Started to work on the use class diagrams.|3 hours|Meeting|
+|5|Participated [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3) and finished class diagrams and rewiewed use case and class diagrams.|3 hours|Meeting|
+|6|Edited requirements page according to issue [#51](https://github.com/bounswe/bounswe2022group5/issues/51) by adding requirements about following tags and personalized home page and necessary words to glossary according to action item #4 in [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1#action-items).|1 hour|Documentation|
+|7|Edited my personal wiki page by adding [weekly effort table](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz#week-5-29032022---04042022) for week 5|30 min|Documentation|
+
 ### Week 4 (22/03/2022 - 28/03/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
