@@ -85,3 +85,16 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |3|Updated my personal wiki page and filled the weekly efforts table for the fourth week. | 5 minutes| Documentation|
 
 </details>
+
+<details>
+<summary> Week #5 (29/03/2022 - 04/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [customer meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) with Burak Suyunu. Received feedbacks about the requirements and some changes made according to the last feedback. |120 minutes | Meeting |
+|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) with all group mates. Discussed about the use case, class diagram process and started doing use case diagrams with an online chart site.|150 minutes |Meeting |
+|3|I edited the [customer meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) notes according to the notes that I have taken during the customer meeting. | 30 minutes |Documentation| 
+|4|Attended [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Continued the process of use case diagrams. Completed use case diagrams with the whole effort of the team during the meeting. Started briefly doing the class diagrams.| 120 minutes| Meeting|
+|5|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Continued the process of class diagrams and complete the first version of the diagram with the great effort of the every team member. Discussed about the sequence diagrams and tried to divide the labor equally among teammates. I have been assigned 3 of the sequence diagrams as assignee and 1 of the diagram as a reviewer. |240 minutes | Meeting|
+|6|Updated my personal wiki page and filled the weekly efforts table for the fourth week. | 10 minutes| Documentation|
+</details>
