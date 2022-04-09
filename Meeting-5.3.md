@@ -54,8 +54,8 @@
 |10|Sequence Diagram: Modify personal info|Yavuz Samet Topcuoglu, Buse Tolunay, Mehmet Akif Yılmaz|Oğuzhan Demirel|10.04.2022 15.00|10.04.2022 12.00|
 |11|Sequence Diagram: Edit post, adding location|Alper Canberk Balcı, Kardelen Demiral,Oğuzhan Demirel|Burak Mert|10.04.2022 15.00|10.04.2022 12.00|
 |12|Sequence Diagram: Edit post, doctor adding tag|Mehmet Akif Yılmaz, Burak Mert, Baver Bengin Beştaş|Kardelen Demiral|10.04.2022 15.00|10.04.2022 12.00|
-|13|Use Case Diagram: Page will be opened, document will be uploaded|Alper Canberk Balcı|Yavuz Samet Topcuoglu|06.04.2022 15.00|06.04.2022 12.00|
-|14|Class Diagram: Page will be opened, document will be uploaded|Halil Burak Pala|Sinan Kerem Gündüz|06.04.2022 15.00|06.04.2022 12.00|
+|13|Use Case Diagram: Page will be opened, document will be uploaded|Alper Canberk Balcı|Yavuz Samet Topcuoglu|14.04.2022 15.00|14.04.2022 12.00|
+|14|Class Diagram: Page will be opened, document will be uploaded|Halil Burak Pala|Sinan Kerem Gündüz|14.04.2022 15.00|14.04.2022 12.00|
 
 ## Additional Notes
 
