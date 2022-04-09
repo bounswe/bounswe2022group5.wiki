@@ -45,3 +45,9 @@ You can find more details about [our communication plan](https://github.com/boun
     * [Requirements template and useful tips from previous repositories](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories)
     * [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api)
     * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)
+## Requirements
+- [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
+## Scenarios and Mockups
+- [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
+- [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
+- [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
