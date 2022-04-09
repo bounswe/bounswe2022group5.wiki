@@ -50,7 +50,7 @@ My E-Mail: bestasbengin@gmail.com
 |1|Attended to [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1).|1 Hour|Meeting|
 |2|Added two bots to our Discord channel that we needed.|20 Minutes|Research|
 
-## Week 5 (09.03.2022 - 04.04.2022)
+## Week 5 (29.03.2022 - 04.04.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended to [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1), [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2), and [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3).|9 Hours|Meeting|
@@ -58,3 +58,8 @@ My E-Mail: bestasbengin@gmail.com
 |3|Organized the Discord channel and added necessary text/voice channels that we needed.|15 Minutes|Research|
 |4|Helped designing the Use Case Diagram in the meetings.|5 Hours|Meeting, Documentation|
 |5|Reviewed issue [#50](https://github.com/bounswe/bounswe2022group5/issues/50) and commented my opinions as a reviewer.|30 Minutes|Documentation|
+
+## Week 6 (05.04.2022 - 11.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1).|2.5 Hours|Meeting|
