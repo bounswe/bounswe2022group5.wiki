@@ -68,3 +68,11 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |7|Attended [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2), during which we designed Use Case Diagram and started on Class Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |2.5 hours  |Meeting, Documentation|
 |7|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3), during which we designed Class Diagram and reviewed Use Case Diagram: Took the meeting notes. Created the page and added it to the _Sidebar etc. |4 hours  |Meeting, Documentation|
 
+### Week 6 (05/03/2022 - 11/03/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1): Took the meeting notes. Created the page and added it to the _Sidebar etc. |2 hour  |Meeting|
+|2|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3) in the PS. Took the meeting notes. Created the page and added it to the _Sidebar etc. Issue [#64](https://github.com/bounswe/bounswe2022group5/issues/64)|2 hours  |Meeting|
+|3|Opened issue [#59](https://github.com/bounswe/bounswe2022group5/issues/59) created the related Sequence Diagram.|2 hours |Documentation|
+|4|Reviewed issues, made contributions to the related Sequence Diagrams. [#56](https://github.com/bounswe/bounswe2022group5/issues/56), [#53](https://github.com/bounswe/bounswe2022group5/issues/53)  |1 hour |Review, Documentation|
