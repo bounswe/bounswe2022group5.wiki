@@ -62,4 +62,4 @@ My E-Mail: bestasbengin@gmail.com
 ## Week 6 (05.04.2022 - 11.04.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended to [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1).|2.5 Hours|Meeting|
+|1|Attended to [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1) and [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2).|5 Hours|Meeting|
