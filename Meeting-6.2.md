@@ -1,0 +1,55 @@
+# Meeting 6.2   
+
+## Meeting Information 
+
+### Date : 11/04/2022 21:00 - 23:00
+### Duration: 2 hours
+### Platform : Discord
+
+## Participants 
+
+- [X] Alper Canberk Balcı
+- [X] Halil Burak Pala
+- [X] Mehmet Emre Akbulut
+- [X] Sinan Kerem Gündüz
+- [X] Kardelen Demiral
+- [X] Yavuz Samet Topçuoğlu
+- [X] Mehmet Akif Yılmaz
+- [X] Burak Mert
+- [X] Engin Oğuzhan Şenol
+- [X] Baver Bengin Beştaş
+- [X] Oğuzhan Demirel
+- [X] Buse Tolunay 
+
+
+## Description
+
+- Homework, Milestone and Project Plan
+
+## Agenda
+
+- Milestone 1, project plan and RAM (most of the RAM is complete)
+
+## Discussion
+
+- Milestone 1, project plan, and remaining editions 
+
+## Action Items 
+
+|#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
+|---|---|---|---|---|---|
+|1|Some requirements elements in Admin, Sorting, and Search sub sections need to be carried into User Requirements.|Bengin, Oğuzhan Demiral|Buse|14.04.2022 14:00|14.04.2022 20:00|
+|1|Some requirements elements in Admin, Sorting, and Search sub sections need to be carried into User Requirements.|Bengin, Oğuzhan Demiral|Buse|14.04.2022 14:00|14.04.2022 20:00|
+|1|Some requirements elements in Admin, Sorting, and Search sub sections need to be carried into User Requirements.|Bengin, Oğuzhan Demiral|Buse|14.04.2022 14:00|14.04.2022 20:00|
+
+
+## Additional Notes
+
+- Ask in PS about lifespan of classes in Seq.Diags.
+
+## Next Meeting Info
+
+### Date : 14/04/2022 20:40 
+### Duration: 3 hours
+
+### Platform : Discord
