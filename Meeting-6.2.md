@@ -41,7 +41,7 @@
 |1|Some requirements elements in Admin, Sorting, and Search sub sections need to be carried into User Requirements.|Baver Bengin Beştaş, Oğuzhan Demiral|Buse Tolunay|14.04.2022 14:00|14.04.2022 20:00|
 |2|Milestone 1: Title page. |Sinan Kerem Gündüz|Burak Mert|14.04.2022 14:00|14.04.2022 20:00|
 |3|Milestone 1: Executive summary.|Kardelen Demiral, Halil Burak Pala|Baver Bengin Beştaş|14.04.2022 14:00|14.04.2022 20:00|
-|4|Milestone 1: List and status of deliverables. |Burak Mert, Buse Tolunay|Oğuzhan Şenol|14.04.2022 14:00|14.04.2022 20:00|
+|4|Milestone 1: List and status of deliverables. |Burak Mert, Buse Tolunay|Oğuzhan Şenol, Alper Canberk Balcı|14.04.2022 14:00|14.04.2022 20:00|
 |5|Milestone 1: Evaluation of the status of deliverables. |Mehmet Emre Akbulut, Mehmet Akif Yılmaz|Kardelen Demiral, Halil Burak Pala|14.04.2022 14:00|14.04.2022 20:00|
 |6|Milestone 1: Evaluation of tools and processes. |Yavuz Samet Topçuoğlu|Mehmet Emre Akbulut|14.04.2022 14:00|14.04.2022 20:00|
 |7|Milestone 1: Summary of work done of each member. |Everyone|Everyone|14.04.2022 14:00|14.04.2022 20:00|
