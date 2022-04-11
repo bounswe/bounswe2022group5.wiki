@@ -69,13 +69,29 @@ Here is a photo of me 😊
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [customer meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) in the PS session. Got feedback about the requirements, took a note of them. After the TA left the meeting room, made a discussion about the given feedback and what to do for this week's assignment with the group members. | 2 hours | Meeting, Discussion|
-|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Discussion about chatbot and its functionality, modifications needed in the requirements after the customer meeting. Discussion about this week's assignment. | 2.5 hours  |Meeting, Discussion|
+|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Discussion about chatbot and its functionality, modifications needed in the requirements after the customer meeting. Discussion about this week's assignment. | 2.5 hours  |Meeting, Discussion|
 |3|Research about use case diagrams, class diagrams and sequence diagrams for this week's assignment. Checked the old repositories to see how others handled these. Also found useful links to learn how to design these correctly and shared them with the team members. | 1 hour  |Research|
 |4|Reviewed the [issue #48](https://github.com/bounswe/bounswe2022group5/issues/48). |20 minutes| Review |
 |5|Attended [meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Worked on the use-case diagram together with the group members. Asked questions that comes to our minds about how to design it correctly to the instructer through Slack. Got response. Finished the use-case diagram. |2 hours| Meeting, Documentation|
 |6|Attended [meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Worked on the class diagrams together with the group members. Finished it. |4 hours| Meeting, Documentation|
 |7|Opened the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54) for creating a sequence diagram for proposing an article. Assigned it to myself and two other teammates. |10 minutes| Documentation|
 |8|Updated my personal wiki page adding weekly effort table.  |30 minutes |Documentation|
+
+## Week #6 (05/04/2022 - 11/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54). | 10 minutes  |Documentation|
+|2| Worked on the "Proposing an article" sequence diagram together with other asignees as the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54) says. | 1 hour |Documentation|
+|3| Worked on the "Proposing an article" sequence diagram together with other asignees as the [issue #52](https://github.com/bounswe/bounswe2022group5/issues/52) says. | 1 hour |Documentation|
+|4| Worked on the "Editing post, adding location" sequence diagram together with other asignees as the [issue #59](https://github.com/bounswe/bounswe2022group5/issues/59) says. | 1 hour |Documentation|
+|5|Attended [customer meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3) in the PS session. Got feedback about our use case and sequence diagrams. Took a note of them. After the TA left the meeting room, made a discussion about the first milestone and sequence diagrams with the group members. | 2 hours | Meeting, Discussion|
+|6| Made modifications in "Proposing an article" sequence diagram according to the feedback received from [customer meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). | 30 minutes |Documentation|
+|7|Reviewed the [issue #62](https://github.com/bounswe/bounswe2022group5/issues/62). |20 minutes| Review |
+|8|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Worked on the RAM together with the group members. Finished most of it. Discussed about the first milestone and what to do next, made a plan. | 2 hours  |Meeting, Discussion, Documentation|
+|9|Updated my personal wiki page adding weekly effort table.  |30 minutes |Documentation|
+
+
 
 
 
