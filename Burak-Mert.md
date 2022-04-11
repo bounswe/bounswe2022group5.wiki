@@ -68,3 +68,16 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 2 | Making a research about Use Case Diagrams and Class Diagrams to comprehend complex relations of our application and to apply Software Design principles in an accurate way. | 1 hours | Research |
 | 3 | Participating [Meeting5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2), creating Use Case Diagram with all team members, personally concentrating on sign-up part and view settings hierarchy, starting to think about Class Diagram. | 2 hours | Communication, Documentation |
 | 4 | Participating [Meeting5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3), reviewing our effort on Use Case Diagram, creating Class Diagram with all team members, discussing about controversial parts of the Class Diagram, personally concentrating on Image, Date and NotificationSystem classes, deciding on Sequence Diagram cases and distributing them among us. | 4 hours | Communication, Documentation |
+
+
+## Week6 (05/04/2022 - 11/04/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Working on a sequence diagram about "Searching article by tags" with some team members and opened [issue#52](https://github.com/bounswe/bounswe2022group5/issues/52) for it.  | 1 hour | Documentation |
+| 2 | Working on a sequence diagram about "Editing Post, Doctor Adding Tag" with some team members. | 1 hour | Documentation |
+| 3 | Reviewing [issue#59](https://github.com/bounswe/bounswe2022group5/issues/59) about "Editing Post, Adding Location" sequence diagram | 15 minutes. | Documentation |
+| 4 | Working on a sequence diagram about "Creating a Discussion Thread" with some team members. | 1 hour | Documentation |
+| 5 | Participating [Third Customer Meeting](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3), getting feedbacks about UML diagrams and Requirements, discussing on first milestone with team members. | 2 hours | Communication |
+| 6 | Making some modifications on "Searching article by tags" sequence diagram, adding database part into diagram | 30 minutes | Documentation. |
+| 7 | Participating [Meeting6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1), reviewing our effort on Sequence Diagrams, discussing about Milestone1, creating RAM with team members. | 2 hours | Communication, Documentation |
