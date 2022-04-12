@@ -5,6 +5,16 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+### Week 6 (05/04/2022 - 11/04/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Participated [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3) and got feedback about the currently finished use case and class diagrams and requirements of the project. Discussed with team members about the feedback.|2 hours|Meeting|
+|2|Created the sequence diagram about "doctor adding tags" with the help of other assignees as in issue [#62](https://github.com/bounswe/bounswe2022group5/issues/62).|2 hours|Documentation|
+|3|Helped other teammates to prepare sequence diagrams about "reporting a comment" and "modifying personal info" as mentioned in issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58) and [#61](https://github.com/bounswe/bounswe2022group5/issues/61).|1 hour|Documentation|
+|4|Participated [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1) and beginned with other group members to work on the Responsibility Assignment Matrix for the Milestone 1 report. Also reviewed sequence diagrams prepared and made plans about the rest of the work on Milestone 1.|2 hours|Meeting|
+|5|Reviewed issue [#56](https://github.com/bounswe/bounswe2022group5/issues/56) and given feedback about the sequence diagram "making a comment".|15 min|Review|
+|6|Edited my personal wiki page by adding [weekly effort table](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz#week-6-05042022---11042022) for week 6|30 min|Documentation|
+
 ### Week 5 (29/03/2022 - 04/04/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
