@@ -37,12 +37,12 @@
 **7.** Brad gets knowledged about his issue and rates the article.
 ## Acceptance Criteria
 - **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-- **1.1.2.3.4**: Unregistered users and members shall not be able to create articles in _Articles_.
 - **1.1.2.3.8**: Users shall be able to read articles.
-- **1.2.1.1.1**: System shall provide a searching mechanism that all users can use to search.
-- **1.2.1.1.2**: System shall provide a searching mechanism that searches discussion threads and articles by categories.
-- **1.2.1.1.3**: System shall provide a searching mechanism that searches discussion threads and articles by tags.
-- **1.2.1.1.9**: System shall provide a searching mechanism that allows searches among discussion threads and articles with semantic tags and keywords.
+- **1.1.4.1.1**: Users shall be able to use search mechanism.
+- **1.1.4.1.2**: Users shall be able to search discussion threads and articles by categories.
+- **1.1.4.1.3**: Users shall be able to search discussion threads and articles by tags.
+- **1.1.4.1.9**: Users shall be able to search among discussion threads and articles with semantic tags and keywords.
+
 # Mockups
 1 - He opens the home page of the web site.
 ![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
