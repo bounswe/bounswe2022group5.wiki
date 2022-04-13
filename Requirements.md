@@ -56,6 +56,8 @@ _Plese keep alphabetic order while editing._
 
 - **_Public Personal Information_**: Personal information that is visible to all the users in the system.
 
+- **_Rate_**: To upvote or downvote a post or a comment.
+
 - **_Registered User_**: A user who has registered to the application and has an account. It is an abstract user type. Registered Users are divided into two sub-categories: _Doctor_ and _Member_.
 
 - **_Tag_**: A label that is about any medical subject or experience such as diseases, drugs, parts of bodies, etc.
