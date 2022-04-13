@@ -38,6 +38,7 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
 - [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2)
 - [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3)
+- [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4)
 ## Research
 * [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
 * [Git and GitHub](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
