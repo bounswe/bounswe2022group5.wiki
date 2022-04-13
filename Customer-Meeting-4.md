@@ -48,4 +48,4 @@
 - Extend and include can be left as it is. We explained what we thought while drawing the diagram, it is consistent.
 #### 3. Project Plan
 - The project plan is alright up to future project plan part.
-- The future project plan does not need to be so fancy and complicated. It can be simpler but explanatory. It needs to help not make it harder.
+- The future project plan does not need to be so fancy and complicated. It can be simpler but explanatory. It needs to help, not make it harder.
