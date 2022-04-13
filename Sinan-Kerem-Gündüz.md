@@ -96,5 +96,24 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |3|I edited the [customer meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2) notes according to the notes that I have taken during the customer meeting. | 30 minutes |Documentation| 
 |4|Attended [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Continued the process of use case diagrams. Completed use case diagrams with the whole effort of the team during the meeting. Started briefly doing the class diagrams.| 120 minutes| Meeting|
 |5|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Continued the process of class diagrams and complete the first version of the diagram with the great effort of the every team member. Discussed about the sequence diagrams and tried to divide the labor equally among teammates. I have been assigned 3 of the sequence diagrams as assignee and 1 of the diagram as a reviewer. |240 minutes | Meeting|
-|6|Updated my personal wiki page and filled the weekly efforts table for the fourth week. | 10 minutes| Documentation|
+|6|Updated my personal wiki page and filled the weekly efforts table for the fifth week. | 10 minutes| Documentation|
+</details>
+
+
+<details>
+<summary> Week #6 (05/04/2022 - 11/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened issue [#56](https://github.com/bounswe/bounswe2022group5/issues/56) which is creating the sequence diagram of making a comment. Assigned me and 2 of my group mates. | 10 minutes| Documentation|
+|2|Leaded the process of creating the sequence diagram "Make a comment", designed and created with the help of my 2 group mates. Assignees and the process can be seen from issue [#56](https://github.com/bounswe/bounswe2022group5/issues/56). |1.5 hours| Meeting, Documentation |
+|3|Helped the process of creating the sequence diagram "Reporting a comment". Worked with 2 group mates as issue [#58](https://github.com/bounswe/bounswe2022group5/issues/58) states.|1 hour |Meeting, Documentation|
+|4|Helped the process of creating the sequence diagram "Doctor Verification". Worked with 2 group mates as issue [#58](https://github.com/bounswe/bounswe2022group5/issues/57) states.|45 minutes |Meeting, Documentation|
+|5|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Burak Suyunu gave feedback about the process of class, use case diagrams, and the sequence diagrams. Took notes and shared them with my group mates. After the customer meeting, we have discussed a little bit about the milestone, project plan and RAM process.|2 hours| Meeting, Discussion|
+|6|After the customer meeting, according to the feedback given, I have made some rearrangements in the sequence diagram of "Making a comment" as [#56](https://github.com/bounswe/bounswe2022group5/issues/56). I have taken the advices of the assignees.| 30 minutes|Documentation|
+|7|Reviewed the issue [#54](https://github.com/bounswe/bounswe2022group5/issues/54). Some great work done by my group mates. |25 minutes |Review |
+|8|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Worked on and prepared the RAM of the project with the effort of whole group members. Determined the next meeting dates. | 2 hours| Meeting, Documentation|
+|9|Updated my personal wiki page and filled the weekly efforts table for the sixth week. |20 minutes |Documentation |
+
+
 </details>
