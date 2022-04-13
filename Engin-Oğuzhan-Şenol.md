@@ -17,7 +17,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).Took responsibility for the issues that I can make.|2 hours|Meeting|
-|2|Searched how to use GitHub such as creating issues or wiki page.|1 hour|Research|
+|2|Searched how to use GitHub such as creating issues or wiki pages.|1 hour|Research|
 |3|Created my [personal wiki page](https://github.com/bounswe/bounswe2022group5/issues/6).|30 minutes |Documentation|
 |4|Created a [poll](https://www.when2meet.com/?14867877-RnxZX) that group members can select their available times. Opened a [new issue](https://github.com/bounswe/bounswe2022group5/issues/16) to determine the weekly meeting date.|30 minutes |Task|
 |5|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). Reviewed the issues that are still open.|40 minutes |Meeting|
@@ -54,3 +54,10 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Designed the Use-Case Diagram as a group for our project.|2.5 hours|Meeting|
 |3|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Designed the Class Diagram as a group for our project.|4 hours|Meeting|
 |4|Created [Issue #57](https://github.com/bounswe/bounswe2022group5/issues/57) for creating a sequence diagram for doctor verification.|5 minutes|Task|
+
+## Week 6 (05.04.2022 - 11.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Discussed Milestone 1 and the project plan.|2 hours|Meeting|
+|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and plan.|3 hours|Meeting|
+|3|Created a sequence diagram for doctor verification.|45 minutes|Task|
