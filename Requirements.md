@@ -125,11 +125,6 @@ _Plese keep alphabetic order while editing._
         * **1.1.1.4.7** Registered users be able to delete their accounts.
         * **1.1.1.4.8** Registered users be able to modify their passwords confirming their old passwords.
 
-    * ### 1.1.1.5 Following Tags/Categories
-        * **1.1.1.5.1** Registered users shall be able to follow tags and categories.
-        * **1.1.1.5.2** Registered users shall be able to view their followed tags and categories.
-        * **1.1.1.5.3** Registered users shall be able to unfollow previously followed tags and categories.
-
 * ### 1.1.2 Platforms
 
     * ### 1.1.2.1 Forum
@@ -153,7 +148,7 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
 
-    * ### 1.1.2.2 Chat Bot (**)
+    * ### 1.1.2.2 Chatbot
 
         * **1.1.2.2.1** Registered users shall be able to ask a question to the chatbot at any time.
         * **1.1.2.2.2** Registered users shall be able to see previous conversations with chatbot.
@@ -172,6 +167,13 @@ _Plese keep alphabetic order while editing._
         * **1.1.2.3.7** Article-owners shall be able to delete articles they created.
         * **1.1.2.3.8** Users shall be able to read articles.
         * **1.1.2.3.9** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
+        * **1.1.2.3.10** Doctors shall be able to approve articles written by members.
+
+    * ### 1.1.2.4 Following Tags/Categories
+        * **1.1.2.4.1** Registered users shall be able to follow tags and categories.
+        * **1.1.2.4.2** Registered users shall be able to view their followed tags and categories.
+        * **1.1.2.4.3** Registered users shall be able to unfollow previously followed tags and categories.
+        * **1.1.2.4.4** Registered users shall have a personalized home page including recent discussion threads and articles about their followed tags and categories.
 
 * ### 1.1.3 Notifications
 
@@ -182,85 +184,75 @@ _Plese keep alphabetic order while editing._
    * **1.1.3.5** Registered users shall get notification when other users upvoted their articles.
    * **1.1.3.6** Registered users shall be able to modify their notification preferences.
 
+* ### 1.1.4 Search & Sort Requirements
+
+    * ### 1.1.4.1 Searching 
+
+        * **1.1.4.1.1** Users shall be able to use search mechanism.
+        * **1.1.4.1.2** Users shall be able to search discussion threads and articles by categories.
+        * **1.1.4.1.3** Users shall be able to search discussion threads and articles by tags.
+        * **1.1.4.1.4** Users shall be able to search discussion threads, articles and user profiles by the names of the doctors that contributed to them.
+        * **1.1.4.1.5** Users shall be able to search discussion threads, articles and user profiles by the usernames.
+        * **1.1.4.1.6** Users shall be able to search among discussion threads in the Forum with the titles, authors, dates of the posts.
+        * **1.1.4.1.7** Users shall be able to search among articles in the _Articles_ with the titles, authors, dates of the articles.
+        * **1.1.4.1.8** Registered users shall hava a recent search history.
+        * **1.1.4.1.9** Users shall be able to search among discussion threads and articles with semantic tags and keywords.
+        * **1.1.4.1.10** Users shall be able to search with a given geolocation and radius.
+
+    * ### 1.1.4.2 Sorting
+
+        * **1.1.4.2.1** Users shall be able to sort discussion threads in the Forum by the number of comments.
+        * **1.1.4.2.2** Users shall be able to sort discussion threads in the Forum by the number of upvotes.
+        * **1.1.4.2.3** Users shall be able to sort discussion threads in the Forum by the date of creation.
+        * **1.1.4.2.4** Users shall be able to sort discussion threads in the Forum by the date of the last comment.
+        * **1.1.4.2.5** Users shall be able to sort discussion threads in the Forum alphabetically in ascending or descending order.
+        * **1.1.4.2.7** Users shall be able to sort articles in the _Articles_ by the number of upvotes.
+        * **1.1.4.2.8** Users shall be able to articles in the _Articles_ by the date of creation.
+        * **1.1.4.2.9** Users shall be able to sort articles in the _Articles_ alphabetically in ascending or descending order.
+
+* ### 1.1.5 Admin Requirements
+
+    * **1.1.5.1** Admins shall be able to log in with their usernames and passwords from the admin login page.
+    * **1.1.5.2** Admins shall be able to see posts and comments reported by registered users.
+    * **1.1.5.3** Admins shall be able to remove posts and comments.
+    * **1.1.5.4** Admins shall be able to see reported registered users.
+    * **1.1.5.5** Admins shall be able to see profiles of all users.
+    * **1.1.5.6** Admins shall be able to remove registered users from the system according to their decision.
+    * **1.1.5.7** Admins shall be able to ban registered users permanently or for 1-7 days according to their decision.
+    * **1.1.5.8** Admins shall be able to see verification requests of doctors
+    * **1.1.5.9** Admins shall be able to verify doctors.
+    * **1.1.5.10** Admins should be able to see their past activities of removing, banning registered users or verifying doctors etc.
+    * **1.1.5.11** Admins should get notifications for new reports and verification requests of doctors.
+    * **1.1.5.12** Admins should be able to send e-mails to registered users.
+    * **1.1.5.13** Admins should be able to add new admins.
+
 ## 1.2 System Requirements
 
-* ### 1.2.1 Search Requirements
+* ### 1.2.1 Platforms
 
-    * ### 1.2.1.1 Searching Mechanism
+    * ### 1.2.1.1 Forum
 
-        * **1.2.1.1.1** System shall provide a searching mechanism that all users can use to search.
-        * **1.2.1.1.2** System shall provide a searching mechanism that searches discussion threads and articles by categories.
-        * **1.2.1.1.3** System shall provide a searching mechanism that searches discussion threads and articles by tags.
-        * **1.2.1.1.4** System shall provide a searching mechanism by the names of the doctors.
-        * **1.2.1.1.5** System shall provide a searching mechanism by the usernames.
-        * **1.2.1.1.6** System shall provide a searching mechanism that allows searches among discussion threads in the Forum with the titles, authors, dates of the posts.
-        * **1.2.1.1.7** System shall provide a searching mechanism that allows searches among articles in the _Articles_ with the titles, authors, dates of the articles.
-        * **1.2.1.1.8** System shall provide a recent search history for the users.
-        * **1.2.1.1.9** System shall provide a searching mechanism that allows searches among discussion threads and articles with semantic tags and keywords.
-        * **1.2.1.1.10** System shall provide a searching mechanism with a given geolocation and radius.
+        * **1.2.1.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
+        * **1.2.1.1.2** System shall highlight post-owner's comments in a discussion thread by showing an _"Post owner"_ text on top of that comment.
+        * **1.2.1.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.1.1.4** System should show previous versions of a post if it is edited by a registered user.
+        * **1.2.1.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.1.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
+        * **1.2.1.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
+        * **1.2.1.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+        * **1.2.1.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
+        * **1.2.1.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
+        * **1.2.1.1.11** System shall sort comments of doctors in a discussion thread by the number of upvotes and show them at the top.
+        * **1.2.1.1.12** System shall sort comments of members in a discussion thread by the date of creation of the comments and show them below the comments of doctors.
 
-    * ### 1.2.1.2 Sorting
+    * ### 1.2.1.2 Chatbot
 
-        * 1.2.1.3.1 System shall provide a sorting mechanism to sort discussion threads in the Forum by the number of comments.
-        * 1.2.1.3.2 System shall provide a sorting mechanism to sort discussion threads in the Forum by the number of upvotes.
-        * 1.2.1.3.3 System shall provide a sorting mechanism to sort discussion threads in the Forum by the date of creation.
-        * 1.2.1.3.4 System shall provide a sorting mechanism to sort discussion threads in the Forum by the date of the last comment.
-        * 1.2.1.3.5 System shall provide a sorting mechanism to sort discussion threads in the Forum alphabetically in ascending or descending order.
-        * 1.2.1.3.5 System shall sort comments of doctors in a discussion thread by the number of upvotes and show them at the top.
-        * 1.2.1.3.6 System shall sort comments of members in a discussion thread by the date of creation of the comments and show them below the comments of doctors.
-        * 1.2.1.3.7 System shall provide a sorting mechanism to sort articles in the _Articles_ by the number of upvotes.
-        * 1.2.1.3.8 System shall provide a sorting mechanism to sort articles in the _Articles_ by the date of creation.
-        * 1.2.1.3.9 System shall provide a sorting mechanism to sort articles in the _Articles_ alphabetically in ascending or descending order.
-
-
-* ### 1.2.3 Admin Requirements
-
-    * **1.2.3.1** Admins shall be able to log in with their usernames and passwords from the admin login page.
-    * **1.2.3.2** Admins shall be able to see posts and comments reported by registered users.
-    * **1.2.3.3** Admins shall be able to remove posts and comments.
-    * **1.2.3.4** Admins shall be able to see reported registered users.
-    * **1.2.3.5** Admins shall be able to see profiles of all users.
-    * **1.2.3.6** Admins shall be able to remove registered users from the system according to their decision.
-    * **1.2.3.7** Admins shall be able to ban registered users permanently or for 1-7 days according to their decision.
-    * **1.2.3.8** Admins shall be able to see verification requests of doctors
-    * **1.2.3.9** Admins shall be able to verify doctors.
-    * **1.2.3.10** Admins should be able to see their past activities of removing, banning registered users or verifying doctors etc.
-    * **1.2.3.11** Admins should get notifications for new reports and verification requests of doctors.
-    * **1.2.3.12** Admins should be able to send e-mails to registered users.
-    * **1.2.3.13** Admins should be able to add new admins.
-
-* ### 1.2.4 Platforms
-
-    * ### 1.2.4.1 Forum
-
-        * **1.2.4.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
-        * **1.2.4.1.2** System shall highlight post-owner's comments in a discussion thread by showing an _"Post owner"_ text on top of that comment..
-        * **1.2.4.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.4.1.4** System should show previous versions of a post if it is edited by a registered user.
-        * **1.2.4.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.4.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
-        * **1.2.4.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
-        * **1.2.4.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
-        * **1.2.4.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
-        * **1.2.4.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
-        * **1.2.4.1.11** System shall provide a personalized home page to registered users including recent posts about their followed tags and categories.
-
-    * ### 1.2.4.2 Chat Bot (**)
-
-        * **1.2.4.2.1** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 5 or less solutions to the users’ questions.
-        * **1.2.4.2.2** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
-        * **1.2.4.2.3** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
-        * **1.2.4.2.4** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.4.2.5** Chatbot shall use labels to find posts and articles related to questions.
-        * **1.2.4.2.6** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
-
-    * ### 1.2.4.3 Articles
-
-        * **1.2.4.3.1** System shall provide an article proposal mechanism for members.
-        * **1.2.4.3.2** System shall provide an article approval mechanism for articles written by members.
-
-* ### 1.2.5 Home Page
-    * **1.2.5.1** System shall provide a personalized home page to registered users including recent discussion threads and articles about their followed tags and categories.
+        * **1.2.1.2.1** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 5 or less solutions to the users’ questions.
+        * **1.2.1.2.2** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
+        * **1.2.1.2.3** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
+        * **1.2.1.2.4** Chatbot shall be able to run for multiple users at the same time.
+        * **1.2.1.2.5** Chatbot shall use labels to find posts and articles related to questions.
+        * **1.2.1.2.6** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
 
 
 # 2. Non-Functional Requirements
