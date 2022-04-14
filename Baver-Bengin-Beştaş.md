@@ -64,5 +64,8 @@ My E-Mail: bestasbengin@gmail.com
 |---|---|---|---|
 |1|Attended to [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1) and [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2).|5 Hours|Meeting|
 |2|Attended to [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3).|2 Hours|Meeting|
-|3|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
-|4|Reviewed issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
+|3|Researched previous years' sequence diagrams. Watched videos about learning sequence diagrams and improving them.|1.5 Hours|Research|
+|4|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
+|5|Created and contributed to related sequence diagrams.|2.5 Hours|Documentation|
+|6|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
+|7|Reviewed issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58), [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
