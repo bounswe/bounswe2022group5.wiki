@@ -30,7 +30,9 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1).Discussed the project that was assigned to us. Determined the research that should be done for the project.|2 hours|Meeting|
 |2|Searched old repositories to acquire knowledge about how to conduct [Requirements Elicitation](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories). |90 minutes |Research|
 |3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
-|4|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
+|4|Created [issue #37](https://github.com/bounswe/bounswe2022group5/issues/37) for the scenario and mockups.|15 minutes |Task|
+|5|Created the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications). Added to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) page.|45 minutes |Task|
+|6|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
 
 ## Week 3 (15.03.2022 - 21.03.2022)
 |#|Task|Duration|Type of Work|
@@ -46,6 +48,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
+|2|Modified the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications) to add requirements for articles. |15 minutes|Task|
 
 ## Week 5 (29.03.2022 - 04.04.2022)
 |#|Task|Duration|Type of Work|
