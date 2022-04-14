@@ -269,7 +269,7 @@ _Plese keep alphabetic order while editing._
 ## 2.2 Security
 
 * **2.2.1** Registered users' password shall be a minimum of 8 characters long and the password shall have at least one uppercase letter, one lowercase letter, one special character, and one numeric character.
-* **2.2.2** Registeerd users shall be notified via e-mail if their password entry is unsuccessful three consecutive times.
+* **2.2.2** Registered users shall be notified via e-mail if their password entry is unsuccessful three consecutive times.
 * **2.2.3** Registered users shall be notified via e-mail if their password is changed.
 * **2.2.4** System shall store hashed passwords.
 * **2.2.5** System shall use HTTPS protocol.
