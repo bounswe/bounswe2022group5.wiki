@@ -22,11 +22,11 @@
 - He wants to acquire knowledge from verified entities/professionals.
 
 ## Actions
-1. He is on the Home Page that is actually the Forum. On the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
-2. He clicks the "Create a Post" button on the website (The pen icon on the right-bottom corner). Page for creating a post is opened.  
-3. He fills the title and body parts of the post.  
-4. He adds category and tags for the post.  
-5. He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
+**1.** He is on the Home Page that is actually the Forum. On the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
+**2.** He clicks the "Create a Post" button on the website (The pen icon on the right-bottom corner). Page for creating a post is opened.  
+**3.** He fills the title and body parts of the post.  
+**4.** He adds category and tags for the post.  
+**5.** He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
 
 ## Acceptance Criteria
 - **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
