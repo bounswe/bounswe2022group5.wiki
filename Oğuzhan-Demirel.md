@@ -77,3 +77,4 @@ Mail: oguzhan.demirel@boun.edu.tr
 |6|Helped the process of creating "Editing post, adding location" Sequence Diagram as described in the issue [#59](https://github.com/bounswe/bounswe2022group5/issues/59).  |1 hour |Meeting, Documentation|
 |7|Helped the process of creating "Creating a discussion thread" Sequence Diagram as described in the issue [#55](https://github.com/bounswe/bounswe2022group5/issues/55).  |1 hour |Meeting, Documentation|
 |8|Reviewed issue [#61](https://github.com/bounswe/bounswe2022group5/issues/61).  |10 minutes |Documentation|
+|9|Added weekly effort table.  |45 minutes |Documentation|
