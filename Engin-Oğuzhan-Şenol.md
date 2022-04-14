@@ -49,6 +49,8 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |---|---|---|---|
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
 |2|Modified the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications) to add requirements for articles. |15 minutes|Task|
+|3|Checked the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary) for requirements. Looked for adding a new item. |20 minutes|Task|
+
 
 ## Week 5 (29.03.2022 - 04.04.2022)
 |#|Task|Duration|Type of Work|
