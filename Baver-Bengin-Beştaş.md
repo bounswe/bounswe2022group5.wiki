@@ -68,5 +68,5 @@ My E-Mail: bestasbengin@gmail.com
 |4|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
 |5|Created and contributed to related sequence diagrams.|2.5 Hours|Documentation|
 |6|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
-|7|Got assigned to issue [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
+|7|Got assigned to issues [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
 |8|Reviewed issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58), [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
