@@ -41,7 +41,7 @@ My E-Mail: bestasbengin@gmail.com
 |2|Discovered various discord bots through the web.|40 Minutes|Research|
 |3|Edited User Requirements section of Requirements Elacitation.|1 Hour|Task|
 |4|Organized the positions of the sentences in User Requirements.|20 Minutes|Documentation|
-|5|Got assigned to issue [#33](https://github.com/bounswe/bounswe2022group5/issues/33) and commented on it.|15 Minutes|Documentation|
+|5|Got assigned to issue [#33](https://github.com/bounswe/bounswe2022group5/issues/33) and commented on it.|- Minutes|Documentation|
 |6|Reviewed issue [#38](https://github.com/bounswe/bounswe2022group5/issues/38) and commented my opinions as a reviewer.|30 Minutes|Documentation|
 
 ## Week 4 (22.03.2022 - 28.03.2022)
@@ -68,4 +68,5 @@ My E-Mail: bestasbengin@gmail.com
 |4|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
 |5|Created and contributed to related sequence diagrams.|2.5 Hours|Documentation|
 |6|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
-|7|Reviewed issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58), [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
+|7|Got assigned to issue [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
+|8|Reviewed issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58), [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
