@@ -64,8 +64,10 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Discussed Milestone 1 and the project plan.|2 hours|Meeting|
-|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and plan.|3 hours|Meeting|
+|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and project plan.|3 hours|Meeting|
 |3|Created a sequence diagram for doctor verification.|45 minutes|Task|
+|4|Contributed to the creation of a sequence diagram for chatbot dialog.|20 minutes|Task|
+|5|Contributed to the creation of a sequence diagram for approving an article.|15 minutes|Task|
 
 ## Week 7 (12.04.2022 - 18.04.2022)
 |#|Task|Duration|Type of Work|
