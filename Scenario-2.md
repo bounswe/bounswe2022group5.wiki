@@ -31,12 +31,12 @@
 * Maddy aims to see suggestions of other doctors about diseases.
 
 ## Actions
-**1.** Maddy opens the app or website.
-**2.** Maddy filters the categories in the sidebar and chooses "Dermatology".
-**3.** Maddy opens a post that has several comments, looks other comments and clicks on a button to create a comment.
-**4.** Maddy writes her suggestions about the topic.
-**5.** Maddy clicks on comment button.
-**6.** Maddy reviews and upvotes other doctor's comment. Then she closes the app.
+**1.** Maddy opens the app or website.  
+**2.** Maddy filters the categories in the sidebar and chooses "Dermatology".  
+**3.** Maddy opens a post that has several comments, looks other comments and clicks on a button to create a comment.  
+**4.** Maddy writes her suggestions about the topic.  
+**5.** Maddy clicks on comment button.  
+**6.** Maddy reviews and upvotes other doctor's comment. Then she closes the app.  
 
 
 ## Acceptance Criteria
