@@ -6,7 +6,7 @@ _Please keep alphabetic order while editing._
 
 - **_Activity history_**: Information of creating posts, comments, giving upvotes, downvotes shown in the profile of a registered member.
 
-- **_Article_**: Wiki contents in which registered users give information about medical-related subjects. Articles may be about ilnneses, drugs, therapeutic approaches etc.
+- **_Article_**: Wiki contents in which registered users give information about medical-related subjects. Articles may be about illnesses, drugs, therapeutic approaches etc.
 
 - **_Article proposal_**: Proposal of an article by members before this article is approved by a doctor. Articles written by a member is not published before they are approved by a doctor.
 
@@ -18,7 +18,7 @@ _Please keep alphabetic order while editing._
 
 - **_Ban_**: Prohibiting users from accessing their accounts. Banned accounts can not be used by their owners and can not be seen by other users.
 
-- **_Category_**: One of the major disciplines in medicine, e.g: Neurology, Pulmonology, Cardiology, etc. 
+- **_Category_**: One of the major disciplines in medicine, e.g.: Neurology, Pulmonology, Cardiology, etc. 
 
 - **_Chatbot_** A software application used to conduct an on-line chat conversation with users.
 
@@ -32,7 +32,7 @@ _Please keep alphabetic order while editing._
 
 - **_Follow_**: To be interested about a tag/category and want to track new discussion threads and articles about this tag/category. 
 
-- **_Forum_**: A platform in the project where registered users can ask questions, make suggstions or discussions about medical issues by discussion threads.
+- **_Forum_**: A platform in the project where registered users can ask questions, make suggestions or discussions about medical issues by discussion threads.
 
 - **_Guest User_**: A user who hasn't registered to the application and does not have an account.
 
@@ -44,9 +44,9 @@ _Please keep alphabetic order while editing._
 
 - **_Notification Preferences_**: A registered user's choices of whether or not getting notifications about his/her posts, or his/her comments, or his/her articles.
 
-- **_Personal Information_**: A registered user's full-name, location, medical history, weight, height and age informations.
+- **_Personal Information_**: A registered user's full-name, location, medical history, weight, height, and age information.
 
-- **_Post_**: Starting content of a discussion thread in which a registered user can ask question about his/her desease, make suggestion or review of his/her medical experiences. It has a title and a body.
+- **_Post_**: Starting content of a discussion thread in which a registered user can ask question about his/her disease, make suggestion or review of his/her medical experiences. It has a title and a body.
 
 - **_Post-owner_**: Registered user who creates the post in the forum.
 
@@ -141,7 +141,7 @@ _Please keep alphabetic order while editing._
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
         * **1.1.2.1.9** Registered users shall be able to add tags to their posts.
         * **1.1.2.1.10** Doctors shall be able to add or remove tags from an existing post.
-        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these dicussion threds.
+        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads.
         * **1.1.2.1.12** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
         * **1.1.2.1.13** Registered users shall be able to upvote or downvote a post or a comment.
         * **1.1.2.1.14** Registered users shall be able to report a post or comment to an admin if they think that it contains inappropriate or misleading content.
@@ -197,7 +197,7 @@ _Please keep alphabetic order while editing._
         * **1.1.4.1.5** Users shall be able to search discussion threads, articles and user profiles by the usernames.
         * **1.1.4.1.6** Users shall be able to search among discussion threads in the Forum with the titles, authors, dates of the posts.
         * **1.1.4.1.7** Users shall be able to search among articles in the _Articles_ with the titles, authors, dates of the articles.
-        * **1.1.4.1.8** Registered users shall hava a recent search history.
+        * **1.1.4.1.8** Registered users shall have a recent search history.
         * **1.1.4.1.9** Users shall be able to search among discussion threads and articles with semantic tags and keywords.
         * **1.1.4.1.10** Users shall be able to search with a given geolocation and radius.
 
@@ -238,7 +238,7 @@ _Please keep alphabetic order while editing._
         * **1.2.1.1.2** System shall highlight post-owner's comments in a discussion thread by showing an _"Post owner"_ text on top of that comment.
         * **1.2.1.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
         * **1.2.1.1.4** System should show previous versions of a post if it is edited by a registered user.
-        * **1.2.1.1.5** System should indicate coments edited by a registered user by showing an _"edited"_ message on top of that comment.
+        * **1.2.1.1.5** System should indicate comments edited by a registered user by showing an _"edited"_ message on top of that comment.
         * **1.2.1.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
         * **1.2.1.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
         * **1.2.1.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
