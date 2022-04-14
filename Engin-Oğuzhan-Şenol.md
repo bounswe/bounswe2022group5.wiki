@@ -50,7 +50,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 ## Week 5 (29.03.2022 - 04.04.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Get feedback about requirements.|2 hours|Meeting|
+|1|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Get feedback about requirements.|2 hours|Meeting|
 |2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Designed the Use-Case Diagram as a group for our project.|2.5 hours|Meeting|
 |3|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Designed the Class Diagram as a group for our project.|4 hours|Meeting|
 |4|Created [Issue #57](https://github.com/bounswe/bounswe2022group5/issues/57) for creating a sequence diagram for doctor verification.|5 minutes|Task|
@@ -61,3 +61,10 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Discussed Milestone 1 and the project plan.|2 hours|Meeting|
 |2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and plan.|3 hours|Meeting|
 |3|Created a sequence diagram for doctor verification.|45 minutes|Task|
+
+## Week 7 (12.04.2022 - 18.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Get feedback about diagrams and Milestone 1 Deliverables.|1 hour|Meeting|
+|2|Created [Issue #71](https://github.com/bounswe/bounswe2022group5/issues/71) for gathering deliverables for Milestone 1 Report.|5 minutes|Task|
+|3|Wrote personal effort to the Milestone 1 Report.|30 minutes|Task|
