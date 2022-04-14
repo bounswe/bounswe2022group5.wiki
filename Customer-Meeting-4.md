@@ -42,7 +42,7 @@
 
 ## Feedbacks From Customer
 #### 1. Sequence Diagrams
-- [status = 200] should be explained.
+- [status = 200] should be explained. Instead of status, we could write in natural language for database operations.
 - It would be better if all sequence diagrams are similar by outlook.  
 #### 2. Use Case Diagram
 - Extend and include can be left as it is. We explained what we thought while drawing the diagram, it is consistent.
