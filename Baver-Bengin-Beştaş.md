@@ -63,3 +63,6 @@ My E-Mail: bestasbengin@gmail.com
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended to [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1) and [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2).|5 Hours|Meeting|
+|2|Attended to [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3).|2 Hours|Meeting|
+|3|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
+|4|Reviewed issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
