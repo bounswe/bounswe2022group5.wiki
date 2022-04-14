@@ -59,8 +59,21 @@ Mail: oguzhan.demirel@boun.edu.tr
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Got feedback about requirements and discussed with the team.  |2 hours|Meeting|
-|2|Participated [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1) and discussed about chatbot requirements. Reviewed customer meeting notes. |2 hours 30 minutes|Meeting|
+|2|Participated [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5-1) and discussed about chatbot requirements. Reviewed customer meeting notes. |2 hours 30 minutes|Meeting|
 |3|Looked over the old repositories for use case, class and sequence diagram. |1 hour |Research|
 |4|Participated [Meeting 5.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.2). Created Use Case Diagram with the team. I focused on creating post and articles hierarchy. |2 hours |Meeting, Documentation|
 |5|Participated [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Reviewed Use Case Diagram and started Class Diagram with the team. I focused on Comment and Post classes. Decided sequence diagrams and distribute among the team members. |4 hours |Meeting, Documentation|
 |6|Added weekly effort table.  |45 minutes |Documentation|
+
+## Week 6 (05/04/2022 - 11/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Worked on RAM and reviewed our Sequence Diagrams with the whole team. |2 hours|Meeting, Discussion, Documentation|
+|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2) and started to create Project Plan. Reviewed customer meeting notes. |2 hours 30 minutes|Meeting, Discussion, Documentation|
+|3|Created issue [#58](https://github.com/bounswe/bounswe2022group5/issues/58) about Sequence Diagram of reporting a comment |10 minutes |Documentation|
+|4|Worked on Sequence Diagram of reporting a comment with some of my group members. |1 hours 30 minutes |Meeting, Documentation|
+|5|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Discussed with TA about the Use Case and Sequence Diagrams.|2 hours |Meeting|
+|6|Helped the process of creating "Editing post, adding location" Sequence Diagram as described in the issue [#59](https://github.com/bounswe/bounswe2022group5/issues/59).  |1 hour |Meeting, Documentation|
+|7|Helped the process of creating "Creating a discussion thread" Sequence Diagram as described in the issue [#55](https://github.com/bounswe/bounswe2022group5/issues/55).  |1 hour |Meeting, Documentation|
+|8|Reviewed issue [#61](https://github.com/bounswe/bounswe2022group5/issues/61).  |10 minutes |Documentation|
