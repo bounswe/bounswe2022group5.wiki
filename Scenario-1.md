@@ -2,18 +2,18 @@
 - Photo:
 <img width=200 src="https://user-images.githubusercontent.com/47902320/159157035-ab119765-51d4-410c-9e4f-384e9fb5678c.jpg">
 
-- **Name**: Micheal Typhoon
+- **Name**: Michael Typhoon
 - **Age**: 28
 - **Job**: Security Guard at a Bank
-- **Micheal's Story**: 
-  - He loves playing basketball with his workfriends on the weekends.
+- **Michael's Story**: 
+  - He loves playing basketball with his work friends on the weekends.
   - He took a bank loan to invest in his side project lately.
   - He wants to lose weight, lately. Started a calorie deficit diet and exercising more intensely.
   - He had been playing basketball for 20 minutes and he became dizzy and fainted.
   - Next day at the work he felt dizzy again and started to see blurry.
 
 ## Preconditions
-- Micheal is already a registered user and a member of the site.
+- Michael is already a registered user and a member of the site.
 - He has logged in to his account.
 - Home Page is opened on his device.
 
@@ -22,13 +22,13 @@
 - He wants to acquire knowledge from verified entities/professionals.
 
 ## Actions
-1. He is on the Home Page that is actually the Forum. In the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
+1. He is on the Home Page that is actually the Forum. On the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
 2. He clicks the "Create a Post" button on the website (The pen icon on the right-bottom corner). Page for creating a post is opened.  
 3. He fills the title and body parts of the post.  
 4. He adds category and tags for the post.  
 5. He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
 
-## Acceptence Criteria
+## Acceptance Criteria
 - **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
 - **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.  
 - **1.1.2.1.2** Registered users shall add a title and body while creating a post.
@@ -42,7 +42,7 @@
 
 ## Mockups
 
-1. He is on the Home Page that is actually the Forum. In the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
+1. He is on the Home Page that is actually the Forum. On the website he can see on the top: Forum, Articles, and Chatbot buttons. In the mobile app these buttons are at the bottom of the interface.
   
 ![1changedagain](https://user-images.githubusercontent.com/47902320/159528410-7ca5427c-6bf2-4d2c-bb4e-aa1c97828971.jpg)
 
