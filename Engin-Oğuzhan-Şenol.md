@@ -74,4 +74,4 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |---|---|---|---|
 |1|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Get feedback about diagrams and Milestone 1 Deliverables.|1 hour|Meeting|
 |2|Created [Issue #71](https://github.com/bounswe/bounswe2022group5/issues/71) for gathering deliverables for Milestone 1 Report.|5 minutes|Task|
-|3|Wrote personal effort to the Milestone 1 Report.|30 minutes|Task|
+|3|Wrote personal effort to the Milestone 1 Report.|1 hour|Task|
