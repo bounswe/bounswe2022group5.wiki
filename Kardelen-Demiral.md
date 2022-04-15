@@ -83,8 +83,8 @@ Here is a photo of me 😊
 |---|---|---|---|
 |1|Opened the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54). | 10 minutes  |Documentation|
 |2| Worked on the "Proposing an article" sequence diagram together with other asignees as the [issue #54](https://github.com/bounswe/bounswe2022group5/issues/54) says. | 1 hour |Documentation, Meeting|
-|3| Worked on the "Searching an article" sequence diagram together with other asignees as the [issue #52](https://github.com/bounswe/bounswe2022group5/issues/52) says. | 1 hour |Documentation, Meeting|
-|4| Worked on the "Editing post, adding location" sequence diagram together with other asignees as the [issue #59](https://github.com/bounswe/bounswe2022group5/issues/59) says. | 1 hour |Documentation, Meeting|
+|3| Worked on the "Searching an article" sequence diagram together with other asignees as the [issue #52](https://github.com/bounswe/bounswe2022group5/issues/52) says. | 2 hours |Documentation, Meeting|
+|4| Worked on the "Editing post, adding location" sequence diagram together with other asignees as the [issue #59](https://github.com/bounswe/bounswe2022group5/issues/59) says. | 2 hours |Documentation, Meeting|
 |5|Attended [customer meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3) in the PS session. Got feedback about our use case and sequence diagrams. Took a note of them. After the TA left the meeting room, made a discussion about the first milestone and sequence diagrams with the group members. | 2 hours | Meeting, Discussion|
 |6| Made modifications in "Proposing an article" sequence diagram according to the feedback received from [customer meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). | 30 minutes |Documentation|
 |7|Reviewed the [issue #62](https://github.com/bounswe/bounswe2022group5/issues/62). |20 minutes| Review |
