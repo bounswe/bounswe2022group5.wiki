@@ -57,7 +57,7 @@
 
 ### 📝 Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
-- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM)
 
 ### 📝 Deliverables  
 - [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)
