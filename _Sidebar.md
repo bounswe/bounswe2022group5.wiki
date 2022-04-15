@@ -57,7 +57,7 @@
 
 ### 📝 Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
-- [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
 
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
