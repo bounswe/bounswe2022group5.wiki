@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/77230368/163496194-4ccebf40-d4d7-49be-ac86-ccfd053c7540.png)
 
 ### 3. Approve Article 
-![Approve Article](https://user-images.githubusercontent.com/77230368/163496220-e01832a8-9011-41d8-a10a-50eb079604de.png)
+![Approve Article](https://user-images.githubusercontent.com/77230368/163601545-dbc4551e-b727-4c1d-85a7-ed7a3b403bff.png)
  
 ### 4. Create Discussion Thread
 ![Create Discussion Thread](https://user-images.githubusercontent.com/77230368/163496313-2e8be93d-1710-4d01-b541-a54cbd546c96.png)
@@ -22,15 +22,15 @@
 ### 8. Report a Comment
 ![Report a Comment](https://user-images.githubusercontent.com/77230368/163496376-aa714c7d-91a7-4e96-ab54-5a9ac0ce27cb.png)
 
-### 9. Chatbot Dialog for Diagnosis
-![Chatbot Dialog for Diagnosis](https://user-images.githubusercontent.com/77230368/163496387-b27f7ad5-cf6c-43e8-8d1b-b26f7427b037.png)
- 
+### 9. Chatbot Dialog for Diagnosis 
+![Chatbot Dialog for Diagnosis](https://user-images.githubusercontent.com/77230368/163601407-12771900-34aa-4ca8-ac24-2c993e46be8b.png)
+
 ### 10. Modify Personal Info 
 ![Modify Personal Info](https://user-images.githubusercontent.com/77230368/163496397-d368ac65-7032-466a-9641-a5cdd964ac0f.png)
 
 ### 11. Edit Post, Add Location
-![Edit Post, add location](https://user-images.githubusercontent.com/77230368/163496410-bb454acc-d255-46e6-aac5-b6fca92a7afc.png)
- 
+ ![Edit Post, add location](https://user-images.githubusercontent.com/77230368/163601343-1a3265af-6842-42b1-bb76-cd6680d286f1.png)
+
 ### 12. Edit Post, Doctor Adding Tag
 ![Edit Post, doctor adding tag](https://user-images.githubusercontent.com/77230368/163496419-b8d70928-f5bd-4efa-86d1-717f753c9e9c.png)
 
