@@ -69,4 +69,11 @@ My E-Mail: bestasbengin@gmail.com
 |5|Created and contributed to related sequence diagrams.|4 Hours|Documentation|
 |6|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
 |7|Got assigned to issues [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
-|8|Reviewed issues [#58](https://github.com/bounswe/bounswe2022group5/issues/58), [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|30 Minutes|Documentation|
+|8|Reviewed issue [#58](https://github.com/bounswe/bounswe2022group5/issues/58).|30 Minutes|Documentation|
+
+## Week 7 (12.04.2022 - 18.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1)|2.5 Hours|Meeting|
+|2|Attended to [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4).|2 Hours|Meeting|
+|3|Reviewed issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|20 Minutes|Documentation|
