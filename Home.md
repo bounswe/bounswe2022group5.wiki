@@ -54,6 +54,10 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
+## UML Diagrams
+- [Use Case Diagram]https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram
+- [Class Diagram]https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram
+- [Sequence Diagrams]https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams
 ## Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
 - [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
