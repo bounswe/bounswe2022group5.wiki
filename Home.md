@@ -60,6 +60,6 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams)
 ## Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
-- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM)
 ## Deliverables  
 - [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)
