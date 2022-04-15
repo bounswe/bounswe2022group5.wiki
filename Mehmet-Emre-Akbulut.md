@@ -96,5 +96,21 @@ I'm excited for next week 🚀 🚀
 |5|Attented [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). The Class Diagram is finished during the meeting on a collective online chart and division of labour is done for Sequence Diagrams in which I am an assignee for 3 of them, as well as 2 review tasks. |220 minutes  |Meeting|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 
-Note: Additional efforts on Diagrams can be found on Week #6 since some work is done on the following week after extension. 
+</details>
+<details>
+<summary> Week #6 (05/04/2022 - 11/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened issue [#53](https://github.com/bounswe/bounswe2022group5/issues/53) which is creating the sequence diagram of approving article. Assigned me and 2 of my group mates. | 10 minutes| Documentation|
+|2|Leaded the process of creating the sequence diagram "Approving Article", designed and created with the help of my 2 group mates. Assignees and the process can be seen from issue [#53](https://github.com/bounswe/bounswe2022group5/issues/53). |1.5 hours| Meeting, Documentation |
+|3|Helped the process of creating the sequence diagram "Propose Article". Worked with 2 group mates as issue [#54](https://github.com/bounswe/bounswe2022group5/issues/54) states.|1 hour |Meeting, Documentation|
+|4|Helped the process of creating the sequence diagram "Doctor Verification". Worked with 2 group mates as issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63) states.|45 minutes |Meeting, Documentation|
+|5|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Burak Suyunu gave feedback about the process of class, use case diagrams, and the sequence diagrams. Took notes and shared them with my group mates. After the customer meeting, we have discussed a little bit about the milestone, project plan and RAM process.|2 hours| Meeting, Discussion|
+|6|After the customer meeting, according to the feedback given, I have made some rearrangements in the sequence diagram of "Approving Article" as [#53](https://github.com/bounswe/bounswe2022group5/issues/53). I have taken the advices of the assignees.| 30 minutes|Documentation|
+|7|Reviewed the issue [#52](https://github.com/bounswe/bounswe2022group5/issues/52). Some great work done by my group mates. |25 minutes |Review |
+|8|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Worked on and prepared the RAM of the project with the effort of whole group members. Determined the next meeting dates. | 2 hours| Meeting, Documentation|
+|9|Updated my personal wiki page and filled the weekly efforts table for the sixth week. |20 minutes |Documentation |
+
+
 </details>
