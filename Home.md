@@ -61,3 +61,5 @@ You can find more details about [our communication plan](https://github.com/boun
 ## Project Plan
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
 - [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan)
+## Deliverables  
+- [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)
