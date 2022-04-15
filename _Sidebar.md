@@ -55,5 +55,7 @@
 - [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams)
 
+### 📝 [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)
+
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
