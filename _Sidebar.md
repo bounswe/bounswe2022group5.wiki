@@ -50,5 +50,10 @@
 - [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
 
+### 💹 Diagrams
+- [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
+- [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams)
+
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
