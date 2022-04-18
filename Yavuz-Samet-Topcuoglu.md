@@ -93,9 +93,25 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |1|Attented [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3) during PS hours. Asked some questions and received feedback from Burak Suyunu on the UML diagrams. Discussed the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
 |2|Created a sequence diagram for modifying personal info as I dictated in [issue #61](https://github.com/bounswe/bounswe2022group5/issues/61). |100 minutes  |Documentation|
 |3|Helped other members to create sequence diagrams for [making a comment](https://github.com/bounswe/bounswe2022group5/issues/56) and [searching an article by tags](https://github.com/bounswe/bounswe2022group5/issues/52). |100 minutes  |Documentation, Meeting|
-|4|Attented [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Formed the Responsibility Assignment matrix with the group members on an online file. Discussed about Milestone Report and Project Plan. |120 minutes  |Meeting|
-|5|Attented [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). The project plan is started and completed until future project plan part. Future project plan is left for another meeting. Division of labour for Milestone Report is done, and I am assigned to document the evaluation of tools and processes that we have used. |150 minutes  |Meeting|
+|4|Attented [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Formed the [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group5/wiki/RAM) with the group members on an online file. Discussed about Milestone Report and [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan). |120 minutes  |Meeting, Documentation|
+|5|Attented [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). The project plan is started and completed until future project plan part. Future project plan is left for another meeting. Division of labour for Milestone Report is done, and I am assigned to document the evaluation of tools and processes that we have used. |150 minutes  |Meeting, Documentation|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
+
+</details>
+
+<details>
+<summary>Week #7 (12/04/2022 - 18/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) during PS hours. Asked some questions and received feedback from Burak Suyunu on the [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) and [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables). Discussed the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
+|2|Took notes during the [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) and uploaded the meeting the notes after creating the corresponding wiki page which can be found on [issue #70](https://github.com/bounswe/bounswe2022group5/issues/70). |45 minutes  |Documentation|
+|3|Evaluated the tools and the processes that we have used for the project in the Milestone 1 Report which is in the [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables) and can be found on [issue #69](https://github.com/bounswe/bounswe2022group5/issues/69). |120 minutes  |Documentation|
+|4|Documented the summary of work done to the Milestone 1 Report. |60 minutes  |Documentation|
+|5|Attented [Meeting 6.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.3). Completed the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan), future project plan part, with teammates during the meeting. |180 minutes  |Meeting, Documentation|
+|6|Helped teammates to reorganize the [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables) pdf.  |30 minutes  |Meeting, Documentation|
+|7|Created [Deliverables wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables) as I mentioned in [issue #75](https://github.com/bounswe/bounswe2022group5/issues/75) and uploaded the deliverables after the Milestone 1 Report is completed by all members. |15 minutes  |Documentation|
+|8|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |35 minutes  |Documentation|
 
 </details>
 
