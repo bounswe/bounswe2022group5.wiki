@@ -89,7 +89,18 @@ Here is a photo of me 😊
 |6| Made modifications in "Proposing an article" sequence diagram according to the feedback received from [customer meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). | 30 minutes |Documentation|
 |7|Reviewed the [issue #62](https://github.com/bounswe/bounswe2022group5/issues/62). |20 minutes| Review |
 |8|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Worked on the RAM together with the group members. Finished most of it. Discussed about the first milestone and what to do next, made a plan. | 2 hours  |Meeting, Discussion, Documentation|
-|9|Updated my personal wiki page adding weekly effort table.  |30 minutes |Documentation|
+|9|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Worked on [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan), [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM]  and Milestone 1 Report together with the group members. |2.5 hours |Documentation, Meeting|
+|10|Updated my personal wiki page adding weekly effort table.  |30 minutes |Documentation|
+
+
+## Week #7 (12/04/2022 - 18/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) in the PS session. Got feedback about our sequence diagrams, RAM and Project Plan. |  2 hours  |Meeting| 
+|2|Made modifications in our "Propose an article" sequence diagram according to the feedback given in [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4).| 20 minutes  |Documentation| 
+|3| Filled the Introduction and Description parts of the Executive Summary of our Milestone 1 Report as the [issue #66](https://github.com/bounswe/bounswe2022group5/issues/66) says.| 2 hours |Documentation| 
+|4|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
 
 
