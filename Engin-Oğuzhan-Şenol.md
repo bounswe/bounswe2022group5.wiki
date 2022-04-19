@@ -75,3 +75,10 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |1|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Get feedback about diagrams and Milestone 1 Deliverables.|1 hour|Meeting|
 |2|Created [Issue #71](https://github.com/bounswe/bounswe2022group5/issues/71) for gathering deliverables for Milestone 1 Report.|5 minutes|Task|
 |3|Wrote personal effort to the Milestone 1 Report.|1 hour|Task|
+|4|Attended [Meeting 6.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.3). Continued to the Milestone Report.|3 hours|Meeting|
+|5|Created the [sequence diagram](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for doctor verification according to customer meeting|90 minutes|Task|
+|6|Changed the [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram) for doctor verification|10 minutes|Task|
+|7|Created the [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for Chatbot Dialog and Approve an Article according to customer meeting|30 minutes|Task|
+|8|Uploaded the [use-case diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram), and [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) to the wiki page|20 minutes|Task|
+|9|Finalizing the deliverables and Milestone Report 1 for submission.|3 hours|Task|
+
