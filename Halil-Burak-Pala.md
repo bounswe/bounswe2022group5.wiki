@@ -11,6 +11,18 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 7 (12/04/2022 - 18/04/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Attended [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Showed the current status of diagrams, discussed some unclear parts.|2 hours|Communication|
+|2|Completed the sequence diagram for creating a discussion thread.|30 minutes|Documentation|
+|3|Modified the requirements according to the feedback given in the Customer Meeting 3.|45 minutes|Documentation|
+|4|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/66) about creating an executive summary for our Milestone 1 Report.|10 minutes|Documentation|
+|5|Contributed to the creation of the Executive Summary part of our Milestone 1 Report. Wrote Project Status and Moving Forward parts.|2 hours|Documentation|
+|6|Wrote my part of Individual Works part of the Milestone 1 Report.|3 hours|Documentation|
+|7|Attended [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1) in which we completed our Responsibility Assignment Matrix and Project Plan. I contributed to the completion of them.|3 hours|Communication, Documentation|
+
 ## Week 6 (05/04/2022 - 11/04/2022)
 
 | #  | Task | Duration | Type of Work |
@@ -18,7 +30,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |1|Created an [issue](https://github.com/bounswe/bounswe2022group5/issues/55) about creating the sequence diagram for creating a discussion thread in the forum.|10 minutes|Documentation|
 |2|Worked on the sequence diagram for creating a discussion thread.|2 hours|Documentation|
 |3|Contributed to the creation of sequence diagrams for doctor verification and for rating comment.|45 minutes|Documentation|
-|4|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Discussed some unclear parts aout diagrams.|2 hours|Communication|
+|4|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Discussed some unclear parts about diagrams.|2 hours|Communication|
 |5|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1) in which we started creating our Responsibility Assignment Matrix. I contributed tho the creation of RAM.|2 hours|Communication, Documentation|
 |6|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2) in which we started creating our Project Plan. I contributed tho the creation of our Project Plan.|2.5 hours|Communication, Documentation|
 
