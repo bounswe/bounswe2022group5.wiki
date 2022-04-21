@@ -100,7 +100,8 @@ Here is a photo of me 😊
 |1|Attended [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) in the PS session. Got feedback about our sequence diagrams, RAM and Project Plan. |  2 hours  |Meeting| 
 |2|Made modifications in our "Propose an article" sequence diagram according to the feedback given in [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4).| 20 minutes  |Documentation| 
 |3| Filled the Introduction and Description parts of the Executive Summary of our Milestone 1 Report as the [issue #66](https://github.com/bounswe/bounswe2022group5/issues/66) says.| 2 hours |Documentation| 
-|4|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+|4|Attended [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1). Worked on the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and the Milestone 1 Report together with the group members. |3 Hours |Meeting, Documentation|
+|5|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
 
 
