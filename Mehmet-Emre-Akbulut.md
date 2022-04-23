@@ -1,9 +1,8 @@
 # Mehmet Emre Akbulut
 ## Personal Wiki Page
 ### About Me
-I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 3rd grade. I am interested in web and mobile development, especially working as backend developer. In addition to this, I love playing guitar, movies, streaming and of course DOGS ❤ . 
+I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 3rd grade. I am interested in web and mobile development. In addition to this, I love playing guitar, movies, streaming and of course DOGS ❤ . 
 
-Also I am co-founder of two projects which are accepted by the startup incubators BTM and ITU Cekirdek.
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74511892/157081729-13a62564-00ac-457c-b099-fb11d6b73d7b.png">
@@ -114,3 +113,19 @@ I'm excited for next week 🚀 🚀
 
 
 </details>
+
+
+<details>
+<summary>Week #7 (12/04/2022 - 18/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4). Talked about diagrams[sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) and [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables). Discussed the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
+|2|Read and reviewed [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) |25 minutes  |Documentation|
+|3|Documented the status of deliverables to the Milestone 1 Report. |120 minutes  |Documentation|
+|4|Attented [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1). Completed the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) |120 minutes  |Meeting, Documentation|
+|5|Worked with teammate to complete [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables) pdf.  |60 minutes  |Meeting, Documentation|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |15 minutes  |Documentation|
+
+</details>
+
