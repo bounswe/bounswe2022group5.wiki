@@ -105,6 +105,15 @@ Here is a photo of me 😊
 
 
 
+## Week #8 (19/04/2022 - 25/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Made a research about API's to get the idea of why and how to use and implement them. |  1 hour  |Research| 
+|2|Updated my personal wiki page adding weekly effort table.  |5 minutes |Documentation|
+
+
+
 
 
 
