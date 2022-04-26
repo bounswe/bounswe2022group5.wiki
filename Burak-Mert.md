@@ -81,3 +81,21 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 5 | Participating [Third Customer Meeting](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3), getting feedbacks about UML diagrams and Requirements, discussing on first milestone with team members. | 2 hours | Communication |
 | 6 | Making some modifications on "Searching article by tags" sequence diagram, adding database part into diagram | 30 minutes | Documentation. |
 | 7 | Participating [Meeting6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1), reviewing our effort on Sequence Diagrams, discussing about Milestone1, creating RAM with team members. | 2 hours | Communication, Documentation |
+
+
+## Week7 (12/04/2022 - 18/04/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Forth Customer Meeting](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) in the PS session, getting feedbacks about sequence diagrams and Project Plan.  | 2 hours | Communication, Documentation |
+| 2 | Filling the List and Status of the Deliverables of our Milestone 1 Report as the issue [#72](https://github.com/bounswe/bounswe2022group5/issues/72) says.  | 30 minutes | Documentation |
+| 3 | Participating [Meeting7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1), working on our Project Plan and Milestone Report 1 collaboratively.  | 3 hours | Communication, Documentation |
+
+
+## Week8 (19/04/2022 - 25/04/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Doing research about REST APIs, HTTP, and general structure of Web Applications.  | 3 hours | Research |
+| 2 | Doing research about Flask and Django frameworks, reading documentation of them.  | 2 hours | Research |
+| 3 | Implementing basic endpoints in Django framework for practicing.  | 4 hours | Practice |
