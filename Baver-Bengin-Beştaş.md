@@ -66,10 +66,12 @@ My E-Mail: bestasbengin@gmail.com
 |2|Attended to [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3).|2 Hours|Meeting|
 |3|Researched previous years' sequence diagrams. Watched videos about learning sequence diagrams and improving them.|1.5 Hours|Research|
 |4|Researched previous years' Milestone Reports. Analyzed the reports.|45 Minutes|Research|
-|5|Created and contributed to related sequence diagrams.|4 Hours|Documentation|
-|6|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
-|7|Got assigned to issues [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
-|8|Reviewed issue [#58](https://github.com/bounswe/bounswe2022group5/issues/58).|30 Minutes|Documentation|
+|5|Helped with filling the Responsibility Assignment Matrix (RAM).|2 Hours|Documentation|
+|6|Contributed with creating the Project Plan.|2.5 Hours|Documentation|
+|7|Created the sequence diagram for Rating a Comment and added minor things for now.|1 Hour|Documentation|
+|8|Created issue [#63](https://github.com/bounswe/bounswe2022group5/issues/63).|20 Minutes|Documentation|
+|9|Got assigned to issues [#62](https://github.com/bounswe/bounswe2022group5/issues/62), and [#65](https://github.com/bounswe/bounswe2022group5/issues/65).|- Minutes|Documentation|
+|10|Reviewed issue [#58](https://github.com/bounswe/bounswe2022group5/issues/58).|30 Minutes|Documentation|
 
 ## Week 7 (12.04.2022 - 18.04.2022)
 |#|Task|Duration|Type of Work|
@@ -77,4 +79,5 @@ My E-Mail: bestasbengin@gmail.com
 |1|Attended to [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1)|2.5 Hours|Meeting|
 |2|Attended to [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4).|2 Hours|Meeting|
 |3|Filled my individual work to the Summary of Work Done of Each Member section in Milestone 1 Report.|1.5 Hours|Documentation|
-|4|Reviewed issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) and commented my opinions as a reviewer.|20 Minutes|Documentation|
+|4|Got assigned to the issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) about creating a sequence diagram for Editing Post, Doctor Adding Tag and helped it to be done.|2 Hours|Documentation|
+|5|Finished the sequence diagram for Rating a Comment with the help of other assignees.|2 Hours|Documentation|
