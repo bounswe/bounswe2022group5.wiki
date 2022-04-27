@@ -115,3 +115,15 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 
 </details>
 
+<details>
+<summary>Week #8 (19/04/2022 - 25/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Research about HTTP Protocols, API's, and RESTful API's.  |50 minutes  |Research|
+|2|Implemented a single page application for practice.  |150 minutes  |Practice|
+|3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |10 minutes  |Documentation|
+
+</details>
+
+
