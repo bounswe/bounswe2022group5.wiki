@@ -5,6 +5,17 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+### Week 7 (12/04/2022 - 18/04/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Participated [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4) and got feedback about some deliverables related to Milestone 1. Discussed with team members about the feedback.|2 hours|Meeting|
+|2|Edited the sequence diagram about "doctor adding tags" according to feedback in Customer Meeting and Group Meetings.|2 hours|Documentation|
+|3|Participated [Meeting 6.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.3) worked with other group members on the Milestone 1 report and Project Plan.|3 hours|Meeting|
+|4|Contributed to the Evaluation of the status of Deliverables as in issue [#67](https://github.com/bounswe/bounswe2022group5/issues/67)|1 hour|Documentation|
+|5|Filled my individual work part of Milestone 1 Report|30 min|Documentation|
+|6|Reviewed issue [#71](https://github.com/bounswe/bounswe2022group5/issues/71) |15 min|Review|
+|7|Edited my personal wiki page by adding [weekly effort table](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz#week-7-12042022---18042022) for week 7|30 min|Documentation|
+
 ### Week 6 (05/04/2022 - 11/04/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
