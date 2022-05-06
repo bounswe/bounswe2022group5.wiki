@@ -4,7 +4,7 @@ Hello! I am Oğuzhan Demirel. I am a junior Computer Engineering student at Boga
 * Java
 * Go
 * C++
-* Kafka, RabbitMQ, Couchbase
+* Kafka, Couchbase, Elastic
 
 # Contact Me
 Mail: oguzhan.demirel@boun.edu.tr
@@ -78,3 +78,13 @@ Mail: oguzhan.demirel@boun.edu.tr
 |7|Helped the process of creating "Creating a discussion thread" Sequence Diagram as described in the issue [#55](https://github.com/bounswe/bounswe2022group5/issues/55).  |1 hour |Meeting, Documentation|
 |8|Reviewed issue [#61](https://github.com/bounswe/bounswe2022group5/issues/61).  |10 minutes |Documentation|
 |9|Added weekly effort table.  |45 minutes |Documentation|
+
+## Week 7 (12/04/2022 - 18/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4). Got feedbacks about Project Plan and Sequence Diagrams. |2 hours|Meeting|
+|2|Attended [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1). Worked on Project Plan, Milestone 1 with the whole team. |3 hours |Meeting, Discussion, Documentation|
+|3|Created a title page with Kerem as the issue [#68](https://github.com/bounswe/bounswe2022group5/issues/68) says. |1 hour |Meeting, Documentation|
+|4|Wrote my part of Individual Works part of the Milestone 1 Report. |1 hour 30 minutes |Documentation|
+|5|Added weekly effort table.  |30 minutes |Documentation|
