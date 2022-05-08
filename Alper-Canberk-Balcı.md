@@ -89,3 +89,9 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |5|Reviewed and made contributions to these Sequence Diagrams: [#65](https://github.com/bounswe/bounswe2022group5/issues/65), [#56](https://github.com/bounswe/bounswe2022group5/issues/56), [#53](https://github.com/bounswe/bounswe2022group5/issues/53)  |1 hour |Review, Documentation|
 |6|Milestone 1: Gathering Deliverables. Engin and I have gathered deliverables (Edited typos and inconsistencies along the way) and uploaded them ([Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram), [Sequence Diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams), [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM), [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan), [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)) to the Wiki and Sidebar etc. [#71](https://github.com/bounswe/bounswe2022group5/issues/71), opened [#76](https://github.com/bounswe/bounswe2022group5/issues/76) |2 hours |Documentation|
 |7|Reviewed issues, label correcting, closing issues. |20 minutes |Documentation|
+
+### Week 10 (03/05/2022 - 09/05/2022) (Spring Break)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
