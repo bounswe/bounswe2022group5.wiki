@@ -117,3 +117,19 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 
 
 </details>
+
+<details>
+<summary> Week #7 (12/04/2022 - 18/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4). A brief feedback taken from the customer in terms of the RAM, Project plan, and diagrams. |120 minutes|Meeting|
+|2|Prepared the title page of our Milestone report 1 as stated in issue [#68](https://github.com/bounswe/bounswe2022group5/issues/68) |45 minutes|Documentation|
+|3|Made some final reviews on the sequence diagram Making a Comment, some small changes made. |20 minutes |Documentation|
+|4|Attended [Meeting 7.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-7.1). Prepared the project plan and worked on the Milestone report 1|180 minutes |Documentation, Meeting|
+|5|Updated my personal wiki page and filled the weekly efforts table for the seventh week. |20 minutes |Documentation |
+
+
+
+
+</details>
