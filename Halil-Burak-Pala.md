@@ -11,6 +11,19 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 9 (26/04/2022 - 03/05/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Studied web development basics. Learned what API and HTTP Protocol are.|2 hours|Research|
+|2|Searched for different APIs that can be used in our practice-app.|1 hours|Research|
+
+## Week 8 (19/04/2022 - 25/04/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Studied Git commands.|3 hours|Research|
+
 ## Week 7 (12/04/2022 - 18/04/2022)
 
 | #  | Task | Duration | Type of Work |
