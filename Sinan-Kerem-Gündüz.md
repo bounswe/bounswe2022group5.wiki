@@ -130,6 +130,14 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |5|Updated my personal wiki page and filled the weekly efforts table for the seventh week. |20 minutes |Documentation |
 
 
+</details>
 
+<details>
+<summary> Week #8 (19/04/2022 - 25/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Read the assignment about the practice-app and researched some external API's that can be used in the app. |60 minutes|Research|
+|2|Updated my personal wiki page and filled the weekly efforts table for the eighth week. |5 minutes |Documentation |
 
 </details>
