@@ -11,7 +11,20 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
-## Week 9 (26/04/2022 - 03/05/2022)
+## Week 10 (03/05/2022 - 09/05/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Studied Django and its REST Framework before implementing the practice-app.|2 hours|Research|
+|2|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) in which we brainstormed to design an API.|2 hours|Communication|
+|3|Thought about the possible implementation schemas for our practice-app. Did some pre research for our Meeting 10.2, tried out Django to create an initial structure of our practice app.|5 hours|Research, Coding|
+|4|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2) in which we made last decisions about our practice-app, we implemented our models.|~2 hours|Coding, Communication|
+|5|Took notes of [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). Created issue [#78](https://github.com/bounswe/bounswe2022group5/issues/78) about the notes of the meeting, created a new page for the meating and uploaded my notes.|1 hour|Documentation|
+|6|During [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), created the very first pull request ([#77](https://github.com/bounswe/bounswe2022group5/pull/77)) of our repo to demonstrate other group members how does pull reuqest and branching mechanism of Github works.|15 minutes|Coding, Communication|
+|7|Created a new branch for the initial structure of our practice-app we created, created a pull request to merge it ([#80](https://github.com/bounswe/bounswe2022group5/pull/80)).|30 minutes|Coding|
+|8|Started working on the `comment/api` endpoint of our practice-app.|2 hours|Coding|
+
+## Week 9 (26/04/2022 - 02/05/2022)
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
