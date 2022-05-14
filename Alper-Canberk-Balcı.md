@@ -100,3 +100,5 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
+|1|Practice-app: Added Windows commands for Windows users to [README.md file](https://github.com/bounswe/bounswe2022group5/tree/master/practice-app#readme) [#79](https://github.com/bounswe/bounswe2022group5/issues/79#issuecomment-1126697904)|10 minutes |Documentation|
+|2|Practice-app: Opened my [issue #105](https://github.com/bounswe/bounswe2022group5/issues/105) for endpoint _article/_. Created a branch from master, according to the [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2) notes. |15 minutes |Documentation|
