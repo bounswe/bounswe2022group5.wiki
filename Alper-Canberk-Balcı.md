@@ -95,3 +95,4 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
+|1|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), reviewed the meeting notes ([#78](https://github.com/bounswe/bounswe2022group5/issues/78)). Added it to the Wiki Home Page. |3 hours  |Meeting, Documentation, Review|
