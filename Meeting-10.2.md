@@ -29,7 +29,7 @@
 
 ## Agenda
 - Determining endpoints of our API
-- Cerating an initial Django app
+- Creating an initial Django app
 - Determining and implementing our models
 - Division of labor
 - Branching and pull request conventions
