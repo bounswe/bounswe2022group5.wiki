@@ -153,3 +153,14 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |2|Updated my personal wiki page and filled the weekly efforts table for the ninth week. |5 minutes |Documentation |
 
 </details>
+
+<details>
+<summary> Week #10 (03/05/2022 - 09/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1). With the participation of all group mates, we have splitted our practice-app into some pieces. Thought about GET and POST parts of needed endpoints for the project. Discussed about how  to implement endpoints. |120 minutes|Meeting|
+|3|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We have decided on the endpoints and separated them into 12 pieces in such a way that every endpoint includes GET and POST functionalities. I have been assigned to comment-info part of the practice-app project. A simple API that gets the information of a comment with a specific ID as the GET functionality, and updates that comment with given fields as the POST functionality. |110 minutes |Meeting |
+|2|Updated my personal wiki page and filled the weekly efforts table for the tenth week. |10 minutes |Documentation |
+
+</details>
