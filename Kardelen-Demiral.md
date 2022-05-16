@@ -113,6 +113,38 @@ Here is a photo of me 😊
 |2|Updated my personal wiki page adding weekly effort table.  |5 minutes |Documentation|
 
 
+## Week #9 (26/04/2022 - 02/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Learned about Django and REST framework to use it in practice-app. |  2 hours |Research| 
+
+
+## Week #10 (03/05/2022 - 09/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), discussed how to implement our practice-app with the group members. |  2 hours |Meeting, Discussion|
+|2|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), made our final decision about the structure of practice-app and subdivision of the tasks. |  2 hours |Meeting, Discussion|
+|3|Updated my personal wiki page adding weekly effort table.  |5 minutes |Documentation|
+
+## Week #11 (10/05/2022 - 16/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the issue [#85](https://github.com/bounswe/bounswe2022group5/issues/85#issue-1230919820) which is about implementing the API for post-info, self-assigned it.|  15 minutes |Documentation|
+|2|Implemented the initial structure of the API for post-info. See the [relevant branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/feature/post-info/practice-app/post_info). Made a [pull request](https://github.com/bounswe/bounswe2022group5/pull/98) after finishing it. |  6 hours |Coding|
+|3|Opened the [issue #115](https://github.com/bounswe/bounswe2022group5/issues/115) which is about implementing the unit tests for post-info, self-assigned it.|  5 minutes |Documentation|
+|4|Implemented the unit tests for post-info. See the [relevant branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/testing/post-info). Made a [pull request](https://github.com/bounswe/bounswe2022group5/pull/116) after finishing it. |  5 hours |Coding, Testing|
+|5|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+
+
+
+
+ 
+
+
+
 
 
 
