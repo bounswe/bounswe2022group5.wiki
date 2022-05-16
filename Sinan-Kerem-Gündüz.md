@@ -141,3 +141,15 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |2|Updated my personal wiki page and filled the weekly efforts table for the eighth week. |5 minutes |Documentation |
 
 </details>
+
+</details>
+
+<details>
+<summary> Week #9 (26/04/2022 - 02/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|We have decided on Django and python in our practice-app. So I have started researching and learning about Django and corresponding tools.|120 minutes|Research|
+|2|Updated my personal wiki page and filled the weekly efforts table for the ninth week. |5 minutes |Documentation |
+
+</details>
