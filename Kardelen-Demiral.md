@@ -134,7 +134,7 @@ Here is a photo of me 😊
 |---|---|---|---|
 |1|Opened the issue [#85](https://github.com/bounswe/bounswe2022group5/issues/85#issue-1230919820) which is about implementing the API for post-info, self-assigned it.|  15 minutes |Documentation|
 |2|Implemented the initial structure of the API for post-info and UI of it. See the [relevant branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/feature/post-info/practice-app/post_info). Made a [pull request](https://github.com/bounswe/bounswe2022group5/pull/98) after finishing it. |  6 hours |Coding|
-|3|Opened the [issue #115](https://github.com/bounswe/bounswe2022group5/issues/115) which is about implementing the unit tests for post-info, self-assigned it.|  5 minutes |Documentation|
+|3|Opened the issue [#115](https://github.com/bounswe/bounswe2022group5/issues/115) which is about implementing the unit tests for post-info, self-assigned it.|  5 minutes |Documentation|
 |4|Implemented the unit tests for post-info. See the [relevant branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/testing/post-info). Made a [pull request](https://github.com/bounswe/bounswe2022group5/pull/116) after finishing it. |  5 hours |Coding, Testing|
 |5|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
