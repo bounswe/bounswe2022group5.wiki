@@ -5,6 +5,14 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+### Week 11 (10/05/2022 - /05/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Implemented the get and post methods of the API for article-info/api endpoint. Related issue: [#97](https://github.com/bounswe/bounswe2022group5/issues/97) Related pull request: [#125](https://github.com/bounswe/bounswe2022group5/pull/125).|6 hours|Coding|
+|2|Done research about how to use git commands.|30 min|Research|
+|3|Implemented a simple UI for the article-info endpoint.|5 hours|Coding|
+|4|Done [Postman Documentation](https://documenter.getpostman.com/view/20974520/UyxjEkH3) of the API.|30 min|Documentation|
+|5|Reviewed pull request [#119](https://github.com/bounswe/bounswe2022group5/pull/119).|30 min|Review|
 
 ### Week 10 (03/05/2022 - 09/05/2022)
 |#| Task |Duration|Type of Work|
