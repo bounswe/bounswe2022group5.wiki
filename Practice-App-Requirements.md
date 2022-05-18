@@ -29,6 +29,8 @@
 - **_Valid username_**: A username which includes alphanumerical characters and which is distinct from other usernames.
 
 - **_Valid email_**: A email passes the validation tests and which is distinct from other usernames.
+
+- **_Valid country name_**: A country name that exists in the response of the used [external COVID19 API](https://documenter.getpostman.com/view/10808728/SzS8rjbc).
   
 
 # 1. Functional Requirements
