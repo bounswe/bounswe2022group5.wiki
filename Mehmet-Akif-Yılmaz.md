@@ -5,6 +5,24 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
+
+### Week 10 (03/05/2022 - 09/05/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Participated [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) and discussed about the initial structure of the practice app and possible API's that can be used.|2 hours|Meeting|
+|2|Participated [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) and discussed about the final structure of the practice app and endpoints to be implemented.|2 hours|Meeting|
+
+
+### Week 9 (26/04/2022 - 02/05/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Studied on Django, rest framework and the use of git and Github for the practice app.|4 hours|Research|
+|2|Studied on API's and what they are used for.|1 hour|Research|
+
+### Week 8 (19/04/2022 - 25/04/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+
 ### Week 7 (12/04/2022 - 18/04/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
