@@ -11,6 +11,16 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+## Week 11 (10/05/2022 - 16/05/2022)
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+|1|Implemented the initial API structure of `comment/api` endpoint of our practice-app. Relevant issue: [#86](https://github.com/bounswe/bounswe2022group5/issues/86) , Relevenat PR: [#91](https://github.com/bounswe/bounswe2022group5/pull/91)|5 hours|Coding|
+|2|Made resarch about how to hide external API keys. Learned how to create a .env file.|30 minutes|Research|
+|3|Fixed a bug related to showing external API key in `comment/api` endpoint. Hid the API key in a environment variable in a .env file. Relevant issue: [#94](https://github.com/bounswe/bounswe2022group5/issues/94) , Relevenat PR: [#95](https://github.com/bounswe/bounswe2022group5/pull/95)|30 minutes|Coding|
+|4|Created the initial version of the frontend of `comment/api` endpoint. Relevant issue: [#120](https://github.com/bounswe/bounswe2022group5/issues/120) , Relevenat PR: [#112](https://github.com/bounswe/bounswe2022group5/pull/112)|6 hours|Coding|
+|5|Reviewed and merged the pull requests [#90](https://github.com/bounswe/bounswe2022group5/pull/90), [#110](https://github.com/bounswe/bounswe2022group5/pull/110)|45 minutes|Coding|
+
 ## Week 10 (03/05/2022 - 09/05/2022)
 
 | #  | Task | Duration | Type of Work |
