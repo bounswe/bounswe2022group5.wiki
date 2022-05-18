@@ -19,7 +19,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |2|Made resarch about how to hide external API keys. Learned how to create a .env file.|30 minutes|Research|
 |3|Fixed a bug related to showing external API key in `comment/api` endpoint. Hid the API key in a environment variable in a .env file. Relevant issue: [#94](https://github.com/bounswe/bounswe2022group5/issues/94) , Relevenat PR: [#95](https://github.com/bounswe/bounswe2022group5/pull/95)|30 minutes|Coding|
 |4|Created the initial version of the frontend of `comment/api` endpoint. Relevant issue: [#120](https://github.com/bounswe/bounswe2022group5/issues/120) , Relevenat PR: [#112](https://github.com/bounswe/bounswe2022group5/pull/112)|6 hours|Coding|
-|5|Reviewed and merged the pull requests [#90](https://github.com/bounswe/bounswe2022group5/pull/90), [#110](https://github.com/bounswe/bounswe2022group5/pull/110)|45 minutes|Coding|
+|5|Reviewed and merged the pull requests [#90](https://github.com/bounswe/bounswe2022group5/pull/90), [#110](https://github.com/bounswe/bounswe2022group5/pull/110)|45 minutes|Review|
 
 ## Week 10 (03/05/2022 - 09/05/2022)
 
