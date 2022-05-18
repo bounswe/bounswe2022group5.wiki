@@ -99,3 +99,12 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 1 | Doing research about REST APIs, HTTP, and general structure of Web Applications.  | 3 hours | Research |
 | 2 | Doing research about Flask and Django frameworks, reading documentation of them.  | 2 hours | Research |
 | 3 | Implementing basic endpoints in Django framework for practicing.  | 4 hours | Practice |
+
+
+## Week10 (03/05/2022 - 09/05/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), discussing about Practice Application.  | 2 hours | Communication |
+| 2 | Participating [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), deciding on the structure of the practice-app, dividing tasks among us.  | 2 hours | Communication |
+
