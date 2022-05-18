@@ -69,6 +69,7 @@
 
 ### 📌 Practice-App
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App-Requirements)
+- [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Class-Diagram)
 
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
