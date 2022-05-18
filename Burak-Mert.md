@@ -113,10 +113,10 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
-| 1 | Opening issue #88 about implementing category endpoint of the practice application. | 15 minutes | Documentation |
+| 1 | Opening issue [#88](https://github.com/bounswe/bounswe2022group5/issues/88) about implementing category endpoint of the practice application. | 15 minutes | Documentation |
 | 2 | Implementing initial structure of the application and push to the [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/enhancement/initial-structure-%2379). | 15 minutes | Documentation |
 | 3 | Implementing initial structure of the category endpoint and frontend for it. You can see the related [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/feature/category-%2388), and the [pull request](https://github.com/bounswe/bounswe2022group5/pull/93) for this branch.  | 5 hours | Implementation |
-| 4 | Detecting a bug about misdirecting urls in the application, opening an issue, #113, for the bug, creating a new [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/bug-fix/category-%23113) and a [pull request](https://github.com/bounswe/bounswe2022group5/pull/114) for corrected version of the application.  | 2 hours | Debugging |
-| 5 | Opening a new issue, #117, for implementing unit tests of the application.  | 15 minutes | Documentation |
+| 4 | Detecting a bug about misdirecting urls in the application, opening an issue, [#113](https://github.com/bounswe/bounswe2022group5/issues/113), for the bug, creating a new [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/bug-fix/category-%23113) and a [pull request](https://github.com/bounswe/bounswe2022group5/pull/114) for corrected version of the application.  | 2 hours | Debugging |
+| 5 | Opening a new issue, [#117](https://github.com/bounswe/bounswe2022group5/issues/117), for implementing unit tests of the application.  | 15 minutes | Documentation |
 | 6 | Implementing unit tests for the category endpoint of the application. You can see the related [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/testing/category-%23117) and [pull request](https://github.com/bounswe/bounswe2022group5/pull/119)  | 2 hours | Testing |
 | 7 | Reviewing these pull requests: #113, #120  | 2 hours | Testing |
