@@ -115,7 +115,7 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |2|Practice-app: issue [#105](https://github.com/bounswe/bounswe2022group5/issues/105). Made some changes in the implementation. Make commits finally. |5 hours |Coding, Documentation|
 |3|Practice-app: opened a Pull Request [#129](https://github.com/bounswe/bounswe2022group5/pull/129) for issue #105. |10 minutes |Coding|
 |4|Practice-app: issue [#105](https://github.com/bounswe/bounswe2022group5/issues/105). Tested my API in Postman. Prepared and published the [Documentation](https://documenter.getpostman.com/view/12691360/UyxkmmMA) under the issue. |1 hour |Coding, Documentation|
-|5|Practice-app: issue [#140](https://github.com/bounswe/bounswe2022group5/issues/140). Extension to #105. Implemented Unit tests, front-end, and some enhancements in the API. |7 hours |Coding|
+|5|Practice-app: Opened issue [#140](https://github.com/bounswe/bounswe2022group5/issues/140). Extension to #105. Implemented Unit tests, front-end, and some enhancements in the API. |7 hours |Coding|
 |6|Practice-app: opened a Pull Request [#154](https://github.com/bounswe/bounswe2022group5/pull/154) for issue #140, mentioned it in the comments under. |10 minutes |Coding|
 |7|Practice-app: Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1) helped to taking meeting notes. Contributed to the use-case and class diagrams for the practice-app, finished them together with the group members. Contributed to the Milestone 2 report and project plan, finished them. _ ADD LINKS_| 4 hours |Meeting, Documentation|
 |7|Meeting 12.1 action item 4: Uploaded the project plan and ram _HERE_  |20 minutes|Documentation|
