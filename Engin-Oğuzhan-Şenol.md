@@ -82,3 +82,45 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |8|Uploaded the [use-case diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram), and [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) to the wiki page|20 minutes|Task|
 |9|Finalizing the deliverables and Milestone Report 1 for submission.|3 hours|Task|
 
+## Week 8 (19.04.2022 - 25.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+## Week 9 (26.04.2022 - 02.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched how to use GitHub, using pull requests, commits, pushes, and other necessary features.|1 hour|Research|
+|2|Researched how to use Django and REST framework.|2 hours|Research|
+
+## Week 10 (03.05.2022 - 09.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), discussed how to implement APIs and the initial structure of the practice app.|2 hours|Meeting|
+|2|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), decided what we are going to do for the practice app. Divided the tasks for each member, which mine is rate-comment.|110 minutes|Meeting|
+
+## Week 11 (10.05.2022 - 16.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened issue [#109](https://github.com/bounswe/bounswe2022group5/issues/109) for implementing rate-comment endpoints.|10 minutes|Task|
+|2|Created a new branch named practice-app/feature/rate-comment#109 for the relevant issue.|5 minutes|Task|
+|3|Started to implement rate-comment endpoints using Django and REST Framework|10 hours|Task|
+
+## Week 12 (17.05.2022 - 23.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Continued to implement rate-comment endpoints using Django and REST Framework |5 hours|Task|
+|2|Committed and pushed what is implemented for rate comment, and created a [pull request](https://github.com/bounswe/bounswe2022group5/pull/133) for the relevant issue.|20 minutes|Task|
+|3|Opened issue [#134](https://github.com/bounswe/bounswe2022group5/issues/134) for unit tests of implementing rate-comment endpoints.|5 minutes|Task|
+|4|Created a new branch named practice-app/testing/rate-comment#134 for the relevant issue.|5 minutes|Task|
+|5|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). Contributed to the use-case and class diagrams for the practice app. Contributed to the Milestone 2 report, project plan, and RAM.|3.5 hours|Meeting|
+|6|Implemented unit tests for rate-comment endpoints.|5 hours|Task|
+|7|Committed and pushed the unit tests for rate comment, and created a [pull request](https://github.com/bounswe/bounswe2022group5/pull/160) for the relevant issue.|20 minutes|Task|
+|8|Opened issue [#156](https://github.com/bounswe/bounswe2022group5/issues/156) for bugs in rate-comment endpoints.|5 minutes|Task|
+|9|Fixed bugs for rate-comment endpoints|1 hour|Task|
+|10|Committed and pushed corrected rate comment endpoints, and created [a pull request](https://github.com/bounswe/bounswe2022group5/pull/157) for the relevant issue.|5 minutes|Task|
+|11|Reviewed and merged the pull request: [#153](https://github.com/bounswe/bounswe2022group5/pull/153)|10 minutes|Task|
+|12|Prepared Rate Comment sequence diagram.|15 minutes|Task|
+|13|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). Dockerized and deployed our practice app.|2 hours|Meeting|
+|14|Opened [issue #161](https://github.com/bounswe/bounswe2022group5/issues/161). Uploaded [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Sequence-Diagrams) to our wiki page.|30 minutes|Task|
+|15|Prepared individual Milestone 2 Report.|3 hours|Task|
+|16|Prepared the documentation of the rate-comment API using Postman|1 hour|Task|
