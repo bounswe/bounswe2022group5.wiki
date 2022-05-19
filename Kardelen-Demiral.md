@@ -140,6 +140,18 @@ Here is a photo of me 😊
 |6|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
 
+## Week #12 (17/05/2022 - 23/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the issue [#135](https://github.com/bounswe/bounswe2022group5/issues/135) which is about some enhancements in the post-info API, self-assigned it.|  10 minutes |Documentation|
+|2|Made some modifications in API for post-info and UI of it as the issue [#135](https://github.com/bounswe/bounswe2022group5/issues/135) says. |  1 hour |Coding|
+|3|Changed the external API used in post-info API as the issue [#137](https://github.com/bounswe/bounswe2022group5/issues/137) says.|  30 minutes |Documentation|
+|4|Made a pull request containing some enhancements explained above. Pull request: [#138](https://github.com/bounswe/bounswe2022group5/pull/138) |  20 minutes |Coding |
+|5|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). Contributed to the use-case and class diagrams for the practice-app, finished them together with the group members. Contributed to the Milestone 2 report and project plan, finished them.  | 3.5 hours |Meeting, Documentation|
+|6|Prepared my individual Milestone 2 Report.  |3 hours |Documentation|
+|7|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+
 
 
  
