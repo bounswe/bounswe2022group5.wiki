@@ -68,7 +68,7 @@ We have 4 models: __Category__, __Post__, __Comment__ and __Article__. We implem
 	- _user_: ForeignKey(User, null=false)
 	- _timestamp_: DateTimeField
 	- _country_: CharField
-	- _covid19cases_: IntegerField
+	- _covid19cases_: JSONField
 	- _nof_upvotes_: IntegerField(default=0)
 	- _nof_downvotes_: IntegerField(default=0)
 - __Comment__
@@ -93,7 +93,7 @@ We have 4 models: __Category__, __Post__, __Comment__ and __Article__. We implem
 We decided to use 3 external public API:
 - [Meta Weather API](https://www.metaweather.com/api/): We are going to include current weather info in comments. By using the _city_name_ field of our Comment model, we are going to get weather info and put it into the _weather_ field.
 - [Dictionary API](https://dictionaryapi.dev/): We are going to get definition of the name of a category by using this API.  By using _name_ field, we are going to get the definition of this word and put it in _definition_ field.
-- [Coronavirus API](https://coronavirus.m.pipedream.net/): We are going to include number of confirmed coronavirus cases in a country in our posts by using this API. By using _country_ field in our posts, we are going to get number of confirmed coronavirus cases in that country and put it in _covid19cases_ field.
+- [Coronavirus API](https://documenter.getpostman.com/view/10808728/SzS8rjbc): We are going to include number of confirmed coronavirus cases and number of deaths in a country on the day of the post sent in our posts by using this API. By using _country_ field in our posts, we are going to get number of confirmed coronavirus cases and deaths in that country and put it in _covid19cases_ field.
 
 ### Django Apps
 Our django project will include these apps:
