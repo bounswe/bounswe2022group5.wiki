@@ -71,6 +71,8 @@
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App-Requirements)
 - [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Use-Case-Diagram)
+- [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-RAM)
 
 ### ❓ Responses
 - [TA's Response 1.1](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1)
