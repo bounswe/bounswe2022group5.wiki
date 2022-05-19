@@ -126,4 +126,42 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 
 </details>
 
+<details>
+<summary>Week #9 (26/04/2022 - 02/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Build the backend of a [project](https://github.com/yavuuzsameet/rating-doc-react) using django.  |360 minutes  |Coding, Practice|
+
+</details>
+
+<details>
+<summary>Week #10 (03/05/2022 - 09/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1). We discussed about the implementation and the description of practice-app. We talked about the APIs researched. We offered some functionalities for the APIs of practice-app, but not decided for certain.  |120 minutes  |Meeting|
+|2|Attented [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We divide labour for the practice-app. Every group member took on at least one functionality. The initial models and some necessary files are implemented during the meeting. I took the responsibility for post app which creates a post and returns all posts. |110 minutes  |Meeting|
+
+</details>
+
+<details>
+<summary>Week #11 (10/05/2022 - 16/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Started to work on post app by creating issue [#83](https://github.com/bounswe/bounswe2022group5/issues/83).  |20 minutes  |Documentation|
+|2|Implemented the backend of the post app by implementing Post API. |150 minutes  |Coding|
+|3|Added external API to the app. |50 minutes  |Coding|
+|4|Tested the API from Postman. |30 minutes  |Testing|
+|5|Made research about testing in django and forms in django. |240 minutes  |Research|
+|6|Implemented the frontend of the post app by implementing additional methods HTML templates and CSS. |240 minutes  |Coding|
+|7|Implemented unit tests for post app. See issue [#101](https://github.com/bounswe/bounswe2022group5/issues/101) |60 minutes  |Coding|
+|8|Implemented new feature to the post app. User info is fetched from session. See issue [#121](https://github.com/bounswe/bounswe2022group5/issues/121) |45 minutes  |Coding|
+|9|Occasionally made improvements. See issue [#102](https://github.com/bounswe/bounswe2022group5/issues/102) |100 minutes  |Coding|
+|10|Handled pull requests: [#80](https://github.com/bounswe/bounswe2022group5/pull/80), [#98](https://github.com/bounswe/bounswe2022group5/pull/98), [#114](https://github.com/bounswe/bounswe2022group5/pull/114), [#116](https://github.com/bounswe/bounswe2022group5/pull/116), [#127](https://github.com/bounswe/bounswe2022group5/pull/127), [#133](https://github.com/bounswe/bounswe2022group5/pull/133), [#138](https://github.com/bounswe/bounswe2022group5/pull/138), . |50 minutes  |Review|
+|11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
+
+
 
