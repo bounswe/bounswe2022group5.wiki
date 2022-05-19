@@ -96,9 +96,26 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |---|---|---|---|
 |1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), took the meeting notes. Created the page and added it to the _Sidebar etc. |3 hours  |Meeting, Documentation|
 |2|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), reviewed the meeting notes ([#78](https://github.com/bounswe/bounswe2022group5/issues/78)). Added it to the Wiki Home Page. |3 hours  |Meeting, Documentation, Review|
-### Week 10 (03/05/2022 - 09/05/2022)
+
+### Week 11 (10/05/2022 - 16/05/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Practice-app: Added Windows commands for Windows users to [README.md file](https://github.com/bounswe/bounswe2022group5/tree/master/practice-app#readme) [#79](https://github.com/bounswe/bounswe2022group5/issues/79#issuecomment-1126697904)|10 minutes |Documentation|
+|1|Practice-app: Added Windows commands for Windows users to [README.md file](https://github.com/bounswe/bounswe2022group5/tree/master/practice-app#readme) [issue #79](https://github.com/bounswe/bounswe2022group5/issues/79#issuecomment-1126697904)|10 minutes |Documentation|
 |2|Practice-app: Opened my [issue #105](https://github.com/bounswe/bounswe2022group5/issues/105) for endpoint _article/_. Created a branch from master, according to the [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2) notes. |15 minutes |Documentation|
+|3|Practice-app: Implemented the initial structure of API for _article/_ endpoint. |5 hours |Coding|
+|4|Practice-app: Reviewed and merged the pull request: [#123](https://github.com/bounswe/bounswe2022group5/pull/123). |10 minutes|Review|
+|5|Practice-app: Reviewed pull request [#107](https://github.com/bounswe/bounswe2022group5/pull/107#issuecomment-1128158929). It btought some issues, and the source of the problem is found. The PR canceled and was opened here PR [#125](https://github.com/bounswe/bounswe2022group5/pull/125)|20 minutes|Review|
+
+### Week 12 (17/05/2022 - 23/05/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Practice-app: Reviewed the issues: [#102](https://github.com/bounswe/bounswe2022group5/issues/102), [#137](https://github.com/bounswe/bounswe2022group5/issues/137), [#97](https://github.com/bounswe/bounswe2022group5/issues/97), [#108](https://github.com/bounswe/bounswe2022group5/issues/108), [#144](https://github.com/bounswe/bounswe2022group5/issues/144) by merging Pull Requests: [#136](https://github.com/bounswe/bounswe2022group5/pull/136), [#139](https://github.com/bounswe/bounswe2022group5/pull/139), [#125](https://github.com/bounswe/bounswe2022group5/pull/125), [#132](https://github.com/bounswe/bounswe2022group5/pull/132), [#146](https://github.com/bounswe/bounswe2022group5/pull/146) |10 minutes |Documentation, Review|
+|2|Practice-app: issue [#105](https://github.com/bounswe/bounswe2022group5/issues/105). Made some changes in the implementation. Make commits finally. |5 hours |Coding, Documentation|
+|3|Practice-app: opened a Pull Request [#129](https://github.com/bounswe/bounswe2022group5/pull/129) for issue #105. |10 minutes |Coding|
+|4|Practice-app: issue [#105](https://github.com/bounswe/bounswe2022group5/issues/105). Posted my API in Postman. Prepared and published the [Documentation](https://documenter.getpostman.com/view/12691360/UyxkmmMA) under the issue. |1 hour |Coding, Documentation|
+|5|Practice-app: issue [#140](https://github.com/bounswe/bounswe2022group5/issues/140). Extension to #105. Implemented Unit tests, front-end, and some enhancements in the API. |7 hours |Coding|
+|6|Practice-app: opened a Pull Request [#154](https://github.com/bounswe/bounswe2022group5/pull/154) for issue #140, mentioned it in the comments under. |10 minutes |Coding|
+|7|Practice-app: Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1) helped to taking meeting notes. Contributed to the use-case and class diagrams for the practice-app, finished them together with the group members. Contributed to the Milestone 2 report and project plan, finished them. | 4 hours |Meeting, Documentation|
+|7|Meeting 12.1 action item 4: Uploaded the project plan and ram _HERE_  |20 minutes|Documentation|
