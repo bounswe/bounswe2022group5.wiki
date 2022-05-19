@@ -150,7 +150,8 @@ Here is a photo of me 😊
 |4|Made a pull request containing some enhancements explained above. Pull request: [#138](https://github.com/bounswe/bounswe2022group5/pull/138) |  20 minutes |Coding |
 |5|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). Contributed to the use-case and class diagrams for the practice-app, finished them together with the group members. Contributed to the Milestone 2 report and project plan, finished them.  | 3.5 hours |Meeting, Documentation|
 |6|Prepared my individual Milestone 2 Report.  |3 hours |Documentation|
-|7|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+|7|Prepared "Update Post" sequence diagram.  |1 hour |Documentation|
+|8|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
 
 
