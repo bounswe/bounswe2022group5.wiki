@@ -151,7 +151,9 @@ Here is a photo of me 😊
 |5|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). Contributed to the use-case and class diagrams for the practice-app, finished them together with the group members. Contributed to the Milestone 2 report and project plan, finished them.  | 3.5 hours |Meeting, Documentation|
 |6|Prepared my individual Milestone 2 Report.  |3 hours |Documentation|
 |7|Prepared "Update Post" sequence diagram.  |1 hour |Documentation|
-|8|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+|8|Opened the issue [#149](https://github.com/bounswe/bounswe2022group5/issues/149) which is for the preparation of the documentation of post-info API, self-assigned it.  |5 minutes |Documentation|
+|9|Prepared the documentation of the post-info API. See: [post-info API documentation](https://documenter.getpostman.com/view/20881320/UyxnEQnH).  |30 minutes |Documentation|
+|10|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
 
 
