@@ -70,3 +70,5 @@ You can find more details about [our communication plan](https://github.com/boun
 ## Practice App
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App-Requirements)
 - [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Class-Diagram)
+- [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Project-Plan)
+- [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-RAM)
