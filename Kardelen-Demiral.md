@@ -153,7 +153,10 @@ Here is a photo of me 😊
 |7|Prepared "Update Post" sequence diagram.  |1 hour |Documentation|
 |8|Opened the issue [#149](https://github.com/bounswe/bounswe2022group5/issues/149) which is for the preparation of the documentation of post-info API, self-assigned it.  |5 minutes |Documentation|
 |9|Prepared the documentation of the post-info API. See: [post-info API documentation](https://documenter.getpostman.com/view/20881320/UyxnEQnH).  |30 minutes |Documentation|
-|10|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+|10|Prepared the documentation of the post-info API. See: [post-info API documentation](https://documenter.getpostman.com/view/20881320/UyxnEQnH).  |30 minutes |Documentation|
+|11|Reviewed and merged the pull request [#159](https://github.com/bounswe/bounswe2022group5/pull/159)  |20 minutes |Review|
+|12|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
+
 
 
 
