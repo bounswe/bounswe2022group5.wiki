@@ -15,10 +15,10 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
-|1|Implemented the initial API structure of `comment/api` endpoint of our practice-app. Relevant issue: [#86](https://github.com/bounswe/bounswe2022group5/issues/86) , Relevenat PR: [#91](https://github.com/bounswe/bounswe2022group5/pull/91)|5 hours|Coding|
+|1|Implemented the initial API structure of `comment/api` endpoint of our practice-app. Relevant issue: [#86](https://github.com/bounswe/bounswe2022group5/issues/86) , Relevant PR: [#91](https://github.com/bounswe/bounswe2022group5/pull/91)|5 hours|Coding|
 |2|Made resarch about how to hide external API keys. Learned how to create a .env file.|30 minutes|Research|
-|3|Fixed a bug related to showing external API key in `comment/api` endpoint. Hid the API key in a environment variable in a .env file. Relevant issue: [#94](https://github.com/bounswe/bounswe2022group5/issues/94) , Relevenat PR: [#95](https://github.com/bounswe/bounswe2022group5/pull/95)|30 minutes|Coding|
-|4|Created the initial version of the frontend of `comment/api` endpoint. Relevant issue: [#120](https://github.com/bounswe/bounswe2022group5/issues/120) , Relevenat PR: [#112](https://github.com/bounswe/bounswe2022group5/pull/112)|6 hours|Coding|
+|3|Fixed a bug related to showing external API key in `comment/api` endpoint. Hid the API key in a environment variable in a .env file. Relevant issue: [#94](https://github.com/bounswe/bounswe2022group5/issues/94) , Relevant PR: [#95](https://github.com/bounswe/bounswe2022group5/pull/95)|30 minutes|Coding|
+|4|Created the initial version of the frontend of `comment/api` endpoint. Relevant issue: [#120](https://github.com/bounswe/bounswe2022group5/issues/120) , Relevant PR: [#112](https://github.com/bounswe/bounswe2022group5/pull/112)|6 hours|Coding|
 |5|Reviewed and merged the pull requests [#90](https://github.com/bounswe/bounswe2022group5/pull/90), [#110](https://github.com/bounswe/bounswe2022group5/pull/110)|45 minutes|Review|
 
 ## Week 10 (03/05/2022 - 09/05/2022)
@@ -29,7 +29,7 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |2|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) in which we brainstormed to design an API.|2 hours|Communication|
 |3|Thought about the possible implementation schemas for our practice-app. Did some pre research for our Meeting 10.2, tried out Django to create an initial structure of our practice app.|5 hours|Research, Coding|
 |4|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2) in which we made last decisions about our practice-app, we implemented our models.|~2 hours|Coding, Communication|
-|5|Took notes of [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). Created issue [#78](https://github.com/bounswe/bounswe2022group5/issues/78) about the notes of the meeting, created a new page for the meating and uploaded my notes.|1 hour|Documentation|
+|5|Took notes of [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). Created issue [#78](https://github.com/bounswe/bounswe2022group5/issues/78) about the notes of the meeting, created a new page for the meeting and uploaded my notes.|1 hour|Documentation|
 |6|During [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), created the very first pull request ([#77](https://github.com/bounswe/bounswe2022group5/pull/77)) of our repo to demonstrate other group members how does pull reuqest and branching mechanism of Github works.|15 minutes|Coding, Communication|
 |7|Created a new branch for the initial structure of our practice-app we created, created a pull request to merge it ([#80](https://github.com/bounswe/bounswe2022group5/pull/80)).|30 minutes|Coding|
 |8|Started working on the `comment/api` endpoint of our practice-app.|2 hours|Coding|
