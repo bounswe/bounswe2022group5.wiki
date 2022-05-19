@@ -81,3 +81,18 @@ My E-Mail: bestasbengin@gmail.com
 |3|Filled my individual work to the Summary of Work Done of Each Member section in Milestone 1 Report.|1.5 Hours|Documentation|
 |4|Got assigned to the issue [#66](https://github.com/bounswe/bounswe2022group5/issues/66) about creating a sequence diagram for Editing Post, Doctor Adding Tag and helped it to be done.|2 Hours|Documentation|
 |5|Finished the sequence diagram for Rating a Comment with the help of other assignees.|2 Hours|Documentation|
+
+## Week 8 (19.04.2022 - 25.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|The new assignment was given and I researched the parts I did not know.|45 Minutes|Research|
+
+## Week 9 (26.04.2022 - 02.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|My group and I decided to use Django for our practice-app so I watched youtube videos to understand Django.|1.5 Hours|Research|
+
+## Week 10 (03.05.2022 - 09.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) and [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We assigned the tasks for practice-app to group members. Talked about what we are going to do with practice-app.|4 Hours|Meeting|
