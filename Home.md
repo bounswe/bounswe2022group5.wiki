@@ -40,6 +40,8 @@ You can find more details about [our communication plan](https://github.com/boun
 - [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2)
 - [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1)
 - [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2)
+- [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3)
+
 ## Customer Meeting Notes
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
 - [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2)
