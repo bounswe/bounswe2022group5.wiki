@@ -28,6 +28,7 @@
 ![PR APP_](https://user-images.githubusercontent.com/77230368/169382686-7065ffcd-7b22-4886-8e2d-b3b2d4aedcda.png)
 
 ### 11. Rate Article
+![Blank diagram - PR APP_ Rate Article](https://user-images.githubusercontent.com/77230368/169528122-134a7cb5-1fe6-40d0-b106-89a400985c4b.png)
 
 ### 12. Create User
 ![PR APP_Create User](https://user-images.githubusercontent.com/77230368/169382713-e054761d-5c7c-46c0-846c-9b7ae48e7b55.png)
