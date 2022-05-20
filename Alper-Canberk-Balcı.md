@@ -122,5 +122,5 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |9|Practice-app: Prepared my individual Milestone 2 Report.  |3 hours|Documentation|
 |10|Practice-app: Prepared "Create Article" [sequence diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Sequence-Diagrams#7-create-article).  |30 minutes|Documentation|
 |11|Practice-app: Reviewed the issue [#142](https://github.com/bounswe/bounswe2022group5/issues/142)|10 minutes|Review|
-|12|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). Deployed our app in the meeting. |2.5 hours  |Meeting, Documentation|
+|12|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). [Deployed](http://3.69.144.13:8888/) our app in the meeting. |2.5 hours  |Meeting, Documentation|
 |13|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). Gathering all the fixes, and [submission](https://github.com/bounswe/bounswe2022group5/tree/master/deliverables/CMPE352_Milestone_2) was done in the meeting. |1 hour  |Meeting, Documentation|
