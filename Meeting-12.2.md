@@ -3,7 +3,7 @@
 ## Meeting Information 
 
 ### Date : 19/05/2022 19:30 - 21:45
-### Duration : 2 hours 12 minutes
+### Duration : 2 hours 15 minutes
 ### Platform : Discord
 
 ## Participants 
