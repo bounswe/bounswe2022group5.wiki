@@ -123,4 +123,4 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |13|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). Dockerized and deployed our practice app.|2 hours|Meeting|
 |14|Opened issue [#161](https://github.com/bounswe/bounswe2022group5/issues/161). Uploaded [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Sequence-Diagrams) to our wiki page.|30 minutes|Task|
 |15|Prepared individual Milestone 2 Report.|3 hours|Task|
-|16|Prepared the documentation of the rate-comment API using Postman|1 hour|Task|
+|16|Prepared the [documentation](https://documenter.getpostman.com/view/21027790/UyxogijQ) of the rate-comment API using Postman|1 hour|Task|
