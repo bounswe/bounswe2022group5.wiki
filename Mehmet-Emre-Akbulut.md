@@ -127,5 +127,54 @@ I'm excited for next week 🚀 🚀
 |5|Worked with teammate to complete [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables) pdf.  |60 minutes  |Meeting, Documentation|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |15 minutes  |Documentation|
 
+
+
 </details>
+<details>
+<summary>Week #8 (19/04/2022 - 25/04/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Research about HTTP Protocols, API's, and RESTful API's.  |40 minutes  |Research|
+|2|Implemented an API for practice.  |150 minutes  |Practice|
+|3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |10 minutes  |Documentation|
+
+</details>
+<details>
+<summary>Week #9 (26/04/2022 - 02/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Spring break
+
+</details>
+<details>
+<summary>Week #10 (03/05/2022 - 09/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1). We talked about the best ways to develope the practice app. Also some of us explained what is an API and how we use them .  |120 minutes  |Meeting|
+|2|Attented [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We divide labour for the practice-app. Every group member took on at least one functionality. The initial models and some necessary files are implemented during the meeting. I took the responsibility for *User app* which creates a user and returns all users. |110 minutes  |Meeting|
+
+</details>
+
+<details>
+<summary>Week #11 (10/05/2022 - 16/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|I have started to develop User API, opened issue [#81](https://github.com/bounswe/bounswe2022group5/issues/81).  |30 minutes  |Documentation|
+|2|Initial structure of the User App by implementing User API. |200 minutes  |Coding|
+|3|Solved some bugs and added external API to the app. |100 minutes  |Coding|
+|4|Postman Collection creation for API. |40 minutes  |Testing|
+|5|Learned how to use Django Templates and views. |300 minutes  |Research|
+|6|Frontend of the User app (HTML and CSS). |300 minutes  |Coding|
+|7|Unit tests for User app. See issue [#104](https://github.com/bounswe/bounswe2022group5/issues/104) |50 minutes  |Coding|
+|8|Implemented Login and Home Page of Practice App of group 5. Issue [#121](https://github.com/bounswe/bounswe2022group5/issues/121) |300 minutes  |Coding|
+|9|Improvements for practice app.  See issue [#148](https://github.com/bounswe/bounswe2022group5/issues/148) |100 minutes  |Coding|
+|10|Handled pull requests: [#82](https://github.com/bounswe/bounswe2022group5/pull/82), [#89](https://github.com/bounswe/bounswe2022group5/pull/89), [#103](https://github.com/bounswe/bounswe2022group5/pull/103), [#118](https://github.com/bounswe/bounswe2022group5/pull/118), [#127](https://github.com/bounswe/bounswe2022group5/pull/127), [#150](https://github.com/bounswe/bounswe2022group5/pull/150) . |100 minutes  |Review|
+|11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
+
+
 
