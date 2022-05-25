@@ -88,3 +88,28 @@ Mail: oguzhan.demirel@boun.edu.tr
 |3|Created a title page with Kerem as the issue [#68](https://github.com/bounswe/bounswe2022group5/issues/68) says. |1 hour |Meeting, Documentation|
 |4|Wrote my part of Individual Works part of the Milestone 1 Report. |1 hour 30 minutes |Documentation|
 |5|Added weekly effort table.  |30 minutes |Documentation|
+
+## Week 8 (19/04/2022 - 25/04/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|I'm looking into REST APIs, HTTP, and the overall framework of web applications. |2 hours|Research|
+|2|Reading documentation and conducting research on the Flask and Django frameworks. |2 hours |Research|
+|3|Added weekly effort table.  |10 minutes |Documentation|
+
+## Week 10 (03/05/2022 - 09/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attending [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), where we discussed Practice Application.. |2 hours|Meeting|
+|2|Attending [Meeting 10.2] (https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), where we decided on the framework of the practice app and divided work between us. |2 hours |Meeting, Discussion, Documentation|
+|3|Added weekly effort table.  |15 minutes |Documentation|
+
+## Week 11 (10/05/2022 - 16/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opening issue [#96](https://github.com/bounswe/bounswe2022group5/issues/96) regarding the implementation of the practice application's rate-post endpoint. |15 minutes|Documentation|
+|2|Implementing rate-post endpoint and opened pull request [#126](https://github.com/bounswe/bounswe2022group5/pull/126) |10 hours |Implementation|
+|3|I realized a bug about the implementation and fixed this bug. Opened pull request [#128](https://github.com/bounswe/bounswe2022group5/pull/128) |1 hour |Implementation|
+|4|Added weekly effort table.  |30 minutes |Documentation|
