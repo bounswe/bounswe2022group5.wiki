@@ -5,7 +5,21 @@ Hi, I am Mehmet Akif Yılmaz. I am a junior Electrical and Electronics Engineeri
 * Github : [makifyilmaz](https://github.com/makifyilmaz)
 ## Weekly Personal Effort 
 
-### Week 11 (10/05/2022 - /05/2022)
+### Week 12 (17/05/2022 - 23/05/2022)
+|#| Task |Duration|Type of Work|
+|----|----|----|----|
+|1|Implemented the unit tests for the API and for the article-info/api endpoint as described in the issue. Opened a pull request for merging it. Related issue: [#108](https://github.com/bounswe/bounswe2022group5/issues/108) Related pull request: [#132](https://github.com/bounswe/bounswe2022group5/pull/132).|5 hours|Coding|
+|2|Fixed a bug for the article info endpoint about misdirecting URL when trying to go to the previous page. Related issue: [#144](https://github.com/bounswe/bounswe2022group5/issues/144) Related pull request: [#146](https://github.com/bounswe/bounswe2022group5/pull/146).|1 hour|Coding|
+|3|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1) where we worked on the requirements, Use Case Diagram and Class Diagram for the practice app as a group. We also worked on the Milestone 2 Group report.|3 hours|Meeting, Documentation|
+|4|Uploaded the Use Case Diagram of the practice app to a [wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Use-Case-Diagram).|15 min|Documentation|
+|5|Filled the Individual Work part of Milestone 2 Group report. |30 min|Documentation|
+|6|Prepared my Individual Milestone 2 report.|3 hours|Documentation|
+|7|Prepared the "Update Article" sequence diagram for the practice application.|30 min|Documentation|
+|8|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2) where we dockerized and deployed our application on an Amazon AWS EC2 instance.|2 hours|Coding|
+|9|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3) where we finalized and submitted our Milestone 2 Group report.|1 hour|Meeting,Documentation|
+|10|Reviewed and merged pull requests [#129](https://github.com/bounswe/bounswe2022group5/pull/129), [#154](https://github.com/bounswe/bounswe2022group5/pull/154).|1 hour|Review|
+
+### Week 11 (10/05/2022 - 16/05/2022)
 |#| Task |Duration|Type of Work|
 |----|----|----|----|
 |1|Implemented the get and post methods of the API for article-info/api endpoint. Related issue: [#97](https://github.com/bounswe/bounswe2022group5/issues/97) Related pull request: [#125](https://github.com/bounswe/bounswe2022group5/pull/125).|6 hours|Coding|
