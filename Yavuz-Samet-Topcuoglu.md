@@ -163,5 +163,22 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
 
+<details>
+<summary>Week #12 (17/05/2022 - 23/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Fixed a bug on the Post App by changing the external API. See issue [#137](https://github.com/bounswe/bounswe2022group5/issues/137).  |45 minutes  |Coding|
+|2|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). UML Diagrams, Requirements and Milestone Report of the practice-App are completed during the meeting with collaborative work of group members. Also, I have been assigned to upload the class diagram of the practice-app. |210 minutes  |Meeting|
+|3|Uploaded [Class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Class-Diagram) of the practice-app. See issue [#142](https://github.com/bounswe/bounswe2022group5/issues/142). |5 minutes  |Documentation|
+|4|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). Dockerization and deployment of the project is done throughout the meeting. I have been assigned to update the class diagram which had some changes between Meeting [12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1) and [12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). |135 minutes  |Meeting|
+|5|Created a [sequence diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Sequence-Diagrams) for creating a post. |15 minutes  |Documentation|
+|6|Explained my individual efforts during practice-app in the milestone report. |80 minutes  |Documentation|
+|7|Updated class diagram of the practice-app. |15 minutes  |Documentation|
+|8|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). The milestone report is finalized and submitted. |60 minutes  |Meeting|
+|9|Handled pull request: [#157](https://github.com/bounswe/bounswe2022group5/pull/157). |15 minutes  |Review|
+|10|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
+
 
 
