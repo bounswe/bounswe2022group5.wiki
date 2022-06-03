@@ -176,6 +176,22 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |4|With the pull request [#110](https://github.com/bounswe/bounswe2022group5/pull/110). I have implemented simple UI for the frontend of the API. Committed and pushed it to our shared GitHub.|Coding |120 minutes |
 |5|Opened issue [#111](https://github.com/bounswe/bounswe2022group5/issues/111), related with the unit tests of the endpoint. |10 minutes |Documentation |
 |6|Implemented unit tests and tested with my code with them. Endpoint successfully passed the tests. Committed, pushed and merged the tests with pull request [#124](https://github.com/bounswe/bounswe2022group5/pull/124). After merging, related issue is automatically closed.|250 minutes |Coding |
-|7|Reviewed issues [#86](https://github.com/bounswe/bounswe2022group5/issues/86), [#91](https://github.com/bounswe/bounswe2022group5/pull/91), [#94](https://github.com/bounswe/bounswe2022group5/issues/94), [#95](https://github.com/bounswe/bounswe2022group5/pull/95), [#98](https://github.com/bounswe/bounswe2022group5/pull/98). Made some comments on the parts that can be updated, enhanced. |Review |40 minutes|
+|7|Reviewed issues and pull requests: [#86](https://github.com/bounswe/bounswe2022group5/issues/86), [#91](https://github.com/bounswe/bounswe2022group5/pull/91), [#94](https://github.com/bounswe/bounswe2022group5/issues/94), [#95](https://github.com/bounswe/bounswe2022group5/pull/95), [#98](https://github.com/bounswe/bounswe2022group5/pull/98). Made some comments on the parts that can be updated, enhanced. |40 minutes |Review|
 |8|Updated my personal wiki page and filled the weekly efforts table for the eleventh week. |30 minutes |Documentation |
+</details>
+
+<details>
+<summary> Week #12 (17/05/2022 - 23/05/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|I have opened issue [#143](https://github.com/bounswe/bounswe2022group5/issues/143), which is the overall enhancements in the endpoint. Such as, some minor bug fixes, moving the API key to the .env file.|15 minutes |Documentation|
+|2|Made the enhancements, also some minor bugs fixed. Together with pull request [#155](https://github.com/bounswe/bounswe2022group5/pull/155), We have merged the code in to our master. Related issue has been closed.|180 minutes |Coding |
+|3|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). We have created the class diagram, use case diagram and project plan in the meeting. Contributed them together with all my group mates.|210 minutes |Meeting, Documentation |
+|4|I have prepared "Update comment" sequence diagram and putted it to our Milestone Report 2 deliverables. |45 minutes |Documentation|
+|5|Filled the individual part in the Milestone Report 2|75 minutes |Documentation |
+|6|[Attended Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). We have deployed our practice-app together with my group mates. |135 minutes |Meeting, Coding |
+|6|Reviewed issues and pull requests: [#135](https://github.com/bounswe/bounswe2022group5/issues/135), [#137](https://github.com/bounswe/bounswe2022group5/issues/137), [#138](https://github.com/bounswe/bounswe2022group5/pull/138) |30 minutes|Review|
+|7|[Attended Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). We have finalized our milestone report, and together we have uploaded to the Moodle page. |60 minutes|Meeting, Documentation|
+|8|Updated my personal wiki page and filled the weekly efforts table for the twelfth week. |30 minutes |Documentation |
 </details>
