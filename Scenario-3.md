@@ -10,7 +10,6 @@
   - Brad has been smoking for 40 years.
   - Brad lost a friend to lung cancer.
   - Brad wants to see his grandchildren grow up.
-  - Brad lost a friend to lung cancer.
   - Brad has been waking up with a big lung pain lately.
   - Brad thinks about quitting smoking.
 ## Preconditions 
