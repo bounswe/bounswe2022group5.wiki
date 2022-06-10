@@ -96,3 +96,15 @@ My E-Mail: bestasbengin@gmail.com
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended to [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1) and [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We assigned the tasks for practice-app to group members. Talked about what we are going to do with practice-app.|4 Hours|Meeting|
+
+## Week 11 (10.05.2022 - 16.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the issue [#100](https://github.com/bounswe/bounswe2022group5/issues/100) for practice-app for doing my part in our app. Created a branch named rate-article for my part.|20 Minutes|Documentation|
+
+## Week 12 (17.05.2022 - 23.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1), [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2) and [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3)|7.5 Hours|Meeting|
+|2|Assigned as a reviewer to the issues [#105](https://github.com/bounswe/bounswe2022group5/issues/105), [#109](https://github.com/bounswe/bounswe2022group5/issues/109), [#134](https://github.com/bounswe/bounswe2022group5/issues/134), [#140](https://github.com/bounswe/bounswe2022group5/issues/140), and [#156](https://github.com/bounswe/bounswe2022group5/issues/156), reviewed them as best as I could.|2 Hours|Documentation|
+|3|Finished the rate-article branch in practice-app.|14 Hours|Documentation|
