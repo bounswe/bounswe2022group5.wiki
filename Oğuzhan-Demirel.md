@@ -102,10 +102,10 @@ Mail: oguzhan.demirel@boun.edu.tr
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attending [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), where we discussed Practice Application.. |2 hours|Meeting|
-|2|Attending [Meeting 10.2] (https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), where we decided on the framework of the practice app and divided work between us. |2 hours |Meeting, Discussion, Documentation|
+|2|Attending [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), where we decided on the framework of the practice app and divided work between us. |2 hours |Meeting, Discussion, Documentation|
 |3|Added weekly effort table.  |15 minutes |Documentation|
 
-## Week 11 (10/05/2022 - 16/05/2022):
+## Week 11 (17/05/2022 - 23/05/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -113,3 +113,13 @@ Mail: oguzhan.demirel@boun.edu.tr
 |2|Implementing rate-post endpoint and opened pull request [#126](https://github.com/bounswe/bounswe2022group5/pull/126) |10 hours |Implementation|
 |3|I realized a bug about the implementation and fixed this bug. Opened pull request [#128](https://github.com/bounswe/bounswe2022group5/pull/128) |1 hour |Implementation|
 |4|Added weekly effort table.  |30 minutes |Documentation|
+
+## Week 12 (10/05/2022 - 16/05/2022):
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1). During the meeting, we produced the class diagram, use case diagram, and project plan. I worked on these with the rest of my group. |3 hours|Meeting, Documentation|
+|2|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). With the help of my group members, we've launched our practice app. |2 hours |Meeting, Implementation|
+|3|I wrote my part in the Milestone Report 2. |1 hour |Documentation|
+|4|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). We have completed our milestone report and have published it to the Moodle website as a group. |1 hour |Meeting, Documentation|
+|5|Added weekly effort table.  |30 minutes |Documentation|
