@@ -11,6 +11,7 @@ Here is a photo of me 😊
 - Java
 - Python
 - C / C++
+- Swift
 
 # Contact Information
 
