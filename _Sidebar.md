@@ -7,13 +7,16 @@
 * [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert)
 * [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala)
 * [Kardelen Demiral](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral)
-* [Mehmet Akif Yılmaz](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz)
 * [Sinan Kerem Gündüz](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)
 * [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
 * [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-O%C4%9Fuzhan-%C5%9Eenol)
+
+### 👤 Former Team Members
+
 * [Buse Tolunay](https://github.com/bounswe/bounswe2022group5/wiki/Buse-Tolunay)
+* [Mehmet Akif Yılmaz](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz)
 
 ### 📘 About Meetings
 #### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
