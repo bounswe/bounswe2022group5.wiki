@@ -19,7 +19,9 @@ Here is a photo of me 😊
 - Mail: kardelen.demiral@boun.edu.tr
 - [github](https://github.com/kardelendemiral) (@kardelendemiral)
 
-# Weekly Personal Efforts
+<details>
+
+<summary> Weekly Personal Efforts For CMPE352 </summary>
 
 ## Week #1 (01/03/2022 - 07/03/2022):
 
@@ -159,7 +161,14 @@ Here is a photo of me 😊
 |12|Opened the issue [#163](https://github.com/bounswe/bounswe2022group5/issues/163) and made the corresponding pull request [#165](https://github.com/bounswe/bounswe2022group5/pull/165). Fixed a bug. |40 minutes |Coding, Documentation|
 |13|Updated my personal wiki page adding weekly effort table.  |20 minutes |Documentation|
 
+</details>
 
+<details>
+
+<summary> Weekly Personal Efforts For CMPE451 </summary>
+
+
+</details>
 
 
  
