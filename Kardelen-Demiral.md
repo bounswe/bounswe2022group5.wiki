@@ -19,6 +19,8 @@ Here is a photo of me 😊
 - Mail: kardelen.demiral@boun.edu.tr
 - [github](https://github.com/kardelendemiral) (@kardelendemiral)
 
+# Weekly Personal Efforts
+
 <details>
 
 <summary> Weekly Personal Efforts For CMPE352 </summary>
