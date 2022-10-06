@@ -47,6 +47,12 @@
 
 </details>
 
+<details>
+
+<summary> Meeting Notes From CMPE451 </summary>
+
+</details>
+
 
 #### [Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings)
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
