@@ -1,6 +1,6 @@
 # Personal Information
 
-Hi! I'm Kardelen and I'm a 3rd year computer engineering student in Boğaziçi University. Other than being an enthusiast in software development, I love dancing, playing guitar and I have an interest in film studies. 
+Hi! I'm Kardelen and I'm a senior computer engineering student in Boğaziçi University. Other than being an enthusiast in software development, I love dancing, playing guitar and I have an interest in film studies. 
 
 Here is a photo of me 😊
 
