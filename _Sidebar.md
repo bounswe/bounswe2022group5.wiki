@@ -21,6 +21,11 @@
 ### 📘 About Meetings
 #### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
 #### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
+
+<details>
+
+<summary> Meeting Notes From CMPE352 </summary>
+
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)  
 - [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
 - [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1)
@@ -39,6 +44,9 @@
 - [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1)
 - [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2)
 - [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3)
+
+</details>
+
 
 #### [Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings)
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
