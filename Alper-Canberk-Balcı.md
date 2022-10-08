@@ -1,7 +1,7 @@
 # Who am I?
-I'm Canberk. This is my Senior year in Computer Engineering at Boğaziçi University. Studying Data Science/ML, Sustainable Development/World.  
-Interested in: Autonomous vehicles, ML, Economics, Finance, Politics, Geography, History.  
-Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
+I'm Canberk. This is my Senior year in Computer Engineering at Boğaziçi University. Studying Data Science/ML, Sustainable Development/World. Working part time as Data Analyst.  
+Interested in: AI/ML, Economics, Finance, History, Geography.  
+Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 # Contact
 - [github](https://github.com/canberkboun9)
