@@ -140,8 +140,8 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Took the notes in Meeting 13.1. Uploading it. [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).  |30 minutes |Documentation|
-|2|Revised the Meeting Notes Template. (will do) |1 hour |Documentation|
-|3|Reviewed the changes done in Sidebar. (will do) |1 hour |Documentation|
+|1|Took the notes in [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1), uploaded it.|30 minutes|Documentation|
+|2|Revised the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/). Almost finished. |1.5 hours |Documentation|
+|3|Reviewed the changes done in Sidebar. Will do again later. |30 minutes |Documentation|
 
 </details>
