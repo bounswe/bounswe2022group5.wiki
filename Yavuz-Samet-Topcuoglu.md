@@ -3,7 +3,7 @@
 <img width="500" src="https://user-images.githubusercontent.com/73655554/157095289-7c77bee1-d8f9-4b99-a36f-5984ab293d21.JPG">
 </p>
 
-Hi, I am Yavuz Samet. I am a senior computer engineering student at [Bogazici University](http://www.boun.edu.tr/). I am interested in data compression and keen to learn more about it. This page will contain my personal information as well as my weekly efforts throughout the [CMPE352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [CMPE451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) course.
+Hi, I am Yavuz Samet. I am a senior computer engineering student at [Bogazici University](http://www.boun.edu.tr/). I am interested in data compression and keen to learn more about it. This page will contain my personal information as well as my weekly efforts throughout the [CMPE352](https://www.cmpe.boun.edu.tr/tr/courses/cmpe352) and [CMPE451](https://www.cmpe.boun.edu.tr/tr/courses/cmpe451) courses.
 
 # Programming Languages
 - Java
