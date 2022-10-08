@@ -9,6 +9,11 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 - E-mail: a.canberk.balci@gmail.com
 
 # Weekly Personal Effort
+
+<details>
+
+<summary> Weekly Personal Efforts For CMPE352 </summary>
+
 ### Week 1 (01/03/2022 - 07/03/2022)
 
 |#|Task|Duration|Type of Work|
@@ -124,3 +129,19 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 |11|Practice-app: Reviewed the issue [#142](https://github.com/bounswe/bounswe2022group5/issues/142)|10 minutes|Review|
 |12|Attended [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2). [Deployed](http://3.69.144.13:8888/) our app in the meeting. |2.5 hours  |Meeting, Documentation|
 |13|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). Gathering all the fixes, and [submission](https://github.com/bounswe/bounswe2022group5/tree/master/deliverables/CMPE352_Milestone_2) was done in the meeting. |1 hour  |Meeting, Documentation|
+
+</details>
+
+<details>
+
+<summary> Efforts for CMPE451 </summary>
+
+### Week 1 (04/10/2022 - 10/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Took the notes in Meeting 13.1. Uploading it. [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).  |30 minutes |Documentation|
+|2|Revised the Meeting Notes Template. (will do) |1 hour |Documentation|
+|3|Reviewed the changes done in Sidebar. (will do) |1 hour |Documentation|
+
+</details>
