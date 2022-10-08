@@ -12,7 +12,7 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 
 <details>
 
-<summary> Weekly Personal Efforts For CMPE352 </summary>
+<summary> Weekly Efforts for CMPE352 </summary>
 
 ### Week 1 (01/03/2022 - 07/03/2022)
 
@@ -134,7 +134,7 @@ Activities: Basketball, Fitness, Photography, Painting, Cooking, BogaziciAI
 
 <details>
 
-<summary> Efforts for CMPE451 </summary>
+<summary> Weekly Efforts for CMPE451 </summary>
 
 ### Week 1 (04/10/2022 - 10/10/2022)
 
