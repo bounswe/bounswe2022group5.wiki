@@ -1,0 +1,20 @@
+# Who am I?
+Senior CmpE student with experience in web development & solution architecture.<br>
+Interested in anything distributed from lowest to highest scale. Nowadays exploring blockchain development.
+
+# Contact
+irfanbozkurt123@gmail.com
+
+# Weekly Efforts
+
+<details>
+
+<summary> Week 1: 04/10/2022 - 10/10/2022</summary>
+
+|Task|
+|---|
+|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).
+|Created a new [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/).
+|Revised [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/).
+
+</details>
