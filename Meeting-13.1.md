@@ -56,7 +56,7 @@
 |4|Editing Sidebar. |Kardelen Demiral|10/10/2022 14:00|Alper Canberk Balcı|10/10/2022 19:00|
 |5|Listing questions and clarifications to refine the Requirements. Communicate with the customer about the list. |Ozan Kılıç, Engin Oğuzhan Şenol|09/10/2022 20:00|Burak Mert, İrfan Bozkurt|10/10/2022 22:00|
 |6|Editing Requirements Page according to the list. |Burak Mert, İrfan Bozkurt|10/10/2022 14:00|Oğuzhan Demirel, Kardelen Demiral|10/10/2022 19:00|
-|7|Updating Communication Plan, and its Wiki Page. Sending a poll to acquire eligible meeting times. |Sinan Kerem Gündüz|10/10/2022 14:00|<Mehmet Emre Akbulut|10/10/2022 19:00|
+|7|Updating Communication Plan, and its Wiki Page. Sending a poll to acquire eligible meeting times. |Sinan Kerem Gündüz|10/10/2022 14:00|Mehmet Emre Akbulut|10/10/2022 19:00|
 |8|Create an Issue Template. Upload it into Communication Plan. |Yavuz Samet Topcuoglu|10/10/2022 14:00|Sinan Kerem Gündüz|10/10/2022 19:00|
 |9|Revise the Meeting Notes Template. |Alper Canberk Balcı|10/10/2022 14:00|Halil Burak Pala|10/10/2022 19:00|
 |10|Adding the new members into our communication platforms. |Oğuzhan Demirel|10/10/2022 14:00|Baver Bengin Beştaş|10/10/2022 19:00|
