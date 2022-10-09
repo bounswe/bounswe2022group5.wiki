@@ -19,5 +19,7 @@ irfanbozkurt123@gmail.com
 |Edited sidebar to include myself
 |Joined Discord channel
 |Revised [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/).
+|Read the requirements to detect vague points & inconsistencies
+|Created a skeleton for back-end models
 
 </details>
