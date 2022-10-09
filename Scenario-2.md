@@ -7,9 +7,9 @@
 
 * **Name**: Maddy Garrett
 * **Age**: 42
-* **Job**: Doctor / Dermatologist
-* Graduated from Cerrahpasa Faculty of Medicine
-* Works in Sisli Etfal Hospital
+* **Job**: Doctor / Dermatologist, 
+    - Works in Sisli Etfal Hospital, 
+    - Graduated from Cerrahpasa Faculty of Medicine
 * **Research Fields**:
     * Acne and rosacea
     * Cosmetic dermatology
