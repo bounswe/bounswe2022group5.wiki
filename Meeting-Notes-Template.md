@@ -3,26 +3,26 @@
 
 ## Meeting Information 
 
-### Date : dd/mm/yyyy hh:mm (format of date-time)
-### Duration : in minutes
-### Platform : Discord/other
+|||
+|---|---|
+|Date|dd/mm/yyyy hh:mm - hh:mm|
+|Platform|Cmpe Building, BM4, Lab Session; Discord; or another|
+|Note Taker - Reviewer|Note Taker - Reviewer|
 
 ## Participants 
 
 - [X] Alper Canberk Balcı
-- [X] Halil Burak Pala
-- [X] Mehmet Emre Akbulut
+- [X] Baver Bengin Beştaş 
+- [X] Burak Mert 
+- [X] Engin Oğuzhan Şenol 
+- [X] Halil Burak Pala 
+- [X] İrfan Bozkurt 
+- [X] Kardelen Demiral 
+- [X] Mehmet Emre Akbulut 
+- [X] Oğuzhan Demirel 
+- [X] Ozan Kılıç
 - [X] Sinan Kerem Gündüz
-- [X] Kardelen Demiral
 - [X] Yavuz Samet Topçuoğlu
-- [X] Mehmet Akif Yılmaz
-- [X] Burak Mert
-- [X] Engin Oğuzhan Şenol
-- [X] Baver Bengin Beştaş
-- [X] Oğuzhan Demirel
-- [X] Buse Tolunay 
-- [X] Irfan Bozkurt
-
 
 ## Description
 
@@ -38,9 +38,9 @@
 
 ## Action Items 
 
-|#|Task|Assignee|Reviewer|Review Deadline|Task Deadline|
+|#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Task  |Assignee Name|Reviewer Name|Deadline Date|Deadline Date|
+|1|Task  |Assignee Name|Deadline Date|Reviewer Name |Deadline Date|
 
 ## Additional Notes
 
@@ -49,6 +49,7 @@
 
 ## Next Meeting Info
 
-### Date : Date Time GMT+3 dd/mm/yyyy hh:mm (format of date-time)
-
-### Platform : Discord/other
+|||
+|---|---|
+|Date|dd/mm/yyyy hh:mm - hh:mm|
+|Platform|Cmpe Building, BM4, Lab Session; Discord; or another|
