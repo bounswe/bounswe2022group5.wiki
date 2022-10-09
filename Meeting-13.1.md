@@ -65,6 +65,7 @@
 
 ## Next Meeting Info
 
-### Date :  11-10-2022 15:00 GMT+3
-
-### Platform : Cmpe Building, BM4, Lab Session
+|||
+|---|---|
+|Date|11/10/2022 15:00 - 17:00|
+|Platform|Cmpe Building, BM4, Lab Session|
