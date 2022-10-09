@@ -1,109 +1,37 @@
+# Personal Information
 ## About
 ![Engin Oğuzhan Şenol small](https://user-images.githubusercontent.com/77230368/157037220-7955c228-f259-467a-9f2e-501147ac80e1.jpg)
 
-Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi University Computer Engineering Department. I am playing in the Handball Team of the university. My goal is to develop as a better software engineer by improving my computer skills.
+Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi University Computer Engineering Department. This is my personal wiki page for CMPE352 and CMPE451 courses. My goal is to develop as a better software engineer by improving my computer skills. Besides that, I am the co-captain of handball team of the university. My favorite food is bulgur pilaf with green beans. My favorite movie is currently The Social Network by David Fincher. I like the air where I can breathe clean. My favourite DJ is Paul Kalkbrenner.
 
 ## Skills
 * C/C++
 * Python
+* Java
+* SQl
+* Power Apps 
+* Power Automate
+
+## Interests
+* Handball
+* Baketball
+* Running
+* Techno
+* Movies
 
 ## Contact
 * [Github](https://github.com/enginoguzhansenol)
 * [Linkedin](https://www.linkedin.com/in/oguzhansenol)
 * [Mail](eoguzhansenol@gmail.com)
+* [Instagram](https://www.instagram.com/oguzhansenoll)
 
 # Weekly Personal Effort
-## Week 1 (01.03.2022 - 07.03.2022)
+## Week 13 (04.10.2022 - 10.04.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).Took responsibility for the issues that I can make.|2 hours|Meeting|
-|2|Searched how to use GitHub such as creating issues or wiki pages.|1 hour|Research|
-|3|Created my [personal wiki page](https://github.com/bounswe/bounswe2022group5/issues/6).|30 minutes |Documentation|
-|4|Created a [poll](https://www.when2meet.com/?14867877-RnxZX) that group members can select their available times. Opened a [new issue](https://github.com/bounswe/bounswe2022group5/issues/16) to determine the weekly meeting date.|30 minutes |Task|
-|5|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). Reviewed the issues that are still open.|40 minutes |Meeting|
-|6|Added my personal wiki page to the [group wikipage](https://github.com/bounswe/bounswe2022group5/wiki) and [README file](https://github.com/bounswe/bounswe2022group5#readme).|5 minutes|Documentation|
-|7|Searched repositories and found the most that I liked. Documented to the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)|1 hour|Documentation|
-
-## Week 2 (08.03.2022 - 14.03.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1).Discussed the project that was assigned to us. Determined the research that should be done for the project.|2 hours|Meeting|
-|2|Searched old repositories to acquire knowledge about how to conduct [Requirements Elicitation](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories). |90 minutes |Research|
-|3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
-|4|Created [issue #37](https://github.com/bounswe/bounswe2022group5/issues/37) for the scenario and mockups.|15 minutes |Task|
-|5|Created the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications). Added to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) page.|45 minutes |Task|
-|6|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
-
-## Week 3 (15.03.2022 - 21.03.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1).Took responsibility for scenario and mockups for a patient which opens an article and read it.|130 minutes|Meeting|
-|2|Corrected requirements page and close the [issue #37](https://github.com/bounswe/bounswe2022group5/issues/37).|25 minutes|Task|
-|3|Created [issue #45](https://github.com/bounswe/bounswe2022group5/issues/45) for the scenario and mockups.|15 minutes |Task|
-|4|Created a template for the [Scenario #3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3).|1 hour|Task|
-|5|Created a persona and scenario for the use case|90 minutes |Task|
-|6|Attended [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2). Discussed what we have done this week.|25 minutes|Meeting|
-
-## Week 4 (22.03.2022 - 28.03.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
-|2|Modified the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications) to add requirements for articles. |15 minutes|Task|
-|3|Checked the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary) for requirements. Looked for adding a new item. |20 minutes|Task|
-
-
-## Week 5 (29.03.2022 - 04.04.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Get feedback about requirements.|2 hours|Meeting|
-|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Designed the Use-Case Diagram as a group for our project.|2.5 hours|Meeting|
-|3|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Designed the Class Diagram as a group for our project.|4 hours|Meeting|
-|4|Created [Issue #57](https://github.com/bounswe/bounswe2022group5/issues/57) for creating a sequence diagram for doctor verification.|5 minutes|Task|
-
-## Week 6 (05.04.2022 - 11.04.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Discussed Milestone 1 and the project plan.|2 hours|Meeting|
-|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and project plan.|3 hours|Meeting|
-|3|Created a sequence diagram for doctor verification.|45 minutes|Task|
-|4|Contributed to the creation of a sequence diagram for chatbot dialog.|20 minutes|Task|
-|5|Contributed to the creation of a sequence diagram for approving an article.|15 minutes|Task|
-
-## Week 7 (12.04.2022 - 18.04.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Get feedback about diagrams and Milestone 1 Deliverables.|1 hour|Meeting|
-|2|Created [Issue #71](https://github.com/bounswe/bounswe2022group5/issues/71) for gathering deliverables for Milestone 1 Report.|5 minutes|Task|
-|3|Wrote personal effort to the Milestone 1 Report.|1 hour|Task|
-|4|Attended [Meeting 6.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.3). Continued to the Milestone Report.|3 hours|Meeting|
-|5|Created the [sequence diagram](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for doctor verification according to customer meeting|90 minutes|Task|
-|6|Changed the [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram) for doctor verification|10 minutes|Task|
-|7|Created the [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for Chatbot Dialog and Approve an Article according to customer meeting|30 minutes|Task|
-|8|Uploaded the [use-case diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram), and [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) to the wiki page|20 minutes|Task|
-|9|Finalizing the deliverables and Milestone Report 1 for submission.|3 hours|Task|
-
-## Week 8 (19.04.2022 - 25.04.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-
-## Week 9 (26.04.2022 - 02.05.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Researched how to use GitHub, using pull requests, commits, pushes, and other necessary features.|1 hour|Research|
-|2|Researched how to use Django and REST framework.|2 hours|Research|
-
-## Week 10 (03.05.2022 - 09.05.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), discussed how to implement APIs and the initial structure of the practice app.|2 hours|Meeting|
-|2|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), decided what we are going to do for the practice app. Divided the tasks for each member, which mine is rate-comment.|110 minutes|Meeting|
-
-## Week 11 (10.05.2022 - 16.05.2022)
-|#|Task|Duration|Type of Work|
-|---|---|---|---|
-|1|Opened issue [#109](https://github.com/bounswe/bounswe2022group5/issues/109) for implementing rate-comment endpoints.|10 minutes|Task|
-|2|Created a new branch named practice-app/feature/rate-comment#109 for the relevant issue.|5 minutes|Task|
-|3|Started to implement rate-comment endpoints using Django and REST Framework|10 hours|Task|
+|1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met new members.|2 hours|Meeting|
+|2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to personal information and weekly personal efforts.|30 minutes|Task|
+|3|Checked the new issue template. Opened issue [#173](https://github.com/bounswe/bounswe2022group5/issues/173) in accordance with new arrangements.|20 minutes|Task|
 
 ## Week 12 (17.05.2022 - 23.05.2022)
 |#|Task|Duration|Type of Work|
@@ -125,9 +53,96 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |15|Prepared individual Milestone 2 Report.|5 hours|Task|
 |16|Prepared the [documentation](https://documenter.getpostman.com/view/21027790/UyxogijQ) of the rate-comment API using Postman|1 hour|Task|
 
-## Week 13 (04.10.2022 - 10.04.2022)
+## Week 11 (10.05.2022 - 16.05.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met new members.|2 hours|Meeting|
-|2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to about, skills, and weekly personal efforts.|30 minutes|Task|
-|3|Checked the new issue template. Opened issue [#173](https://github.com/bounswe/bounswe2022group5/issues/173) in accordance with new arrangements.|20 minutes|Task|
+|1|Opened issue [#109](https://github.com/bounswe/bounswe2022group5/issues/109) for implementing rate-comment endpoints.|10 minutes|Task|
+|2|Created a new branch named practice-app/feature/rate-comment#109 for the relevant issue.|5 minutes|Task|
+|3|Started to implement rate-comment endpoints using Django and REST Framework|10 hours|Task|
+
+## Week 10 (03.05.2022 - 09.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1), discussed how to implement APIs and the initial structure of the practice app.|2 hours|Meeting|
+|2|Attended [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2), and decided what we are going to do for the practice app. Divided the tasks for each member, which mine is rate-comment.|110 minutes|Meeting|
+
+## Week 9 (26.04.2022 - 02.05.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Researched how to use GitHub, using pull requests, commits, pushes, and other necessary features.|1 hour|Research|
+|2|Researched how to use Django and REST framework.|2 hours|Research|
+
+## Week 8 (19.04.2022 - 25.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Revised the Milestone 1 Deliverables before starting the practice app.|2 hours|Research|
+
+## Week 7 (12.04.2022 - 18.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3). Get feedback about diagrams and Milestone 1 Deliverables.|1 hour|Meeting|
+|2|Created [Issue #71](https://github.com/bounswe/bounswe2022group5/issues/71) for gathering deliverables for Milestone 1 Report.|5 minutes|Task|
+|3|Wrote personal effort to the Milestone 1 Report.|1 hour|Task|
+|4|Attended [Meeting 6.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.3). Continued to the Milestone Report.|3 hours|Meeting|
+|5|Created the [sequence diagram](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for doctor verification according to customer meeting|90 minutes|Task|
+|6|Changed the [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram) for doctor verification|10 minutes|Task|
+|7|Created the [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) for Chatbot Dialog and Approve an Article according to customer meeting|30 minutes|Task|
+|8|Uploaded the [use-case diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), [class diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram), and [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) to the wiki page|20 minutes|Task|
+|9|Finalizing the deliverables and Milestone Report 1 for submission.|3 hours|Task|
+
+## Week 6 (05.04.2022 - 11.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 6.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.1). Discussed Milestone 1 and the project plan.|2 hours|Meeting|
+|2|Attended [Meeting 6.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-6.2). Created RAM and project plan.|3 hours|Meeting|
+|3|Created a sequence diagram for doctor verification.|45 minutes|Task|
+|4|Contributed to the creation of a sequence diagram for chatbot dialog.|20 minutes|Task|
+|5|Contributed to the creation of a sequence diagram for approving an article.|15 minutes|Task|
+
+## Week 5 (29.03.2022 - 04.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2). Get feedback about requirements.|2 hours|Meeting|
+|2|Attended [Meeting 5.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.1). Designed the Use-Case Diagram as a group for our project.|2.5 hours|Meeting|
+|3|Attended [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). Designed the Class Diagram as a group for our project.|4 hours|Meeting|
+|4|Created [Issue #57](https://github.com/bounswe/bounswe2022group5/issues/57) for creating a sequence diagram for doctor verification.|5 minutes|Task|
+
+## Week 4 (22.03.2022 - 28.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed scenario and mockups.|30 minutes|Meeting|
+|2|Modified the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications) to add requirements for articles. |15 minutes|Task|
+|3|Checked the [Glossary](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#glossary) for requirements. Looked for adding a new item. |20 minutes|Task|
+
+## Week 3 (15.03.2022 - 21.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 3.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.1).Took responsibility for scenario and mockups for a patient which opens an article and read it.|130 minutes|Meeting|
+|2|Corrected requirements page and close the [issue #37](https://github.com/bounswe/bounswe2022group5/issues/37).|25 minutes|Task|
+|3|Created [issue #45](https://github.com/bounswe/bounswe2022group5/issues/45) for the scenario and mockups.|15 minutes |Task|
+|4|Created a template for the [Scenario #3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3).|1 hour|Task|
+|5|Created a persona and scenario for the use case|90 minutes |Task|
+|6|Attended [Meeting 3.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-3.2). Discussed what we have done this week.|25 minutes|Meeting|
+
+## Week 2 (08.03.2022 - 14.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1).Discussed the project that was assigned to us. Determined the research that should be done for the project.|2 hours|Meeting|
+|2|Searched old repositories to acquire knowledge about how to conduct [Requirements Elicitation](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories). |90 minutes |Research|
+|3|Reorganized and edited the group [wiki page](https://github.com/bounswe/bounswe2022group5/wiki). Added Communication Plan, Meeting Notes, and Research under the page. |45 minutes |Task|
+|4|Created [issue #37](https://github.com/bounswe/bounswe2022group5/issues/37) for the scenario and mockups.|15 minutes |Task|
+|5|Created the [Functional/Notification Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements#113-notifications). Added to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) page.|45 minutes |Task|
+|6|Attended [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2). Discussed requirements and equally distributed for elicitation. |80 minutes |Meeting|
+
+## Week 1 (01.03.2022 - 07.03.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1).Took responsibility for the issues that I can make.|2 hours|Meeting|
+|2|Searched how to use GitHub such as creating issues or wiki pages.|1 hour|Research|
+|3|Created my [personal wiki page](https://github.com/bounswe/bounswe2022group5/issues/6).|30 minutes |Documentation|
+|4|Created a [poll](https://www.when2meet.com/?14867877-RnxZX) that group members can select their available times. Opened a [new issue](https://github.com/bounswe/bounswe2022group5/issues/16) to determine the weekly meeting date.|30 minutes |Task|
+|5|Attended [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2). Reviewed the issues that are still open.|40 minutes |Meeting|
+|6|Added my personal wiki page to the [group wikipage](https://github.com/bounswe/bounswe2022group5/wiki) and [README file](https://github.com/bounswe/bounswe2022group5#readme).|5 minutes|Documentation|
+|7|Searched repositories and found the most that I liked. Documented to the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)|1 hour|Documentation|
+
+
