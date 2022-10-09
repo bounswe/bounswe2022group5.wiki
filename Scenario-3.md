@@ -22,22 +22,22 @@
   - Brad aims for those who want to learn about the same issue to find the right source.
 ## Actions
 **1.** Brad opens the website home page and clicks the Articles button on the top.  
-**2.** Brad filters articles in the field of Thoraric Surgery.  
+**2.** Brad filters articles in the field of Thoracic Surgery.  
 **3.** Brad searches articles about smoking.  
 **4.** Brad examines the articles that appear and clicks on one.  
 **5.** Brad finds and opens an article that is related to his issue.  
 **6.** Brad reads the details of the harms of smoking and how to quit it.  
-**7.** Brad gets knowledged about his issue and rates the article.  
+**7.** Brad gets knowledge about his issue and rates the article.  
 ## Acceptance Criteria
-- **1.1.1.2.1**: Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
+- **1.1.1.2.1**: Members shall be able to sign in to the system using their nickname, e-mail or phone number, and their password.
 - **1.1.2.3.8**: Users shall be able to read articles.
-- **1.1.4.1.1**: Users shall be able to use search mechanism.
+- **1.1.4.1.1**: Users shall be able to use the search mechanism.
 - **1.1.4.1.2**: Users shall be able to search discussion threads and articles by categories.
 - **1.1.4.1.3**: Users shall be able to search discussion threads and articles by tags.
 - **1.1.4.1.9**: Users shall be able to search among discussion threads and articles with semantic tags and keywords.
 
 # Mockups
-1 - He opens the home page of the web site.
+1 - He opens the home page of the website.
 ![1](https://user-images.githubusercontent.com/100302192/159301547-bc6d2c94-efe5-47b5-a00d-eebcaea486a5.png)
 ![1-app](https://user-images.githubusercontent.com/73584121/159528123-0ff0e1f6-d045-497c-98fc-e4fd254c5483.png)
 
@@ -46,7 +46,7 @@
 ![2](https://user-images.githubusercontent.com/100302192/159301843-1d04efd2-2bc7-425a-a67d-9b411187199b.png)
 ![2-app](https://user-images.githubusercontent.com/73584121/159526582-d59155df-3c67-4fbf-b961-f7a9151b0d62.png)
 
-3 - He searches for "Thoraric Surgery" in the search field for areas and adds the filter for "Thoraric Surgery".
+3 - He searches for "Thoracic Surgery" in the search field for areas and adds the filter for "Thoracic Surgery".
 ![3](https://user-images.githubusercontent.com/100302192/159301952-363d4b78-874c-42b0-a6cc-d8085b9fa057.png)
 ![3.1-app](https://user-images.githubusercontent.com/73584121/159527251-3a003e50-fe0c-44da-a864-71ef36c7b347.png)
 
@@ -56,11 +56,11 @@
 ![4](https://user-images.githubusercontent.com/100302192/159302015-3fa7596c-d02c-4147-a384-462e25bcb5a6.png)
 ![4.1-app](https://user-images.githubusercontent.com/73584121/159526653-aa1346e0-0ce2-4419-9602-167c81ac97a7.png)
 ![4.2-app](https://user-images.githubusercontent.com/73584121/159526677-b9e1473a-6c59-4162-92e6-6ac61343f047.png)
-5 - He chooses one of the results for his search on "smoking" and "Thoraric Surgery".
+5 - He chooses one of the results for his search on "smoking" and "Thoracic Surgery".
 ![5](https://user-images.githubusercontent.com/100302192/159302076-0ff8e647-19d0-4fa9-a244-77f9875c8c06.png)
 ![5-app](https://user-images.githubusercontent.com/73584121/159528473-4585df0b-879e-4932-8b74-bf9242301e11.png)
 
-6 - He reads the article and rates it after reading. He closes the app.
+6 - He reads the article and rates it after reading it. He closes the app.
 ![6](https://user-images.githubusercontent.com/100302192/159347051-78ef8b73-8f20-4d79-b3e2-1719fdebbc9c.png)
 ![6-app](https://user-images.githubusercontent.com/73584121/159535182-67a90870-f46b-43b8-8312-67d40b48f169.png)
 
