@@ -17,31 +17,32 @@
 * **Maddy's Story**:
     * Maddy observes misdiagnosis and wrong treatments of illnesses among patients.
     * Maddy wants to help and inform people about these illnesses.
-    * Maddy has searched the web sites and apps that she can help people.
+    * Maddy has searched the websites and apps that she can help people.
     * Maddy has decided to join our platform for this purpose.
 
 ## Preconditions
-* Maddy is registered and sent her doctor certificates to admin.
-* She has waited admin to verify her doctor profile. 
+* Maddy is registered to the app and sent her doctor certificates to admin.
+* She has waited for the admin to verify her doctor profile.
+* Admin controlled the new notifications in the admin panel. 
 * She is verified and logged into the platform.
-* She enters the home page when app or web site is opened.
+* She enters the home page when the app or website is opened.
 
 ## Goals
-* Maddy aims to comment to the posts of patients which are related to her interest areas. 
-* Maddy aims to see suggestions of other doctors about diseases.
+* Maddy aims to comment on the posts of patients which are related to her interest areas. 
+* Maddy aims to see suggestions from other doctors about diseases.
 
 ## Actions
 **1.** Maddy opens the app or website.  
 **2.** Maddy filters the categories in the sidebar and chooses "Dermatology".  
-**3.** Maddy opens a post that has several comments, looks other comments and clicks on a button to create a comment.  
+**3.** Maddy opens a post that has several comments, looks at other comments, and clicks on a button to create a comment.  
 **4.** Maddy writes her suggestions about the topic.  
-**5.** Maddy clicks on comment button.  
-**6.** Maddy reviews and upvotes other doctor's comment. Then she closes the app.  
+**5.** Maddy clicks on the comment button.  
+**6.** Maddy reviews and upvotes other doctors' comments. Then she closes the app.  
 
 
 ## Acceptance Criteria
-- **1.1.1.1.4** Doctors shall provide their real name.
-- **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail or phone number and their password.
+- **1.1.1.1.4** Doctors shall provide their real names.
+- **1.1.1.2.2** Doctors shall be able to sign in to the system using an e-mail or phone number and their password.
 - **1.1.2.1.5** Users shall be able to see discussion threads.
 - **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
 - **1.1.2.1.9** Registered users shall be able to add tags to their posts.
@@ -83,14 +84,14 @@
 <img width=400 src="https://user-images.githubusercontent.com/61624884/159501153-05788466-cef4-4017-a942-35aec6eadd37.png" alt="Forest" style="width:100%">
 
 
-**5**. Maddy clicks on comment button:
+**5**. Maddy clicks on the comment button:
 
 <img width=900 src="https://user-images.githubusercontent.com/73655554/159378197-886b09cd-c49d-4cf1-8649-17932757bf89.png" alt="Snow" style="width:100%">
 
 <img width="400" src="https://user-images.githubusercontent.com/61624884/159506211-3230772a-89ae-4c71-9d37-aa33b3c85ea9.png">
 
 
-**6**. Maddy reviews and upvotes other doctor's comment. Then she closes the app.
+**6**. Maddy reviews and upvotes other doctors' comments. Then she closes the app.
 
 <img width="900" src="https://user-images.githubusercontent.com/73655554/159378226-7dd694f8-f849-4114-a097-b1881965eb6d.png">
 
