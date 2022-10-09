@@ -2,7 +2,7 @@
 ## About
 ![Engin Oğuzhan Şenol small](https://user-images.githubusercontent.com/77230368/157037220-7955c228-f259-467a-9f2e-501147ac80e1.jpg)
 
-Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi University Computer Engineering Department. This is my personal wiki page for CMPE352 and CMPE451 courses. My goal is to develop as a better software engineer by improving my computer skills. Besides that, I am the co-captain of the university handball team. My favorite food is bulgur pilaf with green beans. My favorite movie is currently The Social Network by David Fincher. I like the air where I can breathe clean. My favorite DJ is Paul Kalkbrenner.
+Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi University Computer Engineering Department. This is my personal wiki page for CMPE352 and CMPE451 courses. My goal is to develop as a better software engineer by improving my computer skills. Besides that, I am the co-captain of the university handball team. I love watching NBA. 
 
 ## Skills
 * C/C++
@@ -44,6 +44,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to personal information and weekly personal efforts.|1 hour|Task|
 |3|Checked the new [issue template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template). Opened issue [#173](https://github.com/bounswe/bounswe2022group5/issues/173) in accordance with new arrangements.|20 minutes|Task|
 |4|Revised [the requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements). [Commented](https://github.com/bounswe/bounswe2022group5/issues/173#issuecomment-1272554838) the change ideas to the relative issue.|45 minutes|Task|
+|5|Filling the available hours in a pool to determine the weekly meeting time.|5 minutes|Task|
 </details>
 </details>
 
