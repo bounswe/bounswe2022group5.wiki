@@ -130,4 +130,4 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |---|---|---|---|
 |1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met new members.|2 hours|Meeting|
 |2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to about, skills, and weekly personal efforts.|30 minutes|Task|
-|3|Checked the new issue template. Opened issue [#161](https://github.com/bounswe/bounswe2022group5/issues/161) in accordance with new arrangements.|15 minutes|Task|
+|3|Checked the new issue template. Opened issue [#173](https://github.com/bounswe/bounswe2022group5/issues/173) in accordance with new arrangements.|20 minutes|Task|
