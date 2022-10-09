@@ -20,6 +20,7 @@ irfanbozkurt123@gmail.com
 |Joined Discord channel
 |Revised [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/).
 |Read the requirements & detected some vague points & inconsistencies. Access [here](https://github.com/bounswe/bounswe2022group5/issues/173#issuecomment-1272582140) and [here](https://github.com/bounswe/bounswe2022group5/issues/173#issuecomment-1272582240).
+|Proposed changes for requirements. Access [here](https://github.com/bounswe/bounswe2022group5/issues/173#issuecomment-1272586250)
 |Had research about ElasticSearch to fulfill text-search requirements in the future.
 
 </details>
