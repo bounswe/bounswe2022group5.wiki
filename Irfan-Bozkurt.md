@@ -14,7 +14,7 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).
-|Created a new [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/).
+|Created a new [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt).
 |Revised [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/).
 
 </details>
