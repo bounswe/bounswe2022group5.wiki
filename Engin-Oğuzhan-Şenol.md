@@ -124,3 +124,10 @@ Hello, I am Engin Oğuzhan Şenol. I am a junior student at Boğaziçi Universit
 |14|Opened issue [#161](https://github.com/bounswe/bounswe2022group5/issues/161). Uploaded [sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Sequence-Diagrams) to our wiki page.|30 minutes|Task|
 |15|Prepared individual Milestone 2 Report.|5 hours|Task|
 |16|Prepared the [documentation](https://documenter.getpostman.com/view/21027790/UyxogijQ) of the rate-comment API using Postman|1 hour|Task|
+
+## Week 13 (04.10.2022 - 10.04.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met new members.|2 hours|Meeting|
+|2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to about, skills, and weekly personal efforts.|30 minutes|Task|
+|3|Checked the new issue template. Opened issue [#161](https://github.com/bounswe/bounswe2022group5/issues/161) in accordance with new arrangements.|15 minutes|Task|
