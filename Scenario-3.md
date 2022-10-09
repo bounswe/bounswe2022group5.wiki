@@ -6,7 +6,7 @@
 - **Name**: Brad Clooney
 - **Age**: 59
 - **Job**: Tire Factory Owner
-- **His Story**:
+- **Brad's Story**:
   - Brad has been smoking for 40 years.
   - Brad lost a friend to lung cancer.
   - Brad wants to see his grandchildren grow up.
