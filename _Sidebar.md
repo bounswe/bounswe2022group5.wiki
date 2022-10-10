@@ -1,8 +1,8 @@
-### [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
+### 🏠 [Homepage](https://github.com/bounswe/bounswe2022group5/wiki/)
 ### 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
 ### ✅ [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template)
 
-### 🏠 Team Members
+### 👤 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
 * [Baver Bengin Beştaş](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F)
 * [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert)
