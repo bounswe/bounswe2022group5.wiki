@@ -14,13 +14,12 @@ We are 12 young and excited group of software engineers eager to work on this pr
 * [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert)
 * [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)
 * [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala)
+* [Irfan Bozkurt](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 * [Kardelen Demiral](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral)
 * [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut)
 * [Oğuzhan Demirel](https://github.com/bounswe/bounswe2022group5/wiki/O%C4%9Fuzhan-Demirel)
 * [Sinan Kerem Gündüz](https://github.com/bounswe/bounswe2022group5/wiki/Sinan-Kerem-G%C3%BCnd%C3%BCz)
 * [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu)
-* [Irfan Bozkurt](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
-
 
 ### Previous Group Members
 
