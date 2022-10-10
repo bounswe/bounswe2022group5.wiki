@@ -1,6 +1,6 @@
 # Personal Information
 
-Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi University. I am going to use this wiki page for introducing myself and recording my weekly efforts for our CMPE 352 course.
+Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi University. I am going to use this wiki page for introducing myself and recording my weekly efforts for our CMPE 352 and CMPE 451 courses.
 
 <img width="450" src="https://user-images.githubusercontent.com/61624884/157100374-40037c23-328b-4054-9d7a-4655339ae3e4.jpg">
 
@@ -11,6 +11,27 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 - E-mail: [palahb@gmail.com](mailto:palahb@gmail.com)
 
 # Weekly Personal Efforts
+
+<details>
+
+<summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
+
+### Week 1 (04/10/2022 - 10/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 hours|Meeting|
+|2|Updated our [Wiki Home Page](https://github.com/bounswe/bounswe2022group5/wiki/). Relevant issue:[#171](https://github.com/bounswe/bounswe2022group5/issues/171)|1 hour|Documentation|
+|3|Reviewed the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1) notes and the changes in [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template). Relevant issue: [#168](https://github.com/bounswe/bounswe2022group5/issues/168) |20 minutes|Documentation|
+|4|Reviewed the changes made in our Discord channel. Relevant issue: [#175](https://github.com/bounswe/bounswe2022group5/issues/175) |10 minutes|Documentation|
+|5|Reviewed the suggestions and contributed to the discussion about updating the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App-Requirements) of our project. Relevant issue: [#173](https://github.com/bounswe/bounswe2022group5/issues/173)|30 minutes |Documentation|
+|6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala).|20 minutes |Documentation|
+
+</details>
+
+<details>
+<summary> <h2>Weekly Efforts for CMPE352</h2> </summary>
+
 ## Week 11 (10/05/2022 - 16/05/2022)
 
 | #  | Task | Duration | Type of Work |
@@ -128,10 +149,4 @@ Hi, I am Halil Burak. I am a junior computer engineering student at Boğaziçi U
 |6|Did some research for some example Github repos.|30 minutes|Research|
 |7|Edited the [liked repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like) page.|20 minutes|Documentation|
 
-## Template
-
-## Week N (DD/MM/YYYY - DD/MM/YYYY)
-
-| #  | Task | Duration | Type of Work |
-| :---: | :---: | :---: | :---: |
-|1||||
+</details>
