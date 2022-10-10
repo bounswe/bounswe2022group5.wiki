@@ -20,6 +20,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 * Techno Music
 * Movies
 * Brewing
+* Sitcoms
 
 ## Contact
 * [Github](https://github.com/enginoguzhansenol)
@@ -35,16 +36,17 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <blockquote>
 <details open>
 <summary> 
-<h3>Week 13 (04.10.2022 - 10.04.2022) </h3>
+<h3>Week 13 (04.10.2022 - 10.10.2022) </h3>
 </summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met new members.|2 hours|Meeting|
+|1|Attended [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). Reunited with the group and met with the new members.|2 hours|Meeting|
 |2|Revised and edited the [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol). Made changes to personal information and weekly personal efforts.|1 hour|Task|
 |3|Checked the new [issue template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template). Opened issue [#173](https://github.com/bounswe/bounswe2022group5/issues/173) in accordance with new arrangements.|20 minutes|Task|
 |4|Revised [the requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements). [Commented](https://github.com/bounswe/bounswe2022group5/issues/173#issuecomment-1272554838) the change ideas to the relative issue.|45 minutes|Task|
 |5|Filling the available hours in a pool to determine the weekly meeting time.|5 minutes|Task|
+|6|Reviewed the issue [#171](https://github.com/bounswe/bounswe2022group5/issues/171). Made suggestions about other pages that could be added to the wiki home page.|10 minutes|Task|
 </details>
 </details>
 
