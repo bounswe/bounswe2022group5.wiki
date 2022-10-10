@@ -169,6 +169,14 @@ Here is a photo of me 😊
 
 <summary> Weekly Personal Efforts For CMPE451 </summary>
 
+### Week 1 (04/10/2022 - 10/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 hours|Meeting|
+|2|Opened and self-assigned the [Issue #172](https://github.com/bounswe/bounswe2022group5/issues/172)|5 minutes|Documentation|
+|3|Updated the wiki sidebar as discussed in the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). |30 minutes |Documentation|
+|4|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral). Then also added this week's effort. |30 minutes |Documentation|
 
 </details>
 
