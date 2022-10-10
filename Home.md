@@ -64,3 +64,7 @@ You can find all of our customer meeting notes [here](https://github.com/bounswe
 - [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Class-Diagram)
 - [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-Project-Plan)
 - [RAM](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App:-RAM)
+
+## 📖 Templates
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
+- [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template)
