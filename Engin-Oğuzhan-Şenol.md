@@ -19,8 +19,8 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 * Crosswords
 * Techno Music
 * Movies
-* Brewing
 * Sitcoms
+* Brewing
 
 ## Contact
 * [Github](https://github.com/enginoguzhansenol)
