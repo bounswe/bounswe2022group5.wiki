@@ -1,5 +1,5 @@
 # About
-Hello! I am Oğuzhan Demirel. I am a junior Computer Engineering student at Bogazici University. I also work as a software engineer at Trendyol Group. 
+Hello! I am Oğuzhan Demirel. I am a senior Computer Engineering student at Bogazici University. I also work as a software engineer at Trendyol Group. 
 # Skill Set
 * Java
 * Go
