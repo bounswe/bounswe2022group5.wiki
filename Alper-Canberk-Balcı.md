@@ -145,5 +145,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |3|Revised the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/). [Issue #168](https://github.com/bounswe/bounswe2022group5/issues/168)|1 hour|Documentation|
 |4|Reviewed the changes done in Sidebar. [Issue #172](https://github.com/bounswe/bounswe2022group5/issues/172) |30 minutes |Documentation|
 |5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1). Added collapsible efforts etc. |30 minutes |Documentation|
+|6|Reviewed the Communication Plan. [Issue #174](https://github.com/bounswe/bounswe2022group5/issues/174) |10 minutes |Documentation|
+|7|Reviewed the ideas and added comments on the listing questions about Requirements. [Issue #173](https://github.com/bounswe/bounswe2022group5/issues/173) |30 minutes |Documentation|
 
 </details>
