@@ -54,6 +54,12 @@
 
 <summary> Meeting Notes From CMPE451 </summary>
 
+##### Team Meetings
+- [Backend Team Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Team-Meetings)
+- [Frontend Team Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Team-Meetings)
+- [Mobile Team Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Team-Meetings)
+
+##### General Meetings
 - [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1)
 
 </details>
