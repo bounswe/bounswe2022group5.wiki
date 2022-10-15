@@ -22,8 +22,8 @@
 * [Mehmet Akif Yılmaz](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Akif-Y%C4%B1lmaz)
 
 ### 📘 About Meetings
-#### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
-#### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
+### [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
+### [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings)
 
 <details>
 
@@ -54,7 +54,11 @@
 
 <summary> Meeting Notes From CMPE451 </summary>
 
-##### Team Meetings
+
+### General Meetings
+- [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1)
+
+### Team Meetings
 <details>
 
 <summary> Backend Team Meetings </summary>
@@ -70,10 +74,6 @@
 <summary> Mobile Team Meetings </summary>
 
 </details>
-
-
-##### General Meetings
-- [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1)
 
 </details>
 
