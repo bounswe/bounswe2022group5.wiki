@@ -148,4 +148,17 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |6|Reviewed the Communication Plan. [Issue #174](https://github.com/bounswe/bounswe2022group5/issues/174) |10 minutes |Documentation|
 |7|Reviewed the ideas and added comments on the listing questions about Requirements. [Issue #173](https://github.com/bounswe/bounswe2022group5/issues/173) |30 minutes |Documentation|
 
+### Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|2 hours|Meeting|
+|2|Took the notes in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1), *uploaded* it (will do it after the job distribution is complete).|1 hour|Documentation|
+|3| TASK |1 hour|Documentation|
+|4|Reviewed the changes done in Sidebar. [Issue #176](https://github.com/bounswe/bounswe2022group5/issues/176). Made a suggestion for collapsible parts, added it as a comment under the issue. |30 minutes |Documentation|
+|5| |30 minutes |Documentation|
+|6| |10 minutes |Documentation|
+|7|*Reviewed* the Customer Meeting 5 meeting notes. (will do it)|30 minutes |Documentation|
+
+
 </details>
