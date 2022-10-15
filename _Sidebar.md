@@ -78,7 +78,7 @@
 </details>
 
 
-#### [Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings)
+### [Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings)
 - [Customer Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-1)
 - [Customer Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-2)
 - [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3)
