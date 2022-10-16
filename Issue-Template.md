@@ -1,12 +1,12 @@
-**Description:**
+***Description*:**
 
-*description of the issue.*
+description of the issue.
 
 ***Todo's*:**
-- [ ] *first item*.
-- [ ] *second item*.
+- [ ] first item.
+- [ ] second item.
 
-**Reviewer:** *@reviewers* 
+***Reviewer*:** @reviewers 
 
-**Task Deadline:** dd.mm.yyyy hh:mm  
-**Review Deadline:** dd.mm.yyyy hh:mm
+***Task Deadline*:** dd.mm.yyyy hh:mm  
+***Review Deadline*:** dd.mm.yyyy hh:mm
