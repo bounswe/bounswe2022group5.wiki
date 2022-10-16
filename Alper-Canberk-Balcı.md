@@ -156,7 +156,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |2|Took the notes in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1), uploaded it to necessary locations in Wiki.|1 hour|Documentation|
 |3|Changed the [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings) page, splitted each course and moved the title above. |10 minutes|Documentation|
 |4|Reviewed the changes done in Sidebar. [Issue #176](https://github.com/bounswe/bounswe2022group5/issues/176). Made suggestion for collapsible parts and title sizes and order; added them as comments under the issue. |45 minutes |Documentation|
-|5|*Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) #issue999 |30 minutes |Documentation|
+|5|*Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) |30 minutes |Documentation|
 |6|*Reviewed* the Customer Meeting 5 meeting notes. (will do it when updated)|30 minutes |Documentation|
 
 
