@@ -1,7 +1,8 @@
+# Meetings
 All the meetings we have planned an attended here.  
 Meeting m.n represents: Meeting done in the week m and it is the nth meeting of the week.  
 
-# Meetings:
+## CMPE352 Meetings
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template)
 - [Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.1)
 - [Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-1.2)
@@ -21,4 +22,7 @@ Meeting m.n represents: Meeting done in the week m and it is the nth meeting of 
 - [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1)
 - [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2)
 - [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3)
+
+## CMPE451 Meetings
 - [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1)
+- [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1)
