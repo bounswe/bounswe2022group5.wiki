@@ -1,7 +1,7 @@
 # Mehmet Emre Akbulut
 ## Personal Wiki Page
 ### About Me
-I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 3rd grade. I am interested in web and mobile development. In addition to this, I love playing guitar, movies, streaming and of course DOGS ❤ . 
+I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogazici University, 4rd grade. I am interested in web and mobile development. In addition to this, I love playing guitar, movies, streaming and of course DOGS ❤ . 
 
 
 <p align="center">
