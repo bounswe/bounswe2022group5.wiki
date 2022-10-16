@@ -142,7 +142,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |---|---|---|---|
 |1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 hours|Meeting|
 |2|Took the notes in [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1), uploaded it.|1 hour|Documentation|
-|3|Revised the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/). [Issue #168](https://github.com/bounswe/bounswe2022group5/issues/168)|1 hour|Documentation|
+|3|Revised the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template/). Opened the [Issue #168](https://github.com/bounswe/bounswe2022group5/issues/168)|1 hour|Documentation|
 |4|Reviewed the changes done in Sidebar. [Issue #172](https://github.com/bounswe/bounswe2022group5/issues/172) |30 minutes |Documentation|
 |5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1). Added collapsible efforts etc. |30 minutes |Documentation|
 |6|Reviewed the Communication Plan. [Issue #174](https://github.com/bounswe/bounswe2022group5/issues/174) |10 minutes |Documentation|
@@ -156,7 +156,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |2|Took the notes in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1), uploaded it to necessary locations in Wiki.|1 hour|Documentation|
 |3|Changed the [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings) page, splitted each course and moved the title above. |10 minutes|Documentation|
 |4|Reviewed the changes done in Sidebar. [Issue #176](https://github.com/bounswe/bounswe2022group5/issues/176). Made suggestion for collapsible parts and title sizes and order; added them as comments under the issue. |45 minutes |Documentation|
-|5|*Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) |30 minutes |Documentation|
+|5|*Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) Opened the  [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) |30 minutes |Documentation|
 |6|*Reviewed* the Customer Meeting 5 meeting notes. (will do it when updated)|30 minutes |Documentation|
 
 
