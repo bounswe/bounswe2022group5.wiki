@@ -9,10 +9,10 @@ I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogaz
 </p>
 
 ### Personal Tech Stack
-* Python, Java, C/C++, C#, Dart, Ruby, Kotlin
+* Python, Java, C/C++, C#, Dart, Kotlin, Golang
 * HTML,CSS and JS (especially Vue.js and BSV library)
 * MySQL, PostgreSQL, MongoDB
-* Django and Flask
+* Django, FastAPI and Flask with Python, Gin with Golang
 * AWS (1 year experience with RDS and EC2), Firebase
 * Some projects with Pytorch, Pandas and sometimes Beautiful Soup
 
