@@ -66,7 +66,7 @@
 |5|Revising the Class Diagram, make adjustments needed according to the changes done in the Requirements. |Halil Burak Pala, Oğuzhan Demirel|17/10/2022 23:00|Burak Mert, İrfan Bozkurt|18/10/2022 12:00|
 |6|Revising the Use Case Diagram, make adjustments needed according to the changes done in the Requirements. |Yavuz Samet Topçuoğlu, Sinan Kerem Gündüz|17/10/2022 23:00|Halil Burak Pala, Oğuzhan Demirel|18/10/2022 12:00|
 |7|Revising the Sequence Diagrams in the same fashion. |People except İrfan and Ozan will handle their own diagrams from CMPE352. İrfan and Ozan => Buse and M.Akif|18/10/2022 20:00|Issue opener will choose reviewer as alphabetically next member. One can look up to *Participants* part above in this meeting notes.|19/10/2022 22:00|
-|8|Updating the Project Plan according to the changes in team divisions and Requirements. It will be detailed, if needed, more later in the meeting. |Alper Canberk Balcı|18/10/2022 22:00|Kardelen Demiral|19/10/2022 22:00|
+|8|Updating the Project Plan and RAM according to the changes in team divisions and Requirements. It will be detailed, if needed, more later in the meeting. |Alper Canberk Balcı|18/10/2022 22:00|Kardelen Demiral|19/10/2022 22:00|
 
 
 ## Next Meeting Info
