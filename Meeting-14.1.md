@@ -52,7 +52,8 @@
 ## Additional Notes
 
 - Technologies to be used in the backend is restricted to Java and Python.
-- How to detail the Project Plan is going to be asked.
+- How to detail the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) is going to be asked.
+- We could fill the [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) routinely, instead of doing all the work in the Milestone preparations.
 
 ## Action Items 
 
