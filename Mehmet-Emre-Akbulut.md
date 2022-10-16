@@ -176,5 +176,21 @@ I'm excited for next week 🚀 🚀
 |11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 </details>
 
+<details>
+
+<summary> Weekly Personal Efforts For CMPE451 </summary>
+
+### Week 1 (04/10/2022 - 10/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 hours|Meeting|
+|2|Opened issue and self-assigned: [Issue #170](https://github.com/bounswe/bounswe2022group5/issues/170)|10 minutes|Documentation|
+|3|Revised Scenarios and Mockups. Preconditions and goals were not very clear. Adding some new preconditions and goals to the scenarios. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)   [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). |30 minutes |Documentation|
+|5|Revised and took some notes about requirements. |120 minutes |Documentation|
+|5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
+
+</details>
+
 
 
