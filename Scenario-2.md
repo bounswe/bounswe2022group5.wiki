@@ -42,7 +42,7 @@
 
 ## Acceptance Criteria
 - **1.1.1.1.4** Doctors shall provide their real names.
-- **1.1.1.2.2** Doctors shall be able to sign in to the system using an e-mail or phone number and their password.
+- **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail and their password.
 - **1.1.2.1.5** Users shall be able to see discussion threads.
 - **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
 - **1.1.2.1.9** Registered users shall be able to add tags to their posts.
