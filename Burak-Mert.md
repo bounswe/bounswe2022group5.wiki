@@ -17,7 +17,11 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
  - [Github](https://github.com/burakmert236)(@burakmert236)
  - [LinkedIn](https://www.linkedin.com/in/burak-mert-6780001b3/)
 
-# Weekly Personal Efforts
+# Personal Effort
+
+<details>
+
+<summary> Weekly Personal Efforts for CMPE352 </summary>
 
 ## Week1 (01/03/2022 - 07/03/2022):</h2>
 
@@ -120,3 +124,12 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 5 | Opening a new issue, [#117](https://github.com/bounswe/bounswe2022group5/issues/117), for implementing unit tests of the application.  | 15 minutes | Documentation |
 | 6 | Implementing unit tests for the category endpoint of the application. You can see the related [branch](https://github.com/bounswe/bounswe2022group5/tree/practice-app/testing/category-%23117) and [pull request](https://github.com/bounswe/bounswe2022group5/pull/119)  | 2 hours | Testing |
 | 7 | Reviewing these pull requests: [#120](https://github.com/bounswe/bounswe2022group5/pull/120), [#130](https://github.com/bounswe/bounswe2022group5/pull/130), [#131](https://github.com/bounswe/bounswe2022group5/pull/131)  | 1 hours | Review |
+
+</details>
+
+
+<details>
+
+<summary> Weekly Personal Efforts for CMPE451 </summary>
+
+</details>
