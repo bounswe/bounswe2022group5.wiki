@@ -29,7 +29,7 @@
 **5.** He clicks the "Post" button and posts his question/post on the forum. And closes the app.  
 
 ## Acceptance Criteria
-- **1.1.1.2.1** Members shall be able to sign in to the system using their nickname, e-mail or phone number, and their password.
+- **1.1.1.2.1** Members shall be able to sign-in to the system using their e-mail and their password.
 - **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.  
 - **1.1.2.1.2** Registered users shall add a title and body while creating a post.
 - **1.1.2.1.5** All users shall be able to see discussion threads.
