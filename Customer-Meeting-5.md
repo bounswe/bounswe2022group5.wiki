@@ -2,7 +2,7 @@
 
 ## Meeting Information 
 
-### Date: 11/04/2022 15:00
+### Date: 11/10/2022 15:00
 ### Duration: 2 hours
 ### Platform: CMPE Building, BM4, Lab Session
 
