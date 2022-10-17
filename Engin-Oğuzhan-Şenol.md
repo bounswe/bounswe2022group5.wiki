@@ -32,9 +32,22 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <details open>
 <summary> 
 <h2>CMPE 451</h2>
-</summary>
-<blockquote>
+</summary><blockquote>
 <details open>
+<summary> 
+<h3>Week 14 (11.10.2022 - 17.10.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). Reunited with the group and met with the new members.|2 hours|Meeting|
+|2|Revised and edited some parts of the Meeting 14.1 Notes. |30 minutes|Meeting|
+|3|Opened issue [#179](https://github.com/bounswe/bounswe2022group5/issues/179). Edited and uploaded the [Customer meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) notes.|45 minutes|Task|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
 <summary> 
 <h3>Week 13 (04.10.2022 - 10.10.2022) </h3>
 </summary>
@@ -48,6 +61,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |5|Filling the available hours in a pool to determine the weekly meeting time.|5 minutes|Task|
 |6|Reviewed the issue [#171](https://github.com/bounswe/bounswe2022group5/issues/171). Made suggestions about other pages that could be added to the wiki home page.|10 minutes|Task|
 </details>
+</blockquote>
 </details>
 
 <details>
