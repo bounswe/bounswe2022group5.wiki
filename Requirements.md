@@ -4,7 +4,7 @@ _Please keep alphabetic order while editing._
 
 - **_Admin_**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 
-- **_Activity history_**: Information of creating posts, comments, giving upvotes, downvotes shown in the profile of a registered member.
+- **_Activity history_**: Information of creating posts, comments, giving upvotes, downvotes shown in the profile of a registered member. Posts, comments and upvotes/downvotes can be accessed in separate sections of profile pages.
 
 - **_Article_**: Wiki contents in which registered users give information about medical-related subjects. Articles may be about illnesses, drugs, therapeutic approaches etc.
 
@@ -147,14 +147,11 @@ _Please keep alphabetic order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
+        * **1.1.2.1.19** Registered users should be able to refer to a specific post or comment by stating their IDs.
 
     * ### 1.1.2.2 Chatbot
 
-        * **1.1.2.2.1** Registered users shall be able to ask a question to the chatbot at any time.
-        * **1.1.2.2.2** Registered users shall be able to see previous conversations with chatbot.
-        * **1.1.2.2.3** Registered users shall be able to choose a quick question from frequently asked questions provided by Chatbot.
-        * **1.1.2.2.4** Registered users shall be able to answer given question with given answers by choosing one answer.
-        * **1.1.2.2.5** Registered users shall be able to use chatbot to learn which tags their discomfort is under.
+        * **1.1.2.2.1** Registered users shall be able to reach posts, articles and doctors related to the options they choose from chatbot decision tree.
 
      * ### 1.1.2.3 Articles
         
@@ -244,12 +241,9 @@ _Please keep alphabetic order while editing._
 
     * ### 1.2.1.2 Chatbot
 
-        * **1.2.1.2.1** Chatbot shall ask questions to the users for narrowing the possible scenarios if chatbot is not able to produce 5 or less solutions to the users’ questions.
-        * **1.2.1.2.2** Chatbot shall produce a question related answer or an error message indicating that chatbot is not able to answer the question in less than 20 seconds.
-        * **1.2.1.2.3** Chatbot shall give suggestions to direct users to necessary parts of the application when Chatbot provides a solution to the users.
-        * **1.2.1.2.4** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.1.2.5** Chatbot shall use labels to find posts and articles related to questions.
-        * **1.2.1.2.6** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
+        * **1.2.1.2.1** Chatbot shall be able to run for multiple users at the same time.
+        * **1.2.1.2.2** Chatbot shall use labels to find posts and articles related to user decisions.
+        * **1.2.1.2.3** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
 
 
 # 2. Non-Functional Requirements
