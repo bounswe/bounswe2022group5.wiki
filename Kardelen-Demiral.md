@@ -178,6 +178,15 @@ Here is a photo of me 😊
 |3|Updated the wiki sidebar as discussed in the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). |30 minutes |Documentation|
 |4|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral). Then also added this week's effort. |30 minutes |Documentation|
 
+### Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|2 hours|Meeting|
+|2|Updated the wiki Sidebar adding new sections for team meetings. Made modifications according to the review done by my teammate. See [Issue #176](https://github.com/bounswe/bounswe2022group5/issues/176)|45 minutes|Documentation|
+|3|Made a research about technologies, tools and frameworks we can use while developing the mobile application to share my knowledge with my teammates in the next meeting. | 1 Hour |Research|
+|4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|10 minutes |Documentation|
+
 </details>
 
 
