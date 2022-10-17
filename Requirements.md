@@ -87,21 +87,19 @@ _Please keep alphabetic order while editing._
         * **1.1.1.1.4** Doctors shall provide their real name.
         * **1.1.1.1.5** Members shall provide a public and valid username.
         * **1.1.1.1.6** Registered users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
-        * **1.1.1.1.7** Registered users shall register their unique phone number to the system while registering.
-        * **1.1.1.1.8** Registered users shall confirm their phone number via text message authentication while registering.
-        * **1.1.1.1.9** Registered users shall register their unique e-mail to the system while registering.
-        * **1.1.1.1.10** Registered users shall confirm their e-mail addresses via e-mail authentication while registering.
-        * **1.1.1.1.11** Registered users shall register their date of birth to the system while registering.
-        * **1.1.1.1.12** Registered users shall be able to register their medical history to the system while registering.
-        * **1.1.1.1.13** Doctors should be able to provide a profile picture while registering.
-        * **1.1.1.1.14** Members should be able to select an avatar while registering.
-        * **1.1.1.1.15** Registered users shall be able to make their personal information public/private/protected while registering.
-        * **1.1.1.1.16** Doctors shall provide categories that they are specialized while registering.
+        * **1.1.1.1.7** Registered users shall register their unique e-mail to the system while registering.
+        * **1.1.1.1.8** Registered users shall confirm their e-mail addresses via e-mail authentication while registering.
+        * **1.1.1.1.9** Registered users shall register their date of birth to the system while registering.
+        * **1.1.1.1.10** Registered users shall be able to register their medical history to the system while registering.
+        * **1.1.1.1.11** Doctors should be able to provide a profile picture while registering.
+        * **1.1.1.1.12** Members should be able to select an avatar while registering.
+        * **1.1.1.1.13** Registered users shall be able to make their personal information public/private/protected while registering.
+        * **1.1.1.1.14** Doctors shall provide categories that they are specialized while registering.
        
     * ### 1.1.1.2 Sign-in & Sign-out
 
-        * **1.1.1.2.1** Members shall be able to sign-in to the system using their nickname, e-mail or phone number and their password.
-        * **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail or phone number and their password.
+        * **1.1.1.2.1** Members shall be able to sign-in to the system using their e-mail and their password.
+        * **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail and their password.
         * **1.1.1.2.3** Registered users shall be able to sign-in if they forgot their password with _forgot password_ mechanism.
         * **1.1.1.2.4** Registered users shall be able to sign-out.
 
@@ -112,7 +110,7 @@ _Please keep alphabetic order while editing._
         * **1.1.1.3.3** Members shall have their usernames visible in their profile pages.
         * **1.1.1.3.4** Doctors shall have their real names visible in their profile pages.
         * **1.1.1.3.5** Registered users shall have their posts visible in their profiles. 
-        * **1.1.1.3.6** Registered users shall be able to see their activity history in their profile pages.
+        * **1.1.1.3.6** Doctors and registered users shall be able to see only their own activity history in their profile pages.
         * **1.1.1.3.7** Doctors shall have icons in their profiles showing that their accounts are verified.
         * **1.1.1.4.8** Doctors shall have the name of the hospitals that they work most recently in their profile pages.    
 
@@ -161,15 +159,12 @@ _Please keep alphabetic order while editing._
      * ### 1.1.2.3 Articles
         
         * **1.1.2.3.1** Doctors shall be able to create articles in _Articles_.
-        * **1.1.2.3.2** Members shall be able to propose articles in _Articles_.
-        * **1.1.2.3.3** Articles created by members shall need to be reviewed and approved by a doctor to be published.
-        * **1.1.2.3.4** Unregistered users shall not be able to create articles in _Articles_.
-        * **1.1.2.3.5** Article-owners shall add a title to their articles.
-        * **1.1.2.3.6** Article-owners shall be able to edit articles they created.
-        * **1.1.2.3.7** Article-owners shall be able to delete articles they created.
-        * **1.1.2.3.8** Users shall be able to read articles.
-        * **1.1.2.3.9** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
-        * **1.1.2.3.10** Doctors shall be able to approve articles written by members.
+        * **1.1.2.3.2** Unregistered and registered users shall not be able to create articles in _Articles_.
+        * **1.1.2.3.3** Article-owners shall add a title to their articles.
+        * **1.1.2.3.4** Article-owners shall be able to edit articles they created.
+        * **1.1.2.3.5** Article-owners shall be able to delete articles they created.
+        * **1.1.2.3.6** Users shall be able to read articles.
+        * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
 
     * ### 1.1.2.4 Following Tags/Categories
         * **1.1.2.4.1** Registered users shall be able to follow tags and categories.
