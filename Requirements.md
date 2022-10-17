@@ -8,11 +8,7 @@ _Please keep alphabetic order while editing._
 
 - **_Article_**: Wiki contents in which registered users give information about medical-related subjects. Articles may be about illnesses, drugs, therapeutic approaches etc.
 
-- **_Article proposal_**: Proposal of an article by members before this article is approved by a doctor. Articles written by a member is not published before they are approved by a doctor.
-
-- **_Article approval_**: Approval of an article written by a member. These articles should be approved by a doctor to be published.
-
-- **_Article-owner_**: Registered user who creates the article in the _Articles_.
+- **_Article-owner_**: Doctor who creates the article in the _Articles_.
 
 - **_Articles_**: A platform in the project where doctors can write articles about any medical subject.
 
@@ -155,12 +151,11 @@ _Please keep alphabetic order while editing._
 
      * ### 1.1.2.3 Articles
         
-        * **1.1.2.3.1** Doctors shall be able to create articles in _Articles_.
-        * **1.1.2.3.2** Unregistered and registered users shall not be able to create articles in _Articles_.
-        * **1.1.2.3.3** Article-owners shall add a title to their articles.
-        * **1.1.2.3.4** Article-owners shall be able to edit articles they created.
-        * **1.1.2.3.5** Article-owners shall be able to delete articles they created.
-        * **1.1.2.3.6** Users shall be able to read articles.
+        * **1.1.2.3.1** Only Doctors shall be able to create articles in _Articles_.
+        * **1.1.2.3.2** Article-owners shall add a title to their articles.
+        * **1.1.2.3.3** Article-owners shall be able to edit articles they created.
+        * **1.1.2.3.4** Article-owners shall be able to delete articles they created.
+        * **1.1.2.3.5** Users shall be able to read articles.
         * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
 
     * ### 1.1.2.4 Following Tags/Categories
