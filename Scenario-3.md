@@ -29,7 +29,7 @@
 **6.** Brad reads the details of the harms of smoking and how to quit it.  
 **7.** Brad gets knowledge about his issue and rates the article.  
 ## Acceptance Criteria
-- **1.1.1.2.1**: Members shall be able to sign in to the system using their nickname, e-mail or phone number, and their password.
+- **1.1.1.2.1**: Members shall be able to sign-in to the system using their e-mail and their password.
 - **1.1.2.3.8**: Users shall be able to read articles.
 - **1.1.4.1.1**: Users shall be able to use the search mechanism.
 - **1.1.4.1.2**: Users shall be able to search discussion threads and articles by categories.
