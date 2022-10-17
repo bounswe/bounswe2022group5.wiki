@@ -18,6 +18,9 @@ Hi, I am Yavuz Samet. I am a senior computer engineering student at [Bogazici Un
 
 # Weekly Efforts
 <details>
+<summary><h2>CMPE 352</h2></summary>
+
+<details>
 <summary>Week #1 (01/03/2022 - 07/03/2022):</summary>
 
 |#|Task|Duration|Type of Work|
@@ -178,6 +181,26 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |8|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). The milestone report is finalized and submitted. |60 minutes  |Meeting|
 |9|Handled pull request: [#157](https://github.com/bounswe/bounswe2022group5/pull/157). |15 minutes  |Review|
 |10|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) with adding the weekly efforts.  |25 minutes  |Documentation|
+</details>
+
+</details>
+
+<details>
+<summary><h2>CMPE 451</h2></summary>
+
+<details>
+<summary>Week #1 (04/10/2022 - 10/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).  |100 minutes  |Meeting|
+|2|Created a new [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template) for further use to be consistent within the group. Further details on [issue #169](https://github.com/bounswe/bounswe2022group5/issues/169). |20 minutes  |Documentation|
+|3|Reviewed the revisions on Scenarios and Mockups as discussed in [issue #170](https://github.com/bounswe/bounswe2022group5/issues/170). |20 minutes |Review|
+|4|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) for the new term.  |20 minutes |Documentation|
+|5|Took a look at the [requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) to discuss them further in the next meeting.  |40 minutes |Review|
+</details>
+
+
 </details>
 
 
