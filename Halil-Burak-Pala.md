@@ -16,7 +16,15 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
-### Week 1 (04/10/2022 - 10/10/2022)
+## Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1) and [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5).|2 hours|Meeting|
+|2|Revised and updated our [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram) according to the changes we have decided in [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements). Relevant issue:[#181](https://github.com/bounswe/bounswe2022group5/issues/181)|45 minutes|Documentation|
+|3|Reviewed the changes made in [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram). Relevant issue: [#178](https://github.com/bounswe/bounswe2022group5/issues/178) |10 minutes|Documentation|
+
+## Week 1 (04/10/2022 - 10/10/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
