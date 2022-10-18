@@ -15,7 +15,7 @@
 - [X] Burak Mert 
 - [X] Engin Oğuzhan Şenol 
 - [X] Halil Burak Pala 
-- [] İrfan Bozkurt 
+- [ ] İrfan Bozkurt 
 - [X] Kardelen Demiral 
 - [X] Mehmet Emre Akbulut 
 - [X] Oğuzhan Demirel 
