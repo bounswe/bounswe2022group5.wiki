@@ -25,7 +25,7 @@
 
 ## Description
 
-- Meeting for asking questions about the refinement of requirements, and get information about which technologies we can use while implementing our project.
+- Meeting for asking questions about the refinement of requirements, and getting information about which technologies we can use while implementing our project.
 
 ## Agenda
 
