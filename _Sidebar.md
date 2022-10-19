@@ -70,6 +70,8 @@
 
 <summary> Frontend Team Meetings </summary>
 
+- [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1)
+
 </details>
 <details>
 
