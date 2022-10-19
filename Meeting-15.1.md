@@ -68,7 +68,7 @@
 |3|Mockups done in Figma will be revised. |Assignee|17/10/2022 18:00|Reviewer|18/10/2022 12:00|
 |4|Adding labels: frontend, backend, mobile, etc.|Assignee|17/10/2022 22:00|Reviewer|18/10/2022 12:00|
 |5|Opening issue for logo and name suggestions. |Assignee|17/10/2022 23:00|Reviewer|18/10/2022 12:00|
-|6|Prepare the Pull Request Template.  |Assignee|17/10/2022 23:00|Reviewer|18/10/2022 12:00|
+|6|Prepare the Pull Request Template.  |Mehmet Emre Akbulut|17/10/2022 23:00|Yavuz Samet Topçuoğlu|18/10/2022 12:00|
 |7|Opening a wiki page for the Tech Stack. |Assignee|18/10/2022 20:00|Reviewer|19/10/2022 22:00|
 |8|Communication Plan for Backend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |9|Communication Plan for Frontend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
