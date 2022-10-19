@@ -35,36 +35,31 @@
 - Talking about the Project Plan.
 - Planning conventions and where to start.
 - Deciding upon the Mobile technology.
-- 
 
 ## Discussion
 
 - In the frontend, we can use dummy data until backend is completed.
 - Database => PostgreSQL
 - Question: What should we achieve in Milestone 1. What are the expectations.
-- Answer: The application may be deployed. Some APIs may be implemented. Maybe Login/Authentication part is a good start. It may be completed
+- Answer: The application may be deployed. Some APIs may be implemented. Maybe Login/Authentication part is a good start. It may be completed or near finished.
 - Mobile implementation will be done with Flutter.
 - Color palette is based on #3e84e9, it's a nice blue.
 - Side colors are #979797 and #f1feff
 - Teams will get familiar with technologies used.
-- Frontend and mobile teams design pages with Canva.
-- Backend team creates initial project and database. API documentation. Deployment.
+- Frontend and mobile teams will design pages with Canva.
+- Backend team will create initial project and database. API documentation. Deployment.
 - Communication plan of the teams. Adding labels for each team: backend, frontend, mobile
 - Studying annotation and standards.
-- Logo and isim issuesu.
-- Pull Request Template
-- TechStack Page, include color palette
-- başlansın
+- Logo and name suggestions will be gathered from the group.
+- Pull Request Template is needed.
+- TechStack Page, include color palette is needed.
 
 ## Additional Notes
 
-- Final decisions about the Chatbot feature is hard to decide
-- Technologies to be used in the backend is restricted to Java and Python.
-- How to detail the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) is going to be asked.
-- We could fill the [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) routinely, instead of doing all the work in the Milestone preparations.
+- Final decisions about the Chatbot is for it to be a tree based question answer based program.
+- How to detail the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) was asked, it is ambiguous.
 
-
-## Action Items 
+## Action Items (to be edited)
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
