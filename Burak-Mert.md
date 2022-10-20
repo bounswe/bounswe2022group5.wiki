@@ -146,8 +146,9 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
 | 1 | Participating [Meeting14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). | 2 hours | Communication |
-| 2 | Creating an issue for updating project requirements. [#180] | 10 minutes | Documentation |
-| 3 | Checking last semester's requirements. | 2 hours | Documentation |
+| 2 | Creating an issue for updating project requirements. [#180](https://github.com/bounswe/bounswe2022group5/issues/180) | 10 minutes | Documentation |
+| 3 | Updating project requirements page according to revisions made in [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) | 2 hours | Documentation |
+| 4 | Doing research about technologies we planned to use such as React, Flutter | 4 hours | Research |
 
 
 </details>
