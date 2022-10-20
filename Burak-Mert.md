@@ -132,4 +132,22 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 <summary> Weekly Personal Efforts for CMPE451 </summary>
 
+## Week1 (04/10/2022 - 10/10/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). | 1.5 hours | Communication |
+| 2 | Updating my personal wiki page. | 30 minutes | Documentation |
+| 3 | Checking last semester's requirements. | 2 hours | Documentation |
+
+
+## Week2 (11/10/2022 - 18/10/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). | 2 hours | Communication |
+| 2 | Creating an issue for updating project requirements. [#180] | 10 minutes | Documentation |
+| 3 | Checking last semester's requirements. | 2 hours | Documentation |
+
+
 </details>
