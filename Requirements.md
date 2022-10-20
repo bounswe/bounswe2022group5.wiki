@@ -4,7 +4,7 @@ _Please keep alphabetic order while editing._
 
 - **_Admin_**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 
-- **_Activity history_**: Information of creating posts, comments, giving upvotes, downvotes shown in the profile of a registered member. Posts, comments and upvotes/downvotes can be accessed in separate sections of profile pages.
+- **_Activity history_**: Information of creating posts, comments, giving upvotes shown in the profile of a registered member. Posts, comments and upvotes can be accessed in separate sections of profile pages.
 
 - **_Article_**: Wiki contents in which registered users give information about medical-related subjects. Articles may be about illnesses, drugs, therapeutic approaches etc.
 
