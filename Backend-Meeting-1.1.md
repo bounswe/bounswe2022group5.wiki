@@ -1,5 +1,4 @@
 # Backend Meeting 1.1 
-("W" represents the Wth week, "M" represents Mth meeting of this week)
 
 ## Meeting Information 
 
