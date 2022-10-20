@@ -38,7 +38,7 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Pushing initial backend project to GitHub. |Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
+|1|Pushing initial backend project to GitHub. |Mehmet Emre Akbulut|24/10/2022 23:00|İrfan Bozkurt |25/10/2022 12:00|
 |2|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Reviewer Name |Deadline Date|
 |3|Choosing a database hosting service with remote access and creating a PostgreSQL server. |İrfan Bozkurt |Deadline Date|Reviewer Name |Deadline Date|
 |4|Connecting DB Engine to Django app. |Canberk Balcı|Deadline Date|Reviewer Name |Deadline Date|
