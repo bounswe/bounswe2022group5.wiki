@@ -65,6 +65,8 @@
 
 <summary> Backend Team Meetings </summary>
 
+- [Backend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1)
+
 </details>
 <details>
 
