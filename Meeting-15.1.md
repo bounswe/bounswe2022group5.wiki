@@ -67,7 +67,7 @@
 |2|Suggesting page layouts and design choices specifications (wordpress theme) |Assignee|17/10/2022 17:00|Reviewer|18/10/2022 12:00|
 |3|Mockups done in Figma will be revised. |Assignee|17/10/2022 18:00|Reviewer|18/10/2022 12:00|
 |4|Adding labels: frontend, backend, mobile, etc.|Assignee|17/10/2022 22:00|Reviewer|18/10/2022 12:00|
-|5|Opening issue for logo and name suggestions. |Assignee|17/10/2022 23:00|Reviewer|18/10/2022 12:00|
+|5|Opening issue for logo and name suggestions. |Yavuz Samet Topcuoglu|24/10/2022 23:00|Sinan Kerem Gunduz|25/10/2022 12:00|
 |6|Prepare the Pull Request Template.  |Mehmet Emre Akbulut|24/10/2022 23:00|Yavuz Samet Topçuoğlu|25/10/2022 12:00|
 |7|Opening a wiki page for the Tech Stack. |Assignee|18/10/2022 20:00|Reviewer|19/10/2022 22:00|
 |8|Communication Plan for Backend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
