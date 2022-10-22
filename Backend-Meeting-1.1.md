@@ -39,17 +39,16 @@
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
 |1|Pushing initial backend project to GitHub. |Mehmet Emre Akbulut|24/10/2022 23:00|İrfan Bozkurt |25/10/2022 12:00|
-|2|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Reviewer Name |Deadline Date|
-|3|Choosing a database hosting service with remote access and creating a PostgreSQL server. |İrfan Bozkurt |Deadline Date|Reviewer Name |Deadline Date|
-|4|Connecting DB Engine to Django app. |Canberk Balcı|Deadline Date|Reviewer Name |Deadline Date|
-|5|Implementing Token Authentication with Django Rest Framework. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
-|6|Creating 'authentication' module inside the project. |Irfan|Deadline Date|Reviewer Name |Deadline Date|
-|7|Creating initial tables for auth with Django ORM considering requirements and class diagrams. | Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
-|8|Creating API documentation for Signup. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
-|9|Creating API documentation for Login. | Canberk|Deadline Date|Reviewer Name |Deadline Date|
-|10|Setting up URL routing and deciding endpoints for auth functionalities. |Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
-|11|Creating an initial DB Schema |Irfan Bozkurt|Deadline Date|Reviewer Name |Deadline Date|
-|12|Deciding on meeting time and platform |Canberk|Deadline Date|Reviewer Name |Deadline Date|
+|2|Choosing a database hosting service with remote access and creating a PostgreSQL server. |İrfan Bozkurt |Deadline Date|Reviewer Name |Deadline Date|
+|3|Connecting DB Engine to Django app. |Canberk Balcı|Deadline Date|Reviewer Name |Deadline Date|
+|4|Implementing Token Authentication with Django Rest Framework. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
+|5|Creating 'authentication' module inside the project. |Irfan|Deadline Date|Reviewer Name |Deadline Date|
+|6|Creating initial tables for auth with Django ORM considering requirements and class diagrams. | Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
+|7|Creating API documentation for Signup. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
+|8|Creating API documentation for Login. | Canberk|Deadline Date|Reviewer Name |Deadline Date|
+|9|Setting up URL routing and deciding endpoints for auth functionalities. |Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
+|10|Creating an initial DB Schema |Irfan Bozkurt|Deadline Date|Reviewer Name |Deadline Date|
+|11|Deciding on meeting time and platform |Canberk|Deadline Date|Reviewer Name |Deadline Date|
 
 
 ## Additional Notes
