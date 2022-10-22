@@ -1,4 +1,4 @@
-# Mobile Meeting 1.1 
+# Mobile Meeting 1
 
 ## Meeting Information 
 
