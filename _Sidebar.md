@@ -79,6 +79,8 @@
 
 <summary> Mobile Team Meetings </summary>
 
+- [Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1)
+
 </details>
 
 </details>
