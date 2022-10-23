@@ -1,5 +1,3 @@
-# Backend Meeting 1.2 
-
 ## Meeting Information 
 
 |||
