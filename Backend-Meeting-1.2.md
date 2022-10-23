@@ -57,9 +57,9 @@ member_info:
     - firstName NULL
     - lastName NULL
     - address (?)
-    - weight float
-    - height float
-    - age int
+    - weight (float)
+    - height (float)
+    - age (int)
     - past_illnesses: array(str)
     - allergies: array(str)
     - chronic_diseases: array(str)
