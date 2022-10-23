@@ -24,3 +24,26 @@ irfanbozkurt123@gmail.com
 |Had research about ElasticSearch to fulfill text-search requirements in the future.
 
 </details>
+
+
+<details>
+
+<summary> Week 2: 11/10/2022 - 17/10/2022</summary>
+
+</details>
+
+<details>
+
+<summary> Week 3: 18/10/2022 - 24/10/2022</summary>
+
+|Task|
+|---|
+|Attended [back-end meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1) and [back-end meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2)
+|Deployed a PSQL server on AWS: [#194](https://github.com/bounswe/bounswe2022group5/issues/194)
+|Decided on initial DB tables & relationships within
+|Created initial tables & corresponding [model classes](https://github.com/bounswe/bounswe2022group5/blob/backend/feature/initial_tables-%23199/app/backend/backend/models.py): [#199](https://github.com/bounswe/bounswe2022group5/issues/199)
+|Wrote [unit tests for model creations](https://github.com/bounswe/bounswe2022group5/blob/backend/feature/initial_tables-%23199/app/backend/tests/test_models.py)
+|Created a [pull request](https://github.com/bounswe/bounswe2022group5/pull/203)
+|Reviewed some teammates' work in the meetings
+
+</details>
