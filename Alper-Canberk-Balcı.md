@@ -177,6 +177,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |12|Created and sent a link for the meeting time decision for Backend Team meetings. [Issue #200](https://github.com/bounswe/bounswe2022group5/issues/200) |10 minutes |Documentation|
 |13|*will do it* Creating API Documentation for Login [Issue #201](https://github.com/bounswe/bounswe2022group5/issues/201) |1 hour |Documentation|
 |14|Reviewed [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195) commented under it the problem and the solution. |30 minutes |Documentation|
-|15|Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/196). Merged it and tried the change. Detected a problem and presented the solution under [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195)|40 minutes |Documentation|
+|15|Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/196). Merged it and tried the change. Detected a problem and presented the solution under [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195)|40 minutes |Review, Documentation|
+|16|Reviewed the [Issue #199](https://github.com/bounswe/bounswe2022group5/issues/199). Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/203). It required some changes. After the changes, I merged it. |30 minutes |Review, Documentation|
 
 </details>
