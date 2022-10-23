@@ -36,19 +36,19 @@
 
 ## Action Items 
 
-|#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
+|#|Task|Assignee|Reviewer|Task Deadline|Review Deadline|
 |---|---|---|---|---|---|
-|1|Pushing initial backend project to GitHub. |Mehmet Emre Akbulut|24/10/2022 23:00|İrfan Bozkurt |25/10/2022 12:00|
-|2|Choosing a database hosting service with remote access and creating a PostgreSQL server. |İrfan Bozkurt |Deadline Date|Reviewer Name |Deadline Date|
-|3|Connecting DB Engine to Django app. |Canberk Balcı|Deadline Date|Reviewer Name |Deadline Date|
-|4|Creating 'authentication' module inside the project. |Mehmet Emre Akbulut||Deadline Date|Reviewer Name |Deadline Date|
-|5|Implementing Token Authentication with Django Rest Framework. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
-|6|Creating initial tables for auth with Django ORM considering requirements and class diagrams. | Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
-|7|Creating API documentation for Signup. | Mehmet Emre Akbulut|Deadline Date|Reviewer Name |Deadline Date|
-|8|Creating API documentation for Login. | Canberk|Deadline Date|Reviewer Name |Deadline Date|
-|9|Setting up URL routing and deciding endpoints for auth functionalities. |Oğuzhan Demirel|Deadline Date|Reviewer Name |Deadline Date|
-|10|Creating an initial DB Schema |Irfan Bozkurt|Deadline Date|Reviewer Name |Deadline Date|
-|11|Deciding on meeting time and platform |Canberk|Deadline Date|Reviewer Name |Deadline Date|
+|1|Pushing initial backend project to GitHub. |Mehmet Emre Akbulut|İrfan Bozkurt|24/10/2022 23:00|25/10/2022 12:00|
+|2|Choosing a database hosting service with remote access and creating a PostgreSQL server. |İrfan Bozkurt |Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|3|Connecting DB Engine to Django app. |Alper Canberk Balcı|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|4|Creating 'authentication' module inside the project. |Mehmet Emre Akbulut|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|5|Implementing Token Authentication with Django Rest Framework. | Mehmet Emre Akbulut|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|6|Creating initial tables for auth with Django ORM considering requirements and class diagrams. |Oğuzhan Demirel|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|7|Creating API documentation for Signup. |Mehmet Emre Akbulut|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|8|Creating API documentation for Login. |Alper Canberk Balcı|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|9|Setting up URL routing and deciding endpoints for auth functionalities. |Oğuzhan Demirel|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|10|Creating an initial DB Schema |Irfan Bozkurt|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
+|11|Deciding on meeting time and platform |Alper Canberk Balcı|Reviewer Name|24/10/2022 23:00|25/10/2022 12:00|
 
 
 ## Additional Notes
