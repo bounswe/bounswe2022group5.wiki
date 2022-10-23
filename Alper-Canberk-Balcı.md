@@ -166,8 +166,17 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
 |2|Took the notes in [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1), uploaded it to necessary locations in Wiki. (It is not finished)|1 hour|Documentation|
 |3|Commented under the [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) about pushing the deadline. |10 minutes |Documentation|
-|4|*Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) |2 hours? |Documentation|
-|5|Reviewed the Customer Meeting 5 meeting notes, corrected typos. |20 minutes |Documentation|
-
+|4|*Not Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) |2 hours? |Documentation|
+|5|Reviewed the [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) meeting notes, corrected typos. It needs further review. |20 minutes |Documentation|
+|6|Attended the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1).|2 hours|Meeting|
+|7|Reviewed, edited and contributed to the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1) meeting notes. |30 minutes |Documentation|
+|8|Attended the [Backend Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2).|2 hours|Meeting|
+|9|Reviewed and contributed to the [Backend Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2) meeting notes. |30 minutes |Documentation|
+|10|Added some new labels for issues, and edited some of the labels. [Issue #186](https://github.com/bounswe/bounswe2022group5/issues/186) |30 minutes |Documentation|
+|11|Connected the DB to the Django app. [Issue #197](https://github.com/bounswe/bounswe2022group5/issues/197) |20 minutes |Coding|
+|12|Created and sent a link for the meeting time decision for Backend Team meetings. [Issue #200](https://github.com/bounswe/bounswe2022group5/issues/200) |10 minutes |Documentation|
+|13|*will do it* Creating API Documentation for Login [Issue #201](https://github.com/bounswe/bounswe2022group5/issues/201) |1 hour |Documentation|
+|14|Reviewed [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195) commented under it the problem and the solution. |30 minutes |Documentation|
+|15|Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/196). Merged it and tried the change. Detected a problem and presented the solution under [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195)|40 minutes |Documentation|
 
 </details>
