@@ -26,7 +26,7 @@
 <details>
     <summary>Initial Tables (Of course, subject to change)</summary>
 
-User:
+user:
 
 	- id (int)
 	- password (string)
@@ -36,24 +36,24 @@ User:
 		1 for member / patient
 		2 for doctors
 
-Admin:
+admin:
 
     - id (int)
     - userid (fk)
     - username (string) (unique)
 
-Member:
+member:
 
     - id
     - userid (fk)
     - username (string) (unique)
     - avatar (string -> S3 URL)
-    - banned_by (Admin) (fk) (default NULL)
+    - banned_by (admin) (fk) (default NULL)
+    - member_info (member_info) (fk)
 
-MemberInfo:
+member_info:
 
     - id
-    - member_id (fk)
     - firstName NULL
     - lastName NULL
     - address (?)
@@ -66,28 +66,28 @@ MemberInfo:
     - undergone_operations: array(str)
     - used_drugs: array(str)
 
-Category:
+category:
 
     - id (BigNumber)
     - name (string)
     - definition (string)
 
-Doctor:
+doctor:
 
     - id
     - userid (fk)
-    - Full Name (NOT NULL)
-    - specialisation (Category (fk)) (many to 1)
-    - hospital_name
+    - full_name (NOT NULL)
+    - specialization (Category (fk)) (many to 1)
+    - hospital_name (string)
     - verified (bool)
 
-Report:
+report:
 
     - id
     - reporter_id (user) (fk)
     - reported_id (user) (fk)
     - report message (string)
-    - reviewed by (Admin) (fk)
+    - reviewed by (admin) (fk)
 </details>
 
 - The database connection of the initial Django project was discussed and configured
