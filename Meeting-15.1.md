@@ -67,7 +67,7 @@
 |2|Adding labels: frontend, backend, mobile, etc.|Alper Canberk Balcı|23/10/2022 22:00|Mehmet Emre Akbulut|24/10/2022 22:00|
 |3|Opening issue for logo and name suggestions. |Yavuz Samet Topcuoglu|24/10/2022 23:00|Sinan Kerem Gunduz|25/10/2022 12:00|
 |4|Prepare the Pull Request Template.  |Mehmet Emre Akbulut|24/10/2022 23:00|Yavuz Samet Topçuoğlu|25/10/2022 12:00|
-|5|Opening a wiki page for the Tech Stack. |Assignee|18/10/2022 20:00|Alper Canberk Balcı|19/10/2022 22:00|
+|5|Opening a wiki page for the Tech Stack. |Mehmet Emre Akbulut|24/10/2022 23:00|Alper Canberk Balcı|25/10/2022 12:00|
 |6|Meeting Plan for Backend. |Alper Canberk Balcı|24/10/2022 23:00|Oğuzhan Demirel|25/10/2022 12:00|
 |7|Communication Plan for Frontend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |9|Communication Plan for Mobile. |Baver Bengin Beştaş|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
