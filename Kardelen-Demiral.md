@@ -187,6 +187,17 @@ Here is a photo of me 😊
 |3|Made a research about technologies, tools and frameworks we can use while developing the mobile application to share my knowledge with my teammates in the next meeting. | 1 Hour |Research|
 |4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|10 minutes |Documentation|
 
+
+### Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
+|2|Opened the [issue #209](https://github.com/bounswe/bounswe2022group5/issues/209). Self-assigned it.|5 minutes|Documentation|
+|3|Started learning Dart and Flutter. Practiced. | 3 Hours |Research, Practice|
+|4|Started to create a sign-up page for the mobile application as the [issue #193](https://github.com/bounswe/bounswe2022group5/issues/193) says. | 2.5 Hours |Coding|
+|5|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|5 minutes |Documentation|
+
 </details>
 
 
