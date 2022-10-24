@@ -70,7 +70,7 @@
 |5|Opening a wiki page for the Tech Stack. |Mehmet Emre Akbulut|24/10/2022 23:00|Alper Canberk Balcı|25/10/2022 12:00|
 |6|Meeting Plan for Backend. |Alper Canberk Balcı|24/10/2022 23:00|Oğuzhan Demirel|25/10/2022 12:00|
 |7|Communication Plan for Frontend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
-|9|Communication Plan for Mobile. |Baver Bengin Beştaş|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
+|9|Communication Plan for Mobile. |Baver Bengin Beştaş|18/10/2022 22:00|Halil Burak Pala|19/10/2022 22:00|
 |10|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Baver Bengin Beştaş|Deadline Date|
 
 
