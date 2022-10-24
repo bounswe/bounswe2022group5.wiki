@@ -63,7 +63,7 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Suggesting font specifications. |Assignee|17/10/2022 14:00|Reviewer|17/10/2022 20:00|
+|1|Suggesting font specifications. |Kardelen Demiral|24/10/2022 23:00|Reviewer|25/10/2022 12:00|
 |2|Suggesting page layouts and design choices specifications (wordpress theme) |Assignee|17/10/2022 17:00|Reviewer|18/10/2022 12:00|
 |3|Mockups done in Figma will be revised. |Assignee|17/10/2022 18:00|Reviewer|18/10/2022 12:00|
 |4|Adding labels: frontend, backend, mobile, etc.|Alper Canberk Balcı|23/10/2022 22:00|Mehmet Emre Akbulut|24/10/2022 22:00|
