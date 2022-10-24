@@ -166,7 +166,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
 |2|Took the notes in [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1), uploaded it to necessary locations in Wiki. (It is not finished)|1 hour|Documentation|
 |3|Commented under the [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) about pushing the deadline. |10 minutes |Documentation|
-|4|*Not Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it) |2 hours? |Documentation|
+|4|*Not Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it after meeting) |2 hours? |Documentation|
 |5|Reviewed the [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) meeting notes, corrected typos. It needs further review. |20 minutes |Documentation|
 |6|Attended the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1).|2 hours|Meeting|
 |7|Reviewed, edited and contributed to the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1) meeting notes. |30 minutes |Documentation|
@@ -179,5 +179,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |14|Reviewed [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195) commented under it the problem and the solution. |30 minutes |Documentation|
 |15|Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/196). Merged it and tried the change. Detected a problem and presented the solution under [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195)|40 minutes |Review, Documentation|
 |16|Reviewed the [Issue #199](https://github.com/bounswe/bounswe2022group5/issues/199). Reviewed the [Pull Request #196](https://github.com/bounswe/bounswe2022group5/pull/203). It required some changes. After the changes, I merged it. |30 minutes |Review, Documentation|
-
+|17|Wrote some suggestions for the name of the app. [Issue #185](https://github.com/bounswe/bounswe2022group5/issues/185) |10 minutes |Documentation|
+|18|Made another suggestion for the issue template. [Issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) |10 minutes |Documentation|
 </details>
