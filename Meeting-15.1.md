@@ -63,7 +63,7 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Suggesting font specifications. |Kardelen Demiral|24/10/2022 23:00|Reviewer|25/10/2022 12:00|
+|1|Suggesting font specifications. |Kardelen Demiral|24/10/2022 23:00|Engin Oğuzhan Şenol|25/10/2022 12:00|
 |2|Adding labels: frontend, backend, mobile, etc.|Alper Canberk Balcı|23/10/2022 22:00|Mehmet Emre Akbulut|24/10/2022 22:00|
 |3|Opening issue for logo and name suggestions. |Yavuz Samet Topcuoglu|24/10/2022 23:00|Sinan Kerem Gunduz|25/10/2022 12:00|
 |4|Prepare the Pull Request Template.  |Mehmet Emre Akbulut|24/10/2022 23:00|Yavuz Samet Topçuoğlu|25/10/2022 12:00|
