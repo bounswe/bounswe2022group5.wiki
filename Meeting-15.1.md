@@ -6,7 +6,7 @@
 |---|---|
 |Date|18/10/2022 15:10 - 17:00|
 |Platform|Cmpe Building, BM4, Lab Session|
-|Note Taker - Reviewer|Alper Canberk Balcı - Emre|
+|Note Taker - Reviewer|Alper Canberk Balcı - Mehmet Emre Akbulut|
 
 ## Participants 
 
