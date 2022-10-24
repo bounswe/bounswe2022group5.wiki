@@ -73,7 +73,7 @@
 |8|Communication Plan for Backend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |9|Communication Plan for Frontend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |10|Communication Plan for Mobile. |Baver Bengin Beştaş|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
-|11|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Reviewer Name |Deadline Date|
+|11|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Baver Bengin Beştaş|Deadline Date|
 
 
 ## Next Meeting Info
