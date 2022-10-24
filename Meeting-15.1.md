@@ -72,7 +72,7 @@
 |7|Opening a wiki page for the Tech Stack. |Assignee|18/10/2022 20:00|Reviewer|19/10/2022 22:00|
 |8|Communication Plan for Backend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |9|Communication Plan for Frontend. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
-|10|Communication Plan for Mobile. |Assignee|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
+|10|Communication Plan for Mobile. |Baver Bengin Beştaş|18/10/2022 22:00|Reviewer|19/10/2022 22:00|
 |11|Documenting branch and PR conventions | Oğuzhan Demirel  |Deadline Date|Reviewer Name |Deadline Date|
 
 
