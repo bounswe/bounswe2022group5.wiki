@@ -39,10 +39,10 @@
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
 |1|Pushing initial mobile project to GitHub. |Halil Burak Pala |23/10/2022 10:00|Engin Oğuzhan Şenol|23/10/2022 12:00|
-|2|Creating Login Page |Baver Bengin Beştaş|25/10/2022 10:00|Reviewer Name |25/10/2022 10:00|
-|3|Creating Signup Page|Kardelen Demiral|25/10/2022 10:00|Baver Bengin Beştaş|25/10/2022 10:00|
-|4|Creating Homepage |Halil Burak Pala|25/10/2022 10:00|Kardelen Demiral|25/10/2022 10:00|
-|5|Creating Profile Page |Engin Oğuzhan Şenol|25/10/2022 10:00|Halil Burak Pala |25/10/2022 10:00|
+|2|Creating Login Page |Baver Bengin Beştaş|25/10/2022 10:00|Reviewer Name |25/10/2022 12:00|
+|3|Creating Signup Page|Kardelen Demiral|25/10/2022 10:00|Baver Bengin Beştaş|25/10/2022 12:00|
+|4|Creating Homepage |Halil Burak Pala|25/10/2022 10:00|Kardelen Demiral|25/10/2022 12:00|
+|5|Creating Profile Page |Engin Oğuzhan Şenol|25/10/2022 10:00|Halil Burak Pala |25/10/2022 12:00|
 
 ## Additional Notes
 - Branch and PR convention should be decided with all group members
