@@ -16,6 +16,18 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
+## Week 3 (18/10/2022 - 24/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
+|2|Started learning Dart and Flutter. Read and watched some tutorials, implemented basic demo apps.|5 hours|Research, Practice|
+|3|Attended [Mobile Team Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1).|1 hour|Meeting|
+|4|After discussing with my teammates, rearranged our repo to follow monorepo approach instead of multirepo. Arranged our repo for collabarative work between teams. Relevant issue: [#188](https://github.com/bounswe/bounswe2022group5/issues/188), Relevant PR: [#189](https://github.com/bounswe/bounswe2022group5/pull/189)|1 hour|Enhancement|
+|5|Created initial structure for mobile implementation. Created the project structure, initial screens, models, mock datas, theme of our app. Relevant issue: [#190](https://github.com/bounswe/bounswe2022group5/issues/190), Relevant PR: [#191](https://github.com/bounswe/bounswe2022group5/pull/191)|1 hour|Coding|
+|6|Created an initial home page for our mobile app. Relevant issue: [#192](https://github.com/bounswe/bounswe2022group5/issues/192), Relevant PR: [#212](https://github.com/bounswe/bounswe2022group5/pull/212)|6 hours|Coding|
+|7|Thinked and done some research about finding a name for our app. Proposed some names to my friends. Check the relevant issue: [#185](https://github.com/bounswe/bounswe2022group5/issues/185)|1 hour|Research|
+
 ## Week 2 (11/10/2022 - 17/10/2022)
 
 |#|Task|Duration|Type of Work|
