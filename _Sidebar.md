@@ -108,6 +108,13 @@
 - [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
 - [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
 - [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
+<details>
+
+<summary> API Documentation</summary>
+
+- [Signup](https://github.com/bounswe/bounswe2022group5/wiki/Signup-API-Documentation)
+
+</details>
 
 ### 💹 Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
