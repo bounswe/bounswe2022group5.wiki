@@ -32,8 +32,26 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <details open>
 <summary> 
 <h2>CMPE 451</h2>
-</summary><blockquote>
+</summary>
+<blockquote>
 <details open>
+<summary> 
+<h3>Week 15 (18.10.2022 - 24.10.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1). Started to prepare for the next milestone, and took the meeting notes.|Meeting|
+|2|Installed Flutter, Android Studio and made necessary configuration |2 hours|Task|
+|3|Researched and studied Flutter for mobile development|4 hours|Research|
+|4|Attended the[Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1. Decided the screens for mobile.|1 hour|Meeting|
+|5|Edited and uploaded the meeting notes|20 minutes|Task|
+|6|Started to implement mobile profile page|5 hours|Task|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
 <summary> 
 <h3>Week 14 (11.10.2022 - 17.10.2022) </h3>
 </summary>
