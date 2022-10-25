@@ -60,9 +60,9 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|26/10/2022 12:00||26/10/2022 18:00|
+|1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|26/10/2022 12:00|Alper Canberk Balcı|26/10/2022 18:00|
 |2|Dockerization and Deployment of backend.|Irfan Bozkurt|26/10/2022 23:00|Mehmet Emre Akbulut|27/10/2022 12:00|
-|3|Documenting Backend code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|3|Documenting Backend code conventions|Alper Canberk Balcı|29/10/2022 23:00||30/10/2022 12:00|
 |4|Implementing Homepage after Login |Burak Mert??|27/10/2022 23:00||28/10/2022 12:00|
 |5|Aligning Signup fields with mobile team(Frontend)  ||26/10/2022 23:00||27/10/2022 12:00|
 |6|Connecting App to Backend Server(Frontend) ||28/10/2022 23:00||29/10/2022 12:00|
@@ -74,13 +74,13 @@
 |12|Adding user type selection for Signup(Mobile) |  |28/10/2022 23:00||29/10/2022 12:00|
 |13|Adding static avatars for users(Mobile) |   |28/10/2022 23:00||29/10/2022 12:00|
 |14|Documenting Mobile code conventions||29/10/2022 23:00||30/10/2022 12:00|
-|15|Changing requirements w.r.t discussion above |  |26/10/2022 23:00||27/10/2022 12:00|
-|16|Creating Scenario 1| Mehmet Emre Akbulut |30/10/2022 23:00||31/10/2022 12:00|
+|15|Changing requirements w.r.t discussion above ||26/10/2022 23:00||27/10/2022 12:00|
+|16|Creating Scenario 1|Mehmet Emre Akbulut |30/10/2022 23:00|Alper Canberk Balcı|31/10/2022 12:00|
 |17|Creating Scenario 2|   |30/10/2022 23:00||31/10/2022 12:00|
-|18|Preparing project plan for deliverables of Milestone 1|    |30/10/2022 23:00||31/10/2022 12:00|
+|18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
 |19|Documenting Individual Contribution Reports|    |31/10/2022 12:00||31/10/2022 23:00|
 |20|Creating a pre-release|    |31/10/2022 12:00|  |31/10/2022 23:00|
-|21|Preparetion for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
+|21|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
 
 
 ## Next Meeting Info
