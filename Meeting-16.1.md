@@ -55,7 +55,7 @@
 
 - It has been decided to wait for the next week's meeting for the Customer Milestone Group Review.
 - It should be noted that one of the most important points is that the Mobile and Frontend login-signup pages are aligned.
-
+- Should Scenario 1 and 2 have different pictures regarding web app and mobile app? 
 ## Action Items (to be edited)
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
