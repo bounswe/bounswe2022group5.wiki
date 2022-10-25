@@ -62,25 +62,25 @@
 |---|---|---|---|---|---|
 |1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|26/10/2022 12:00||26/10/2022 18:00|
 |2|Dockerization and Deployment of backend.|Irfan Bozkurt|26/10/2022 23:00|Mehmet Emre Akbulut|27/10/2022 12:00|
-|3|Documenting Backend code conventions||26/10/2022 23:00||27/10/2022 12:00|
-|4|Implementing Homepage after Login |Burak Mert??|27/10/2022 23:00||25/10/2022 12:00|
-|5|Aligning design with mobile team(Frontend)  ||24/10/2022 23:00||25/10/2022 12:00|
-|6|Connecting App to Backend Server(Frontend) ||24/10/2022 23:00|ı|25/10/2022 12:00|
-|7|Implementing Logout(Frontend) ||24/10/2022 23:00||25/10/2022 12:00|
-|8|Dockerization and Deployment of frontend.(Frontend) ||18/10/2022 22:00||19/10/2022 22:00|
-|9|Documenting Frontend code conventions||26/10/2022 23:00||27/10/2022 12:00|
-|10|Integration mobile pages and building app with initial pages(Mobile) ||18/10/2022 22:00||19/10/2022 22:00|
-|11|Aligning design with frontend team(Mobile) |  |Deadline Date||Deadline Date|
-|12|Adding user type selection for Signup(Mobile) |  |Deadline Date||Deadline Date|
-|13|Adding static avatars for users(Mobile) |   |Deadline Date||Deadline Date|
-|14|Documenting Mobile code conventions||26/10/2022 23:00||27/10/2022 12:00|
-|15|Changing requirements w.r.t discussion above |  |Deadline Date||Deadline Date|
-|16|Creating Scenario 1| Mehmet Emre Akbulut |Deadline Date||Deadline Date|
-|17|Creating Scenario 2|   |Deadline Date||Deadline Date|
-|18|Preparing project plan for deliverables of Milestone 1|    |Deadline Date||Deadline Date|
-|19|Documenting Individual Contribution Reports|    |Deadline Date||Deadline Date|
-|20|Creating a pre-release|    |Deadline Date|  |Deadline Date|
-|21|Preparetion for Demo| Everyone    |Deadline Date|  |Deadline Date|
+|3|Documenting Backend code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|4|Implementing Homepage after Login |Burak Mert??|27/10/2022 23:00||28/10/2022 12:00|
+|5|Aligning Signup fields with mobile team(Frontend)  ||26/10/2022 23:00||27/10/2022 12:00|
+|6|Connecting App to Backend Server(Frontend) ||28/10/2022 23:00||29/10/2022 12:00|
+|7|Implementing Logout(Frontend) ||28/10/2022 23:00||29/10/2022 12:00|
+|8|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
+|9|Documenting Frontend code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|10|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
+|11|Aligning design with frontend team(Mobile) |  |26/10/2022 23:00||27/10/2022 12:00|
+|12|Adding user type selection for Signup(Mobile) |  |28/10/2022 23:00||29/10/2022 12:00|
+|13|Adding static avatars for users(Mobile) |   |28/10/2022 23:00||29/10/2022 12:00|
+|14|Documenting Mobile code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|15|Changing requirements w.r.t discussion above |  |26/10/2022 23:00||27/10/2022 12:00|
+|16|Creating Scenario 1| Mehmet Emre Akbulut |30/10/2022 23:00||31/10/2022 12:00|
+|17|Creating Scenario 2|   |30/10/2022 23:00||31/10/2022 12:00|
+|18|Preparing project plan for deliverables of Milestone 1|    |30/10/2022 23:00||31/10/2022 12:00|
+|19|Documenting Individual Contribution Reports|    |31/10/2022 12:00||31/10/2022 23:00|
+|20|Creating a pre-release|    |31/10/2022 12:00|  |31/10/2022 23:00|
+|21|Preparetion for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
 
 
 ## Next Meeting Info
