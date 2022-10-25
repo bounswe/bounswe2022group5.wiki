@@ -6,7 +6,7 @@
 |---|---|
 |Date|25/10/2022 15:10 - 17:00|
 |Platform|Cmpe Building, BM4, Lab Session|
-|Note Taker - Reviewer|Alper Canberk Balcı - Mehmet Emre Akbulut|
+|Note Taker - Reviewer|Mehmet Emre Akbulut - Alper Canberk Balcı|
 
 ## Participants 
 
@@ -25,7 +25,7 @@
 
 ## Description
 
-- Weekly routine meeting held on Tuesday in the LAB.
+- Weekly routine meeting held on Tuesday in the LAB (This time over Zoom).
 - The fourth meeting of the semester. 
 - Preparation of Customer Milestone 1 and Demo
 
@@ -40,11 +40,11 @@
 ## Discussion
 
 - Backend Team explained what they did. They explained that authentication is implemented, login and signup endpoints are nearing completion. Talked about Dockerization&Deployment.
-- Frontend and Mobil showed the prepared pages. Decisions were taken with fields that looked different on the Signup Page. Some fields will be removed, some will be added. 
-- - For Sign Up, the birth date should be added to Frontend and medical history should be added to mobile.
+- Frontend and Mobile showed the prepared pages. Decisions were taken with fields that looked different on the Signup Page. Some fields will be removed, some will be added. 
+- For Sign Up, the birth date should be added to Frontend, and medical history should be added to mobile.
 - The pages to be displayed for the demo were discussed.
 - In mobile, it was decided to make the avatar static and to arrange the signup fields for 2 different user types.
-- Frontend team can create a static page for pages after login and can be used in the presentation.
+- Frontend team can create a static page for pages after login and these can be used in the presentation.
 - It has been decided to remove the Profile Page privacy constraint from the requirements.
 - Talked about the estimated completion time for deliverables. The usefulness of the ProjectLibre application for Project Plan has been reviewed. It was decided to build through this application.
 - A roadmap has been produced for how teams will combine their work. It is very important for the roadmap to milestone 1 that the deadlines of the actions are in this direction.
