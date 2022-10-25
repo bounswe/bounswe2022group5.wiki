@@ -79,7 +79,7 @@
 |17|Creating Scenario 2|   |30/10/2022 23:00||31/10/2022 12:00|
 |18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
 |19|Documenting Individual Contribution Reports|    |31/10/2022 12:00||31/10/2022 23:00|
-|20|Creating a pre-release|    |31/10/2022 12:00|  |31/10/2022 23:00|
+|20|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
 |21|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
 
 
