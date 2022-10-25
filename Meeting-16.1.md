@@ -76,7 +76,7 @@
 |14|Documenting Mobile code conventions||29/10/2022 23:00||30/10/2022 12:00|
 |15|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00||27/10/2022 12:00|
 |16|Creating Scenario 1|Mehmet Emre Akbulut |30/10/2022 23:00|Alper Canberk Balcı|31/10/2022 12:00|
-|17|Creating Scenario 2|   |30/10/2022 23:00||31/10/2022 12:00|
+|17|Creating Scenario 2|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
 |18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
 |19|Documenting Individual Contribution Reports|    |31/10/2022 12:00||31/10/2022 23:00|
 |20|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
