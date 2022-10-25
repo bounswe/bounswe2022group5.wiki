@@ -196,7 +196,9 @@ Here is a photo of me 😊
 |2|Opened the [issue #209](https://github.com/bounswe/bounswe2022group5/issues/209). Self-assigned it.|5 minutes|Documentation|
 |3|Started learning Dart and Flutter. Practiced. | 3 Hours |Research, Practice|
 |4|Started to create a sign-up page for the mobile application as the [issue #193](https://github.com/bounswe/bounswe2022group5/issues/193) says. | 2.5 Hours |Coding|
-|5|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|5 minutes |Documentation|
+|5|Attended [Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1) | 1 Hour |Meeting|
+|6|Reviewed and merged the [pull request #212](https://github.com/bounswe/bounswe2022group5/pull/212)| 30 minutes |Review|
+|7|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|5 minutes |Documentation|
 
 </details>
 
