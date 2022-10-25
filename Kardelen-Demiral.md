@@ -188,7 +188,7 @@ Here is a photo of me 😊
 |4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|10 minutes |Documentation|
 
 
-### Week 2 (11/10/2022 - 17/10/2022)
+### Week 3 (18/10/2022 - 24/10/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
