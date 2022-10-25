@@ -72,9 +72,9 @@
 |10|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
 |11|Aligning design with frontend team(Mobile) |  |26/10/2022 23:00||27/10/2022 12:00|
 |12|Adding user type selection for Signup(Mobile) |  |28/10/2022 23:00||29/10/2022 12:00|
-|13|Adding static avatars for users(Mobile) |   |28/10/2022 23:00||29/10/2022 12:00|
+|13|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
 |14|Documenting Mobile code conventions||29/10/2022 23:00||30/10/2022 12:00|
-|15|Changing requirements w.r.t discussion above ||26/10/2022 23:00||27/10/2022 12:00|
+|15|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00||27/10/2022 12:00|
 |16|Creating Scenario 1|Mehmet Emre Akbulut |30/10/2022 23:00|Alper Canberk Balcı|31/10/2022 12:00|
 |17|Creating Scenario 2|   |30/10/2022 23:00||31/10/2022 12:00|
 |18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
