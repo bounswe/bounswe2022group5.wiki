@@ -113,6 +113,7 @@
 <summary> API Documentation</summary>
 
 - [Signup](https://github.com/bounswe/bounswe2022group5/wiki/Signup-API-Documentation)
+- [Login](https://github.com/bounswe/bounswe2022group5/wiki/Login-API-Documentation)
 
 </details>
 
