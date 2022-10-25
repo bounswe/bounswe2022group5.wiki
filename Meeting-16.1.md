@@ -5,7 +5,7 @@
 |||
 |---|---|
 |Date|25/10/2022 15:10 - 17:00|
-|Platform|Cmpe Building, BM4, Lab Session|
+|Platform|Zoom, Lab Session|
 |Note Taker - Reviewer|Mehmet Emre Akbulut - Alper Canberk Balcı|
 
 ## Participants 
@@ -70,15 +70,15 @@
 |8|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
 |9|Documenting Frontend code conventions||29/10/2022 23:00||30/10/2022 12:00|
 |10|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
-|11|Aligning design with frontend team(Mobile) |  |26/10/2022 23:00||27/10/2022 12:00|
-|12|Adding user type selection for Signup(Mobile) |  |28/10/2022 23:00||29/10/2022 12:00|
+|11|Aligning design with frontend team(Mobile) |Halil Burak Pala|29/10/2022 23:00||30/10/2022 12:00|
+|12|Adding user type selection for Signup(Mobile) |Kardelen Demiral|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
 |13|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
-|14|Documenting Mobile code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|14|Documenting Mobile code conventions| |29/10/2022 23:00||30/10/2022 12:00|
 |15|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00||27/10/2022 12:00|
-|16|Creating Scenario 1|Mehmet Emre Akbulut, Front, Mobile|30/10/2022 23:00||31/10/2022 12:00|
+|16|Creating Scenario 1|Mehmet Emre Akbulut, Front, Halil Burak Pala|30/10/2022 23:00||31/10/2022 12:00|
 |17|Creating Scenario 2|Alper Canberk Balcı, Front, Mobile|30/10/2022 23:00||31/10/2022 12:00|
 |18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
-|19|Documenting Individual Contribution Reports|    |31/10/2022 12:00||31/10/2022 23:00|
+|19|Documenting Individual Contribution Reports|Everyone|31/10/2022 12:00|Alphabetically next person|31/10/2022 23:00|
 |20|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
 |21|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
 
