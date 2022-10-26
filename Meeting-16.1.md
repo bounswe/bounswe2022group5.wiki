@@ -64,7 +64,7 @@
 |2|Dockerization and Deployment of backend.|Irfan Bozkurt|26/10/2022 23:00|Mehmet Emre Akbulut|27/10/2022 12:00|
 |3|Documenting Backend code conventions|Alper Canberk Balcı|29/10/2022 23:00||30/10/2022 12:00|
 |4|Implementing Homepage after Login |Sinan Kerem Gündüz|27/10/2022 23:00||28/10/2022 12:00|
-|5|Aligning Signup fields with mobile team(Frontend)  ||26/10/2022 23:00||27/10/2022 12:00|
+|5|Aligning Signup fields with mobile team(Frontend)  |Burak Mert|26/10/2022 23:00||27/10/2022 12:00|
 |6|Connecting App to Backend Server(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
 |7|Implementing Logout(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
 |8|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
