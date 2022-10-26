@@ -60,7 +60,7 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
 |---|---|---|---|---|---|
-|1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|26/10/2022 12:00|Alper Canberk Balcı|26/10/2022 18:00|
+|1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|27/10/2022 12:00|Alper Canberk Balcı|27/10/2022 18:00|
 |2|Dockerization and Deployment of backend.|Irfan Bozkurt|26/10/2022 23:00|Mehmet Emre Akbulut|27/10/2022 12:00|
 |3|Documenting Backend code conventions|Alper Canberk Balcı|29/10/2022 23:00||30/10/2022 12:00|
 |4|Implementing Homepage after Login |Burak Mert??|27/10/2022 23:00||28/10/2022 12:00|
