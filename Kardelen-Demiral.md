@@ -200,6 +200,16 @@ Here is a photo of me 😊
 |6|Reviewed and merged the [pull request #212](https://github.com/bounswe/bounswe2022group5/pull/212).| 30 minutes |Review|
 |7|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|5 minutes |Documentation|
 
+### Week 4 (25/10/2022 - 31/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 hours|Meeting|
+|2|Opened the [issue #216](https://github.com/bounswe/bounswe2022group5/issues/216). Self-assigned it.|10 minutes|Documentation|
+|3|Added the user type selection to the sign-up screen as discussed in the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). |1 hour|Coding|
+|4|Opened the [pull request #216](https://github.com/bounswe/bounswe2022group5/pull/215). Committed the first version of the sign-up screen. | 20 minutes |Pull request|
+
+
 </details>
 
 
