@@ -62,7 +62,7 @@
 |---|---|---|---|---|---|
 |1|Implementing Login and Signup Endpoints |Mehmet Emre Akbulut|27/10/2022 12:00|Alper Canberk Balcı|27/10/2022 18:00|
 |2|Dockerization and Deployment of backend.|Irfan Bozkurt|26/10/2022 23:00|Mehmet Emre Akbulut|27/10/2022 12:00|
-|3|Documenting Backend code conventions|Alper Canberk Balcı|29/10/2022 23:00||30/10/2022 12:00|
+|3|Documenting Backend code conventions|Alper Canberk Balcı|29/10/2022 23:00|Oğuzhan Demirel|30/10/2022 12:00|
 |4|Implementing Homepage after Login |Sinan Kerem Gündüz|27/10/2022 23:00||28/10/2022 12:00|
 |5|Aligning Signup fields with mobile team(Frontend)  |Burak Mert|26/10/2022 23:00||27/10/2022 12:00|
 |6|Connecting App to Backend Server(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
@@ -76,7 +76,7 @@
 |14|Documenting Mobile code conventions|Baver Bengin Beştaş |29/10/2022 23:00|Engin Oğuzhan Şenol |30/10/2022 12:00|
 |15|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00|Baver Bengin Beştaş|27/10/2022 12:00|
 |16|Creating Scenario 1|Mehmet Emre Akbulut, Yavuz Samet Topcuoglu, Halil Burak Pala|30/10/2022 23:00|Engin Oğuzhan Şenol |31/10/2022 12:00|
-|17|Creating Scenario 2|Alper Canberk Balcı, Front, Mobile|30/10/2022 23:00||31/10/2022 12:00|
+|17|Creating Scenario 2|Alper Canberk Balcı, Front, Mobile|30/10/2022 23:00|Oğuzhan Demirel|31/10/2022 12:00|
 |18|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
 |19|Documenting Individual Contribution Reports|Everyone|31/10/2022 12:00|Alphabetically next person|31/10/2022 23:00|
 |20|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
