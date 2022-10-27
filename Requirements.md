@@ -79,23 +79,19 @@ _Please keep alphabetic order while editing._
 
         * **1.1.1.1.1** Registered users shall select their user types (Doctor-Member) while registering.
         * **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
-        * **1.1.1.1.3** Members shall prove that they are a real person with authentication while registering.
-        * **1.1.1.1.4** Doctors shall provide their real name.
-        * **1.1.1.1.5** Members shall provide a public and valid username.
-        * **1.1.1.1.6** Registered users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
+        * **1.1.1.1.3** Doctors shall provide their full name.
+        * **1.1.1.1.4** Members shall provide a public and valid username.
+        * **1.1.1.1.5** Registered users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
+        * **1.1.1.1.6** Registered users shall confirm their password while registering.
         * **1.1.1.1.7** Registered users shall register their unique e-mail to the system while registering.
         * **1.1.1.1.8** Registered users shall confirm their e-mail addresses via e-mail authentication while registering.
         * **1.1.1.1.9** Registered users shall register their date of birth to the system while registering.
-        * **1.1.1.1.10** Registered users shall be able to register their medical history to the system while registering.
-        * **1.1.1.1.11** Doctors should be able to provide a profile picture while registering.
-        * **1.1.1.1.12** Members should be able to select an avatar while registering.
-        * **1.1.1.1.13** Registered users shall be able to make their personal information public/private/protected while registering.
-        * **1.1.1.1.14** Doctors shall provide categories that they are specialized while registering.
+        * **1.1.1.1.10** Doctors shall provide branches that they are specialized while registering.
        
     * ### 1.1.1.2 Sign-in & Sign-out
 
-        * **1.1.1.2.1** Members shall be able to sign-in to the system using their e-mail and their password.
-        * **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail and their password.
+        * **1.1.1.2.1** Members shall be able to sign-in to the system using their username or e-mail and their password.
+        * **1.1.1.2.2** Doctors shall be able to sign-in to the system using their e-mail and their password.
         * **1.1.1.2.3** Registered users shall be able to sign-in if they forgot their password with _forgot password_ mechanism.
         * **1.1.1.2.4** Registered users shall be able to sign-out.
 
@@ -105,10 +101,9 @@ _Please keep alphabetic order while editing._
         * **1.1.1.3.2** Registered users shall have their user type (Member or Doctor) visible in their profile pages.
         * **1.1.1.3.3** Members shall have their usernames visible in their profile pages.
         * **1.1.1.3.4** Doctors shall have their real names visible in their profile pages.
-        * **1.1.1.3.5** Registered users shall have their posts visible in their profiles. 
-        * **1.1.1.3.6** Doctors and registered users shall be able to see only their own activity history in their profile pages.
-        * **1.1.1.3.7** Doctors shall have icons in their profiles showing that their accounts are verified.
-        * **1.1.1.4.8** Doctors shall have the name of the hospitals that they work most recently in their profile pages.    
+        * **1.1.1.3.5** Registered users shall be able to see the activity histories in profile pages.
+        * **1.1.1.3.6** Doctors shall have icons in their profiles showing that their accounts are verified.
+        * **1.1.1.3.7** Doctors shall have the name of the hospitals that they work most recently in their profile pages.    
 
     * ### 1.1.1.4 Settings
       
@@ -117,9 +112,8 @@ _Please keep alphabetic order while editing._
         * **1.1.1.4.3** Members shall be able to add/delete/change avatars.
         * **1.1.1.4.4** Registered users shall be able to modify their personal information. 
         * **1.1.1.4.5** Members shall be able to modify their usernames to other valid usernames.
-        * **1.1.1.4.6** Registered users shall be able to make their personal information public/private/protected.
-        * **1.1.1.4.7** Registered users be able to delete their accounts.
-        * **1.1.1.4.8** Registered users be able to modify their passwords confirming their old passwords.
+        * **1.1.1.4.6** Registered users be able to delete their accounts.
+        * **1.1.1.4.7** Registered users be able to modify their passwords confirming their old passwords.
 
 * ### 1.1.2 Platforms
 
