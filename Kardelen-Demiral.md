@@ -208,6 +208,8 @@ Here is a photo of me 😊
 |2|Opened the [issue #216](https://github.com/bounswe/bounswe2022group5/issues/216). Self-assigned it.|10 minutes|Documentation|
 |3|Added the user type selection to the sign-up screen as discussed in the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). |1 hour|Coding|
 |4|Opened the [pull request #216](https://github.com/bounswe/bounswe2022group5/pull/215). Committed the first version of the sign-up screen. | 20 minutes |Pull request|
+|5|Added a brach field to doctor sign-up. See: [issue #221](https://github.com/bounswe/bounswe2022group5/issues/221) |30 minutes|Coding|
+|6|Opened the [pull request #222](https://github.com/bounswe/bounswe2022group5/pull/222). | 10 minutes |Pull request|
 
 
 </details>
