@@ -182,3 +182,12 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |17|Wrote some suggestions for the name of the app. [Issue #185](https://github.com/bounswe/bounswe2022group5/issues/185) |10 minutes |Documentation|
 |18|Made another suggestion for the issue template. [Issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) |10 minutes |Documentation|
 </details>
+
+### Week 3 (18/10/2022 - 24/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 hours|Meeting|
+|2|Reviewed the notes in [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). Added it to the [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings) page.|30 minutes|Documentation|
+|3|Filled a row in the table of [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) according to the [Issue #200](https://github.com/bounswe/bounswe2022group5/issues/200) |10 minutes |Documentation|
+|4|Reviewed the Tech Stack page. [Issue #210](https://github.com/bounswe/bounswe2022group5/issues/210). |5 minutes |Review, Documentation|
