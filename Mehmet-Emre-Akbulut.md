@@ -20,11 +20,11 @@ I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogaz
 * [LınkedIn](https://www.linkedin.com/in/mehmet-emre-akbulut-743b5818a/)
 * Personal Mail Adress: memreakbulut@gmail.com
 * [Github](https://github.com/mehmetemreakbulut)
-
-## Weekly Personal Efforts
-
 <details>
-<summary>Week #1 (01/03/2022 - 07/03/2022)</summary>
+<summary>Weekly Personal Efforts for CMPE352</summary>
+
+
+Week #1 (01/03/2022 - 07/03/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -42,11 +42,10 @@ I am Mehmet Emre Akbulut.  I am currently studying Computer Engineering in Bogaz
 Briefly, Some some essential research is done in the first week and as group member I have tried to understand of some key points of our Github repository, issue system, wiki page etc. Also, our communication is very strong now by the help of Discord and Slack (Another private Slack workspace of group 5). I have explored some Git commands that I haven't used. In addition to this, I have analyzed new, useful repositories in the [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like).
 
 I'm excited for next week 🚀 🚀 
-</details>
 
-<details>
-<summary>Week #2 (08/03/2022 - 14/03/2022)</summary>
 
+
+Week #2 (08/03/2022 - 14/03/2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attented [Meeting 2.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.1) and [Meeting 2.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-2.2).  |120 minutes  |Meeting|
@@ -58,9 +57,8 @@ I'm excited for next week 🚀 🚀
 |7|As a communicator I have sent an e-mail to TA and created  [issue #30](https://github.com/bounswe/bounswe2022group5/issues/30) for listing the feedback. Answers are listed [here](https://github.com/bounswe/bounswe2022group5/wiki/TA-Response-1.1).|20 minutes  |Documentation|
 |8|Also added new pages to [wiki page](https://github.com/bounswe/bounswe2022group5/wiki) and sidebar. |30 minutes  |Documentation|
 |9|Updated [Personal Wiki Page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
-</details>
-<details>
-<summary>Week #3 (15/03/2022 - 21/03/2022):</summary>
+
+Week #3 (15/03/2022 - 21/03/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -73,18 +71,15 @@ I'm excited for next week 🚀 🚀
 |7|Prepared mobile mockups for [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) with [Halil](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala).  |100 minutes |Documentation|
 |8|Actions are reviewed in [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2) page with adding the mobile mockups and changing the story of the persona.  |40 minutes |Documentation|
 |9|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
-</details>
-<details>
-<summary>Week #4 (22/03/2022 - 28/03/2022):</summary>
 
+Week #4 (22/03/2022 - 28/03/2022):
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 4.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-4.1). Reviewed the requirements, scenarios and mockups together with the group members.| 1 hour  |Meeting|
 |2|Attended the customer meeting in the PS session. Received feedback for our requirements, scenarios and mockups. Took a note of the feedback given. After the TA left the meeting room, made a discussion about the given feedback and what to do next with the group members. | 2 hours | Meeting, Discussion|
 |3| [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala) and I have opened the issue [#47](https://github.com/bounswe/bounswe2022group5/issues/47) and created a page for customer meeting documentation. | 1 hour | Documentation|
-</details>
-<details>
-<summary>Week #5 (29/03/2022 - 04/04/2022):</summary>
+
+Week #5 (29/03/2022 - 04/04/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -95,9 +90,8 @@ I'm excited for next week 🚀 🚀
 |5|Attented [Meeting 5.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-5.3). The Class Diagram is finished during the meeting on a collective online chart and division of labour is done for Sequence Diagrams in which I am an assignee for 3 of them, as well as 2 review tasks. |220 minutes  |Meeting|
 |6|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |25 minutes  |Documentation|
 
-</details>
-<details>
-<summary> Week #6 (05/04/2022 - 11/04/2022):</summary>
+
+ Week #6 (05/04/2022 - 11/04/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -112,12 +106,10 @@ I'm excited for next week 🚀 🚀
 |9|Updated my personal wiki page and filled the weekly efforts table for the sixth week. |20 minutes |Documentation |
 
 
-</details>
 
 
-<details>
-<summary>Week #7 (12/04/2022 - 18/04/2022):</summary>
 
+Week #7 (12/04/2022 - 18/04/2022):
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attented [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4). Talked about diagrams[sequence diagrams](https://github.com/bounswe/bounswe2022group5/wiki/Sequence-Diagrams) and [deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables). Discussed the feedback with the group members after the customer meeting came to an end.  |120 minutes  |Meeting|
@@ -129,9 +121,7 @@ I'm excited for next week 🚀 🚀
 
 
 
-</details>
-<details>
-<summary>Week #8 (19/04/2022 - 25/04/2022):</summary>
+Week #8 (19/04/2022 - 25/04/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -139,27 +129,20 @@ I'm excited for next week 🚀 🚀
 |2|Implemented an API for practice.  |150 minutes  |Practice|
 |3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut) with adding the weekly efforts.  |10 minutes  |Documentation|
 
-</details>
-<details>
-<summary>Week #9 (26/04/2022 - 02/05/2022):</summary>
-
+Week #9 (26/04/2022 - 02/05/2022):
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1| Spring break
 
-</details>
-<details>
-<summary>Week #10 (03/05/2022 - 09/05/2022):</summary>
+
+Week #10 (03/05/2022 - 09/05/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attented [Meeting 10.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.1). We talked about the best ways to develope the practice app. Also some of us explained what is an API and how we use them .  |120 minutes  |Meeting|
 |2|Attented [Meeting 10.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-10.2). We divide labour for the practice-app. Every group member took on at least one functionality. The initial models and some necessary files are implemented during the meeting. I took the responsibility for *User app* which creates a user and returns all users. |110 minutes  |Meeting|
 
-</details>
-
-<details>
-<summary>Week #11 (10/05/2022 - 16/05/2022):</summary>
+Week #11 (10/05/2022 - 16/05/2022):
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -180,15 +163,44 @@ I'm excited for next week 🚀 🚀
 
 <summary> Weekly Personal Efforts For CMPE451 </summary>
 
+
 ### Week 1 (04/10/2022 - 10/10/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|90 minutes|Meeting|
 |2|Opened issue and self-assigned: [Issue #170](https://github.com/bounswe/bounswe2022group5/issues/170)|10 minutes|Documentation|
-|3|Revised Scenarios and Mockups. Preconditions and goals were not very clear. Adding some new preconditions and goals to the scenarios. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)   [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1). |30 minutes |Documentation|
+|3|Revised Scenarios and Mockups. Preconditions and goals were not very clear. Adding some new preconditions and goals to the scenarios. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)   |30 minutes |Documentation|
 |5|Revised and took some notes about requirements. |120 minutes |Documentation|
 |5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
+
+### Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|90 minutes|Meeting|
+|2|Opened issue and self-assigned: [Issue #182](https://github.com/bounswe/bounswe2022group5/issues/182)|10 minutes|Documentation|
+|3|Revised Scenarios and Mockups. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)  5 |30 minutes |Documentation|
+|5|Revised and took some notes about requirements. |120 minutes |Documentation|
+|5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
+
+
+### Week 3 (18/10/2022 - 24/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|90 minutes|Meeting|
+|2|Opened issues and self-assigned: [Issue #183](https://github.com/bounswe/bounswe2022group5/issues/183),[Issue #184](https://github.com/bounswe/bounswe2022group5/issues/184), [Issue #187](https://github.com/bounswe/bounswe2022group5/issues/187),[Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195), [Issue #204](https://github.com/bounswe/bounswe2022group5/issues/204), [Issue #205](https://github.com/bounswe/bounswe2022group5/issues/205), [Issue #206](https://github.com/bounswe/bounswe2022group5/issues/206), [Issue #210](https://github.com/bounswe/bounswe2022group5/issues/210)  |10 minutes|Documentation|
+|3|Joined Backend Team First Meeting. See [Meeting Notes 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1)|30 minutes |Meeting|
+|4|Prepared Pull Request Template |120 minutes |Documentation|
+|5|Created Initial Django Project for Backend |120 minutes |Coding|
+|6|Created requirements.txt for backend development |120 minutes |Coding|
+|7|Created authentication module inside Django app |120 minutes |Coding|
+|8|Implemented Token Authentication with Django Rest Framework |120 minutes |Coding|
+|9|Documented API Documentation for Signup |120 minutes |Documentation|
+|10|Opened a wiki page for Tech Stack of the project|120 minutes |Documentation|
+|11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
+
 
 </details>
 
