@@ -2,7 +2,7 @@
 
 Signup user with credentials that are needed to create a user.
 
-**URL** : `/auth/signup/`
+**URL** : `/auth/register/`
 
 **Method** : `POST`
 
