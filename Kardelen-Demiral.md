@@ -210,6 +210,7 @@ Here is a photo of me 😊
 |4|Opened the [pull request #216](https://github.com/bounswe/bounswe2022group5/pull/215). Committed the first version of the sign-up screen. | 20 minutes |Pull request|
 |5|Added a brach field to doctor sign-up. See: [issue #221](https://github.com/bounswe/bounswe2022group5/issues/221) |30 minutes|Coding|
 |6|Opened the [pull request #222](https://github.com/bounswe/bounswe2022group5/pull/222). | 10 minutes |Pull request|
+|7|Opened the [issue #216](https://github.com/bounswe/bounswe2022group5/issues/234). Self-assigned it.|5 minutes|Documentation|
 
 
 </details>
