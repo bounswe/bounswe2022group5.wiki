@@ -2,6 +2,7 @@
 ### 💻 [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page)
 ### ✅ [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template)
 ### ✅ [Pull Request Template](https://github.com/bounswe/bounswe2022group5/wiki/Pull-Request-Template)
+### 🔀 [Branch Convention](https://github.com/bounswe/bounswe2022group5/wiki/Branch-Convention)
 
 ### 👤 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
