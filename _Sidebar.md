@@ -119,6 +119,7 @@
 - [Login](https://github.com/bounswe/bounswe2022group5/wiki/Login-API-Documentation)
 - [Personal Information](https://github.com/bounswe/bounswe2022group5/wiki/Personal-Info-documentation)
 </details>
+- [Logout](https://github.com/bounswe/bounswe2022group5/wiki/Logout-Documentation)
 
 ### 💹 Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
