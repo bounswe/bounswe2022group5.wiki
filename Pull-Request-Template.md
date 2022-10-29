@@ -1,5 +1,9 @@
 ***Title:***
 - The title should summarize the set of commits.
+* Must start with a tag in a square brackets:
+  * [Frontend] For the Frontend Developments PRs. 
+  * [Mobile] For the Mobile development PRs.
+  * [Backend] For the Developments made on backend side.
 
 ***Description*:**
 - Description of the Pull Request and related task.
