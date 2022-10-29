@@ -1,5 +1,5 @@
 # Who am I?
-Senior CmpE student with experience in web development & solution architecture.<br>
+Senior CmpE student with experience in web development & solutions architecture.<br>
 Interested in anything distributed from lowest to highest scale. Nowadays exploring blockchain development.
 
 # Contact
