@@ -27,7 +27,7 @@ User Types:
 For User:
 ```json
 {
-    "email": joedoeusername,
+    "email": joedoe@gmail.com,
     "password": joedoepassword,
     "type": 2,
 }
@@ -35,6 +35,10 @@ For User:
 For Token:
 ```json
 {
+    "data": {
+             "email":joedoe@gmail.com,
+             "password: joedowpassword
+             }
     "token": 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b
 }
 ```
