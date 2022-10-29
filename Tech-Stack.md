@@ -26,7 +26,7 @@
    </body>
 </html>
 
-#### Frontend:
+#### Frontend: ReactJS
 <html>
    <head>
       
@@ -39,7 +39,7 @@
    </body>
 </html>
 
-#### Mobile:
+#### Mobile: Dart/Flutter
 <html>
    <head>
       
@@ -52,15 +52,15 @@
    </body>
 </html>
 
-#### Deployment&Infrastructure:
+#### Deployment&Infrastructure: EC2 and Docker
 <html>
    <head>
       
    </head>
    <body>
       <a>
-         <img src="https://user-images.githubusercontent.com/74511892/197613028-d8098402-a76f-4143-96c6-04a9c46035b3.png"
-         width=150" > 
+         <img src="https://user-images.githubusercontent.com/74511892/198831312-6bccf6c4-d2ab-413c-8a58-71320d9c0e13.png"
+         width=200" > 
          <img src="https://user-images.githubusercontent.com/74511892/197613216-2cb9946c-6303-4fea-8418-f868b1b1ac1d.png"
          width=150" > 
       </a>
