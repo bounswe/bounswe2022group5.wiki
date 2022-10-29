@@ -30,6 +30,13 @@ irfanbozkurt123@gmail.com
 
 <summary> Week 2: 11/10/2022 - 17/10/2022</summary>
 
+
+|Task|
+|---|
+|I was very very sick this week =\
+|Attended [the weekly](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1)
+|Kept myself up-to-date with the team
+
 </details>
 
 <details>
