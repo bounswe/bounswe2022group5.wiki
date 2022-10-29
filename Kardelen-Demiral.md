@@ -214,8 +214,9 @@ Here is a photo of me 😊
 |8|Attended the [Mobile Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2). Participated the connection of mobile pages. |3 hours|Meeting, Coding|
 |9|Attended the [Mobile Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-3). Participated the creation of the API service class and the signup, login and the logout functions inside of it. |2 hours|Meeting, Coding|
 |10|Opened the [issue #240](https://github.com/bounswe/bounswe2022group5/issues/240). Self-assigned it.|5 minutes|Documentation|
-|11|Opened the [pull request #244](https://github.com/bounswe/bounswe2022group5/pull/244). | 10 minutes |Pull request|
+|11|Opened the [pull request #244](https://github.com/bounswe/bounswe2022group5/pull/244). Self-assigned it.| 10 minutes |Pull request|
 |12|Edited the [README file](https://github.com/bounswe/bounswe2022group5/tree/master/app/mobile/bounswe5_mobile) for the mobile application. | 20 minutes |Documentation|
+|13|Opened the [issue #245](https://github.com/bounswe/bounswe2022group5/issues/245). Self-assigned it.|5 minutes|Documentation|
 
 
 
