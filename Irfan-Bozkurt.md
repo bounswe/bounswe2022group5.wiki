@@ -48,3 +48,18 @@ irfanbozkurt123@gmail.com
 |Created a [pull request](https://github.com/bounswe/bounswe2022group5/pull/203)
 
 </details>
+
+<details>
+
+<summary> Week 4: 25/10/2022 - 31/10/2022</summary>
+
+|Task|
+|---|
+|Attended the lab
+|Reviewed some teammates' work
+|Dockerized the back-end application: [see](https://github.com/bounswe/bounswe2022group5/issues/220)
+|Deployed the back-end application: [see](https://github.com/bounswe/bounswe2022group5/issues/220)
+|Fixed [a bug](https://github.com/bounswe/bounswe2022group5/issues/246) and deployed the latest version
+|Created following pull requests: [here](https://github.com/bounswe/bounswe2022group5/pull/231) and [here](https://github.com/bounswe/bounswe2022group5/pull/247)
+
+</details>
