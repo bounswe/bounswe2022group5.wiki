@@ -68,20 +68,21 @@
 |6|Connecting App to Backend Server(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
 |7|Implementing Logout(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
 |8|Implementing Upper Layout(Top Bar)(Frontend) |Sinan Kerem Gündüz|29/10/2022 23:00||30/10/2022 12:00|
-|9|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
-|10|Documenting Frontend code conventions||29/10/2022 23:00||30/10/2022 12:00|
-|11|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
-|12|Aligning design with frontend team(Mobile) |Halil Burak Pala|29/10/2022 23:00|Kardelen Demiral|30/10/2022 12:00|
-|13|Adding user type selection for Signup(Mobile) |Kardelen Demiral|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
-|14|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
-|15|Documenting Mobile code conventions|Baver Bengin Beştaş |29/10/2022 23:00|Engin Oğuzhan Şenol |30/10/2022 12:00|
-|16|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00|Baver Bengin Beştaş|27/10/2022 12:00|
-|17|Creating Scenario 1|Mehmet Emre Akbulut, Yavuz Samet Topcuoglu, Halil Burak Pala|30/10/2022 23:00|Engin Oğuzhan Şenol |31/10/2022 12:00|
-|18|Creating Scenario 2|Alper Canberk Balcı, Front, Engin Oğuzhan Şenol|30/10/2022 23:00|Oğuzhan Demirel|31/10/2022 12:00|
-|19|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
-|20|Documenting Individual Contribution Reports|Everyone|31/10/2022 12:00|Alphabetically next person|31/10/2022 23:00|
-|21|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
-|22|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
+|9|Implementing Article Cards to be displayed on Homepage (Frontend). |Yavuz Samet Topcuoglu|29/10/2022 23:00||30/10/2022 12:00|
+|10|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
+|11|Documenting Frontend code conventions||29/10/2022 23:00||30/10/2022 12:00|
+|12|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
+|13|Aligning design with frontend team(Mobile) |Halil Burak Pala|29/10/2022 23:00|Kardelen Demiral|30/10/2022 12:00|
+|14|Adding user type selection for Signup(Mobile) |Kardelen Demiral|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
+|15|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
+|16|Documenting Mobile code conventions|Baver Bengin Beştaş |29/10/2022 23:00|Engin Oğuzhan Şenol |30/10/2022 12:00|
+|17|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00|Baver Bengin Beştaş|27/10/2022 12:00|
+|18|Creating Scenario 1|Mehmet Emre Akbulut, Yavuz Samet Topcuoglu, Halil Burak Pala|30/10/2022 23:00|Engin Oğuzhan Şenol |31/10/2022 12:00|
+|19|Creating Scenario 2|Alper Canberk Balcı, Front, Engin Oğuzhan Şenol|30/10/2022 23:00|Oğuzhan Demirel|31/10/2022 12:00|
+|20|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
+|21|Documenting Individual Contribution Reports|Everyone|31/10/2022 12:00|Alphabetically next person|31/10/2022 23:00|
+|22|Creating a pre-release|    |31/10/2022 12:00|Alper Canberk Balcı|31/10/2022 23:00|
+|23|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
 
 
 ## Next Meeting Info
