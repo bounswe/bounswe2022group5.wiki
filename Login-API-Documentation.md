@@ -35,7 +35,7 @@ For User:
 For Token:
 ```json
 {
-    "token": eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImpvZWRvZXVzZXJuYW1lIiwicGFzc3dvcmQiOiJqb2Vkb2VwYXNzd29yZCIsInR5cGUiOjJ9.ZNbFvCh8N6CwR50TdVc5ciJgpyeq8OuFiZDf58VkzT4
+    "token": 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b
 }
 ```
 
