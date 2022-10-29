@@ -55,7 +55,7 @@ irfanbozkurt123@gmail.com
 
 |Task|
 |---|
-|Attended the lab
+|Attended [weekly meeting](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1)
 |Reviewed some teammates' work
 |Dockerized the back-end application: [see](https://github.com/bounswe/bounswe2022group5/issues/220)
 |Deployed the back-end application: [see](https://github.com/bounswe/bounswe2022group5/issues/220)
