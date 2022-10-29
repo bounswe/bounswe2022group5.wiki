@@ -67,8 +67,8 @@
 |5|Aligning Signup fields with mobile team(Frontend)  |Burak Mert|26/10/2022 23:00||27/10/2022 12:00|
 |6|Connecting App to Backend Server(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
 |7|Implementing Logout(Frontend) |Burak Mert|28/10/2022 23:00||29/10/2022 12:00|
-|8|Implementing Upper Layout(Top Bar)(Frontend) |Sinan Kerem Gündüz|29/10/2022 23:00||30/10/2022 12:00|
-|9|Implementing Article Cards to be displayed on Homepage (Frontend). |Yavuz Samet Topcuoglu|29/10/2022 23:00||30/10/2022 12:00|
+|8|Implementing Upper Layout(Top Bar)(Frontend) |Sinan Kerem Gündüz|29/10/2022 23:00|Yavuz Samet Topcuoglu|30/10/2022 12:00|
+|9|Implementing Article Cards to be displayed on Homepage (Frontend). |Yavuz Samet Topcuoglu|29/10/2022 23:00|Sinan Kerem Gündüz|30/10/2022 12:00|
 |10|Dockerization and Deployment of frontend.(Frontend) ||29/10/2022 23:00||30/10/2022 12:00|
 |11|Documenting Frontend code conventions||29/10/2022 23:00||30/10/2022 12:00|
 |12|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
