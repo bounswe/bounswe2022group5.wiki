@@ -3,6 +3,7 @@
 ### ✅ [Issue Template](https://github.com/bounswe/bounswe2022group5/wiki/Issue-Template)
 ### ✅ [Pull Request Template](https://github.com/bounswe/bounswe2022group5/wiki/Pull-Request-Template)
 ### 🔀 [Branch Convention](https://github.com/bounswe/bounswe2022group5/wiki/Branch-Convention)
+### 📝 [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Code-Conventions)
 
 ### 👤 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
