@@ -151,6 +151,7 @@ _Please keep alphabetic order while editing._
         * **1.1.2.3.4** Article-owners shall be able to delete articles they created.
         * **1.1.2.3.5** Users shall be able to read articles.
         * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
+        * **1.1.2.3.7** Registered users shall be able to upvote or downvote an article.
 
     * ### 1.1.2.4 Following Tags/Categories
         * **1.1.2.4.1** Registered users shall be able to follow tags and categories.
