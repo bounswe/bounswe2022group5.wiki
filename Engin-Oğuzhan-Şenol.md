@@ -47,7 +47,6 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |4|Created [pull request #228](https://github.com/bounswe/bounswe2022group5/pull/228) which is connected to [issue #228](https://github.com/bounswe/bounswe2022group5/pull/228) and uploaded the meeting notes|20 minutes|Task|
 |5|Attended the [Mobile Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2). Connected screens together.|3 hours|Meeting|
 |6|Attended the [Mobile Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-3). Added API Service Class together.|3 hours|Meeting|
-|6|Started to implement mobile profile page|5 hours|Task|
 
 </details>
 </blockquote>
