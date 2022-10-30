@@ -183,7 +183,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |18|Made another suggestion for the issue template. [Issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) |10 minutes |Documentation|
 
 
-### Week 4 (25/10/2022 - 01/11/2022)
+### Week 4 (25/10/2022 - 31/10/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
