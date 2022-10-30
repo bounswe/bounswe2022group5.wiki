@@ -123,7 +123,7 @@ _Please keep alphabetic order while editing._
         * **1.1.2.1.2** Registered users shall add a title and body while creating a post.
         * **1.1.2.1.3** Guest users shall not be able to create any posts. 
         * **1.1.2.1.4** Guest users shall not be able to comment on any posts in the forum.
-        * **1.1.2.1.5** Users shall be able to see discussion threads.
+        * **1.1.2.1.5** Users shall be able to read posts.
         * **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
         * **1.1.2.1.7** Registered users shall be able to add images to their posts and comments.
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
