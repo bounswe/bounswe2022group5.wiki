@@ -190,9 +190,9 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 hours|Meeting|
 |2|Reviewed the notes in [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). Added it to the [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings) page.|30 minutes|Documentation|
 |3|Filled a row in the table of [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) according to the [Issue #200](https://github.com/bounswe/bounswe2022group5/issues/200) |10 minutes |Documentation|
-|4|Reviewed the Tech Stack page. [Issue #210](https://github.com/bounswe/bounswe2022group5/issues/210). |5 minutes |Review, Documentation|
+|4|Reviewed the Tech Stack page, commented under. [Issue #210](https://github.com/bounswe/bounswe2022group5/issues/210). |15 minutes |Review, Documentation|
 |5|Reviewed [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195) again while reading Pull Requests. [PR 219](https://github.com/bounswe/bounswe2022group5/pull/219/commits/0de5ac87bfc8a33df15f6c9a38ec87f61af70492) contains the changes required, but changes in [PR 231](https://github.com/bounswe/bounswe2022group5/pull/231) made the problem occur again, so I reopened the issue. |50 minutes |Documentation|
 |6|Created the [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Code-Conventions), added it to the Sidebar. Task of Meeting 16.1 and it is in the [Issue #262](https://github.com/bounswe/bounswe2022group5/issues/262), which I opened. |2 hours |Documentation|
 |7|Changed and added some requirements to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)|10 minutes |Documentation|
-
+|8|Created and filled the [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) page, added it to the Sidebar. Task of Meeting 16.1 and it is in the [Issue #266](https://github.com/bounswe/bounswe2022group5/issues/266), which I opened. |2 hours |Documentation|
 </details>
