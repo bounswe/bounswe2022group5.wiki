@@ -75,7 +75,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). Reunited with the group and met with the new members.|2 hours|Meeting|
+|1|Attended [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|2 hours|Meeting|
 |2|Revised and edited some parts of the Meeting 14.1 Notes. |30 minutes|Meeting|
 |3|Opened issue [#179](https://github.com/bounswe/bounswe2022group5/issues/179). Edited and uploaded the [Customer meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) notes.|45 minutes|Task|
 
