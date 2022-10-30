@@ -16,7 +16,7 @@ Validate token and return personal information of the user.
 **Header**
 ```json
 {
-    "Authorization": "Token *****************************"
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
 }
 ```
 **Body**
