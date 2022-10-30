@@ -151,4 +151,15 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 4 | Doing research about technologies we planned to use such as React, Flutter | 4 hours | Research |
 
 
+## Week3 (18/10/2022 - 24/10/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1). | 2 hours | Communication |
+| 2 | Opened the [issue #202](https://github.com/bounswe/bounswe2022group5/issues/202). Self-assigned it. | 10 minutes | Documentation |
+| 3 | Starting to learn React, React-Redux and axios. | 5 hours | Documentation |
+| 4 | Starting to create initial structure of login and signup pages of frontend. | 4 hours | Implementation |
+| 5 | Participating [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). | 2 hours | Communication |
+
+
 </details>
