@@ -23,8 +23,8 @@
 
 We may not encounter with hackers for this project. But knowing the HTTP error codes to facilitate troubleshooting might be nice, so here is a table.
 
-|||
-|---|---|
+||||
+|---|---|---|
 |Error Code|Title|Description|
 |200|OK|Standard response for successful HTTP requests. The actual response will depend on the used. In a GET request, the response will contain an entity corresponding to the requested resource. In a POST request, the response will contain an entity describing or containing the result of the action.|
 |400|Bad Request|The server cannot or will not process the request due to something that is perceived to be a client error. |
