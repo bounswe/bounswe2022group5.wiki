@@ -183,7 +183,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |18|Made another suggestion for the issue template. [Issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) |10 minutes |Documentation|
 </details>
 
-### Week 3 (18/10/2022 - 24/10/2022)
+### Week 4 (25/10/2022 - 01/11/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -191,3 +191,4 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |2|Reviewed the notes in [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). Added it to the [Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Meetings) page.|30 minutes|Documentation|
 |3|Filled a row in the table of [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) according to the [Issue #200](https://github.com/bounswe/bounswe2022group5/issues/200) |10 minutes |Documentation|
 |4|Reviewed the Tech Stack page. [Issue #210](https://github.com/bounswe/bounswe2022group5/issues/210). |5 minutes |Review, Documentation|
+|5|Reviewed [Issue #195](https://github.com/bounswe/bounswe2022group5/issues/195) again while reading Pull Requests. [PR 219](https://github.com/bounswe/bounswe2022group5/pull/219/commits/0de5ac87bfc8a33df15f6c9a38ec87f61af70492) contains the changes required. |30 minutes |Documentation|
