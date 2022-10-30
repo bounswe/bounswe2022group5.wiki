@@ -32,4 +32,8 @@ We may not encounter with hackers for this project. But knowing the HTTP error c
 |403|Forbidden|User not having the necessary permissions for a resource or needing an account of some sort, or attempting a prohibited action.|
 |404|Not Found|The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.|
 
+## 5. Health Checks
+
+- Health checks help with monitoring the uptime of your service so that you can resolve issues quickly and mitigate the impact before it prolongs.
+- We should have health checks and maybe later logging.
 
