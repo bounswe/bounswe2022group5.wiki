@@ -77,7 +77,7 @@ _Please keep alphabetic order while editing._
 
     * ### 1.1.1.1 Sign-up
 
-        * **1.1.1.1.1** Registered users shall select their user types (Doctor-Member) while registering.
+        * **1.1.1.1.1** Guest Users shall select their user types (Doctor-Member) while registering.
         * **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
         * **1.1.1.1.3** Doctors shall provide their full name.
         * **1.1.1.1.4** Members shall provide a public and valid username.
