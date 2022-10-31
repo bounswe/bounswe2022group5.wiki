@@ -72,7 +72,7 @@
 |10|Implementing Forum (Posts) Cards to be displayed on Homepage (Frontend). |Ozan Kılıç|29/10/2022 23:00|Burak Mert|30/10/2022 12:00|
 |11|Dockerization and Deployment of frontend.(Frontend) |Burak Mert|29/10/2022 23:00||30/10/2022 12:00|
 |12|Documenting Frontend code conventions|Ozan Kılıç|29/10/2022 23:00|Team Frontend|30/10/2022 12:00|
-|13|Integration mobile pages and building app with initial pages(Mobile) ||28/10/2022 23:00||29/10/2022 12:00|
+|13|Integration mobile pages and building app with initial pages(Mobile) |Halil Burak Pala|28/10/2022 23:00|Kardelen Demiral|29/10/2022 12:00|
 |14|Aligning design with frontend team(Mobile) |Halil Burak Pala|29/10/2022 23:00|Kardelen Demiral|30/10/2022 12:00|
 |15|Adding user type selection for Signup(Mobile) |Kardelen Demiral|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
 |16|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
