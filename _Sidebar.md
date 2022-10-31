@@ -100,21 +100,13 @@
 - [Customer Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-3)
 - [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4)
 - [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5)
-
-### 🔭 Research
-* [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
-* [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
-* [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
-    * [DBPedia and many medical ontologies](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#ontologies-dbpedia-and-many-medical-ontologies)
-    * [Requirements template and useful tips from previous repositories](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories)
-    * [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api)
-    * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)
 ### 📌 Project
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
+- [Scenario 1 for CMPE451:Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-1)
 - [Scenario 2 for CMPE451:Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1)
-- [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
-- [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
-- [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
+- [Scenario 1 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
+- [Scenario 2 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
+- [Scenario 3 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
 <details>
 
 <summary> API Documentation</summary>
@@ -136,7 +128,18 @@
 - [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM)
 
 ### 📝 Deliverables  
+- [Deliverables Draft for Milestone 1 CMPE451](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables-Draft-for-Milestone-1)
 - [Deliverables](https://github.com/bounswe/bounswe2022group5/wiki/Deliverables)
+
+### 🔭 Research
+* [Liked Repositories](https://github.com/bounswe/bounswe2022group5/wiki/Repositories-We-Like)
+* [Git and Github](https://github.com/bounswe/bounswe2022group5/wiki/Git-and-GitHub)
+* [Research Items for Project](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project)
+    * [DBPedia and many medical ontologies](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#ontologies-dbpedia-and-many-medical-ontologies)
+    * [Requirements template and useful tips from previous repositories](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#requirements-template-and-useful-tips-from-previous-repositories)
+    * [Telegram’s Chatbot API](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#telegrams-chatbot-api)
+    * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group5/wiki/Research-Items-for-Project#w3c-web-annotation-data-model)
+
 
 ### 📌 Practice-App
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Practice-App-Requirements)
