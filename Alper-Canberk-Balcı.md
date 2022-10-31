@@ -198,5 +198,5 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |6|Created the [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Code-Conventions), added it to the Sidebar. Task of Meeting 16.1 and it is in the [Issue #262](https://github.com/bounswe/bounswe2022group5/issues/262). |2 hours |Documentation|
 |7|Changed and added some requirements to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) upon reviewing it. |10 minutes |Documentation|
 |8|Created and filled the [Scenario 2 for Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) page, added it to the Sidebar. Task of Meeting 16.1 and it is in the [Issue #266](https://github.com/bounswe/bounswe2022group5/issues/266). |2 hours |Documentation|
-|9|Reviewed all of the Pull Requests concerning Backend development and deployment. Understood them, asked questions, took notes. |4 hours |Review|
+|9|Reviewed all of the Pull Requests concerning Backend development and deployment. Understood them, asked questions, took notes. Have done it continuously, not at the end of the week. Read the PRs when they are opened, one reviewer may not be enough, also, I need to know which code and why others have written. |4 hours |Review|
 </details>
