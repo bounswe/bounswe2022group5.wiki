@@ -219,6 +219,7 @@ Here is a photo of me 😊
 |13|Opened the [issue #245](https://github.com/bounswe/bounswe2022group5/issues/245). Self-assigned it.|5 minutes|Documentation|
 |14|Made the register API call for signup and connected our signup screen to the backend service. |1 hour|Coding|
 |14|Opened the [pull request #255](https://github.com/bounswe/bounswe2022group5/pull/255). Self-assigned it.| 10 minutes |Pull request|
+|15|Reviewed and merged the [pull request #270](https://github.com/bounswe/bounswe2022group5/pull/270).| 30 minutes |Review|
 
 
 </details>
