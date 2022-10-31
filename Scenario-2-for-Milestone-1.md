@@ -52,36 +52,35 @@
 **1**. Ela opens the app/website:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198898945-3ae82b46-65bc-49ec-a996-ebfb0247d7b6.png" alt="Snow" style="width:100%">
-
-<img width=400 src="https://user-images.githubusercontent.com/74511892/159437368-ddfb3e16-61a9-497b-bd76-76727e7467ec.png" alt="Forest" style="width:100%">
+</br>
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199106786-1e75f375-2aff-44fe-b953-4c99313b6f17.png" alt="Forest" style="width:100%">
 
 
 **2**. Ela logs in to the app/website:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198898994-e2474e4d-2c3b-489b-9d79-d76e22e33066.png" alt="Snow" style="width:100%">
+</br>
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199106972-e24f5796-ce97-48fe-adfb-9cc678efeb9f.png" alt="Forest" style="width:100%">
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199107174-42be5dfd-a95f-4a1b-bdf1-8ed0a54bc12e.png" alt="Forest" style="width:100%">
 
-<img width=400 src="https://user-images.githubusercontent.com/74511892/159437454-988fc1c9-3c02-4386-ba91-a1282f74690d.png" alt="Snow" style="width:100%">
-
-<img width=400 src="https://user-images.githubusercontent.com/74511892/159438801-0dabdc33-92bb-49b2-baf9-cfc6fd6a2796.png" alt="Forest" style="width:100%">
 
 
 **3**. Ela opens the articles page:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198899037-1c74252e-18a6-42d9-b2cb-c289d2c08b18.png" alt="Snow" style="width:100%">
-
-<img width=400 src="https://user-images.githubusercontent.com/61624884/159507662-1b1f16c5-58f5-4f6d-b0e9-2a937abc2de0.png" alt="Forest" style="width:100%">
+</br>
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199107412-bd2665b3-98c1-427d-8029-8fdf142863a9.png" alt="Forest" style="width:100%">
 
 
 **4**. Ela finds the article and upvotes it:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198899039-fa0844fe-f38f-48ab-a209-494fcbd12b4a.png" alt="Snow" style="width:100%">
-
-<img width=400 src="https://user-images.githubusercontent.com/61624884/159501153-05788466-cef4-4017-a942-35aec6eadd37.png" alt="Forest" style="width:100%">
+</br>
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199107533-6cc486c5-c18c-467c-b187-eb4f53551d8a.png" alt="Forest" style="width:100%">
 
 
 **5**. Ela logs out:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198898945-3ae82b46-65bc-49ec-a996-ebfb0247d7b6.png" alt="Snow" style="width:100%">
-
-<img width="400" src="https://user-images.githubusercontent.com/61624884/159506211-3230772a-89ae-4c71-9d37-aa33b3c85ea9.png">
-
+</br>
+<img width=300 src="https://user-images.githubusercontent.com/61624884/199107714-ca7cddff-f93d-4e65-b1c3-2d0ae23e9eb4.png">
