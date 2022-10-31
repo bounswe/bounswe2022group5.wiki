@@ -49,14 +49,14 @@
 ## Mockups
 
 
-**1**. Lucy opens the app/website:  
+**1**. Ela opens the app/website:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198898945-3ae82b46-65bc-49ec-a996-ebfb0247d7b6.png" alt="Snow" style="width:100%">
 
 <img width=400 src="https://user-images.githubusercontent.com/74511892/159437368-ddfb3e16-61a9-497b-bd76-76727e7467ec.png" alt="Forest" style="width:100%">
 
 
-**2**. Lucy logs in to the app/website:  
+**2**. Ela logs in to the app/website:  
 
 <img width=900 src="https://user-images.githubusercontent.com/47902320/198898994-e2474e4d-2c3b-489b-9d79-d76e22e33066.png" alt="Snow" style="width:100%">
 
