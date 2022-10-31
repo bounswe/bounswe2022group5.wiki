@@ -14,6 +14,11 @@ My [LinkedIn](https://www.linkedin.com/in/baver-bengin-be%C5%9Fta%C5%9F-04463a1b
 My E-Mail: bestasbengin@gmail.com
 
 # Weekly Personal Effort
+
+<details>
+
+<summary> Weekly Personal Efforts For CMPE352 </summary>
+
 ## Week 1 (01.03.2022 - 07.03.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -108,3 +113,37 @@ My E-Mail: bestasbengin@gmail.com
 |1|Attended to [Meeting 12.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.1), [Meeting 12.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.2) and [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3)|7.5 Hours|Meeting|
 |2|Assigned as a reviewer to the issues [#105](https://github.com/bounswe/bounswe2022group5/issues/105), [#109](https://github.com/bounswe/bounswe2022group5/issues/109), [#134](https://github.com/bounswe/bounswe2022group5/issues/134), [#140](https://github.com/bounswe/bounswe2022group5/issues/140), and [#156](https://github.com/bounswe/bounswe2022group5/issues/156), reviewed them as best as I could.|2 Hours|Documentation|
 |3|Finished the rate-article branch in practice-app.|14 Hours|Documentation|
+
+</details>
+
+<details>
+<summary> Weekly Personal Efforts For CMPE451 </summary>
+
+## Week 1 (04.10.2022 - 10.10.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 Hours|Meeting|
+|2|Created issue [#175](https://github.com/bounswe/bounswe2022group5/issues/175) for preparing our discord channel for the new semester.|30 Minutes|Communication|
+|3|Took a group photograph and uploaded to necessary places as discussed at [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|15 Minutes|Meeting|
+
+## Week 2 (11.10.2022 - 17.10.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|2 Hours|Meeting|
+|2|Made a wide research about technologies of frontend, backend, and mobile to decide for the upcoming project.|1.5 Hours|Research|
+
+## Week 3 (18.10.2022 - 24.10.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 Hours|Meeting|
+|2|Attended to [Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1). I was assigned with designing login page of mobile development using Flutter.|1 Hour|Meeting|
+|3|I was assigned with mobile development in [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1). Also I was assigned for communication plan for mobile team. Made a temporary communication plan for the week.|15 Minutes|Communication|
+|4|I started learning flutter and how to use it. Made deep researchs about flutter and dart.|2 Hours|Research|
+|5|I started and finished the design of the login page for mobile application.|3 Hours|Coding|
+
+## Week 4 (25.10.2022 - 31.10.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 Hours|Meeting|
+
+</details>
