@@ -146,8 +146,20 @@ My E-Mail: bestasbengin@gmail.com
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended to [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 Hours|Meeting|
-|2|Did a research and thinking about our app name and logo. Suggested it in [#185](https://github.com/bounswe/bounswe2022group5/issues/185)|10 Minutes|Research|
-|3|Finished the design of the login page of mobile section [#225](https://github.com/bounswe/bounswe2022group5/issues/225).|1 Hour|Coding|
-|4|Created a [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) for mobile team  [#227](https://github.com/bounswe/bounswe2022group5/issues/227).|20 Minutes|Communication|
+|2|Attended to [Mobile Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2) where we did connection of the different screens.|3 Hours|Meeting|
+|3|Attended to [Mobile Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-3) where we did API service class for different screens.|2 Hours|Meeting|
+|4|Did a research and thinking about our app name and logo. Suggested it in [issue #185](https://github.com/bounswe/bounswe2022group5/issues/185)|10 Minutes|Research|
+|5|Finished the design of the login page of mobile section [issue #225](https://github.com/bounswe/bounswe2022group5/issues/225).|1 Hour|Coding|
+|6|Created a [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) for mobile team  [issue #227](https://github.com/bounswe/bounswe2022group5/issues/227).|20 Minutes|Communication|
+|7|Completed some missing features of the login page [issue #261](https://github.com/bounswe/bounswe2022group5/issues/261).|1.5 Hours|Coding|
+|8|Created [Mobile Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Code-Conventions) [issue #264](https://github.com/bounswe/bounswe2022group5/issues/264).|30 Minutes|Documentation|
+|9|Did API calls for login page of mobile section [issue #271](https://github.com/bounswe/bounswe2022group5/issues/271).|1.5 Hours|Coding|
+|10|Reviewed issue about changing requirements [issue #217](https://github.com/bounswe/bounswe2022group5/issues/217).|10 Minutes|Review|
+|11|Reviewed issue about branch convention for creating branches for our app [issue #232](https://github.com/bounswe/bounswe2022group5/issues/232).|5 Minutes|Review|
+|12|After our meeting with mobile team, we connected the pages. I merged the [pull request #230](https://github.com/bounswe/bounswe2022group5/pull/230) after reviewing it.|20 Minutes|Pull Request|
+|13|I merged the [pull request #260](https://github.com/bounswe/bounswe2022group5/pull/260) after reviewing it.|30 Minutes|Pull Request|
+|14|I merged the [pull request #269](https://github.com/bounswe/bounswe2022group5/pull/269) after reviewing it.|20 Minutes|Pull Request|
+|15|I merged the [pull request #273](https://github.com/bounswe/bounswe2022group5/pull/273) after reviewing it.|20 Minutes|Pull Request|
+|16|I prepared my individual responsibility at [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|1 Hour|Documentation|
 
 </details>
