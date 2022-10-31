@@ -81,11 +81,11 @@ _Please keep alphabetic order while editing._
         * **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
         * **1.1.1.1.3** Doctors shall provide their full name.
         * **1.1.1.1.4** Members shall provide a public and valid username.
-        * **1.1.1.1.5** Registered users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
-        * **1.1.1.1.6** Registered users shall confirm their password while registering.
-        * **1.1.1.1.7** Registered users shall register their unique e-mail to the system while registering.
-        * **1.1.1.1.8** Registered users shall confirm their e-mail addresses via e-mail authentication while registering.
-        * **1.1.1.1.9** Registered users shall register their date of birth to the system while registering.
+        * **1.1.1.1.5** Guest users shall have a secure password which is longer than 8 characters and contains at least one upper-case, one lower-case, one special character and one number while registering.
+        * **1.1.1.1.6** Guest users shall confirm their password while registering.
+        * **1.1.1.1.7** Guest  users shall register their unique e-mail to the system while registering.
+        * **1.1.1.1.8** Guest users shall confirm their e-mail addresses via e-mail authentication while registering.
+        * **1.1.1.1.9** Guest users shall register their date of birth to the system while registering.
         * **1.1.1.1.10** Doctors shall provide branches that they are specialized while registering.
        
     * ### 1.1.1.2 Sign-in & Sign-out
