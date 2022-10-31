@@ -80,7 +80,7 @@ Since I was not very familiar with mobile development and I wanted to be a part 
 	* Started to create a sign-up page for the mobile application: [#193](https://github.com/bounswe/bounswe2022group5/issues/193)
 	* Added the user type selection to the sign-up screen as discussed in the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1): [#216](https://github.com/bounswe/bounswe2022group5/issues/216)
 	* Added an API service class to the mobile app: [#240](https://github.com/bounswe/bounswe2022group5/issues/240) 
-	* Made the register API call for signup and connected our signup screen to the backend service: [#245](https://github.com/bounswe/bounswe2022group5/issues/240)
+	* Made the register API call for signup and connected our signup screen to the backend service: [#245](https://github.com/bounswe/bounswe2022group5/issues/245)
 * **Management related significant issues:**
 	* Opened an issue to ask members for font suggestions: [#209](https://github.com/bounswe/bounswe2022group5/issues/209)
 	* Edited the README file of the mobile application code to add a description and a guide about how to run the code: [#234](https://github.com/bounswe/bounswe2022group5/issues/234)
