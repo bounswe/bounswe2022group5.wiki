@@ -31,6 +31,7 @@ We may not encounter with hackers for this project. But knowing the HTTP error c
 |401|Unauthorized|Although the HTTP standard specifies "unauthorized", semantically this response means "unauthenticated". That is, the client must authenticate itself to get the requested response.|
 |403|Forbidden|User not having the necessary permissions for a resource or needing an account of some sort, or attempting a prohibited action.|
 |404|Not Found|The requested resource could not be found but may be available in the future. Subsequent requests by the client are permissible.|
+|500|Internal Server Error|the server encountered an unexpected condition that prevented it from fulfilling the request.|
 
 ## 5. Health Checks
 
