@@ -201,6 +201,47 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 </details>
 
 
+<details>
+<summary>Week #2 (11/10/2022 - 17/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1) and [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5).  |120 minutes  |Meeting|
+|2|Revised the [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram), and made changes according to the changes done in [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) after the Customer Meeting with @Keremgunduz7. Further details on [issue #178](https://github.com/bounswe/bounswe2022group5/issues/178). |90 minutes  |Documentation|
+|3|Reviewed the revisions on Scenarios and Mockups as discussed in [issue #182](https://github.com/bounswe/bounswe2022group5/issues/182) and gave negative feedback, forcing the assignee to make some changes. |30 minutes |Review|
+|4|Doing research about the technologies that we planned to use such as React. |60 minutes |Research|
+</details>
+
+
+<details>
+<summary>Week #3 (18/10/2022 - 24/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).  |110 minutes  |Meeting|
+|2|Opened [issue #185](https://github.com/bounswe/bounswe2022group5/issues/185) to gather suggestions for the name and logo of our project. |10 minutes  |Documentation|
+|3|Started to work on basic React projects to learn about it. |180 minutes |Practice|
+|4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). The initial project is created in the meeting and pushed by @burakmert236. I have also contributed to the Figma drawings of the frontend of the website. |120 minutes |Meeting|
+</details>
+
+
+<details>
+<summary>Week #4 (25/10/2022 - 31/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Worked on React.  |200 minutes  |Practice|
+|2|Created the Article card component which is going to be visible on the Homepage of the website. See the relevant [issue #241](https://github.com/bounswe/bounswe2022group5/issues/241).|180 minutes  |Implementation|
+|3|Opened [pull request #243](https://github.com/bounswe/bounswe2022group5/pull/243) for the work of [issue #241](https://github.com/bounswe/bounswe2022group5/issues/241). |20 minutes |Documentation|
+|4|Gathered in a meeting with @mehmetemreakbulut and @palahb to create [Scenario 1 for Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-1).  |60 minutes |Documentation|
+|5|Gave feedback on the logo and name suggestions on [issue #185].  |5 minutes |Documentation|
+|6|Reviewed issues and their pull requests. [#265](https://github.com/bounswe/bounswe2022group5/issues/265) and [#267](https://github.com/bounswe/bounswe2022group5/pull/267), [#258](https://github.com/bounswe/bounswe2022group5/issues/258) and [#259](https://github.com/bounswe/bounswe2022group5/pull/259), [#250](https://github.com/bounswe/bounswe2022group5/issues/250) and [#257](https://github.com/bounswe/bounswe2022group5/pull/257), [#223](https://github.com/bounswe/bounswe2022group5/issues/223) and [#254](https://github.com/bounswe/bounswe2022group5/pull/254).  |60 minutes |Review|
+|7|Updated weekly efforts.  |50 minutes |Documentation|
+|8|Documented my individual contributions for the Milestone 1 deliverables.  |50 minutes |Documentation|
+</details>
+
+
+
 </details>
 
 
