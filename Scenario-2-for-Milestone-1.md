@@ -42,7 +42,7 @@
 
 - **1.1.1.2.1** Members shall be able to sign-in to the system using their username or e-mail and their password.  
 - **1.1.1.2.1** Registered users shall be able to sign-out.  
-- **1.1.2.1.5** Users shall be able to read posts.  
+- **1.1.2.3.5** Users shall be able to read articles.
 - **1.1.2.3.7** Registered users shall be able to upvote or downvote an article.  
 
 
