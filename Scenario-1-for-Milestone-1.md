@@ -62,14 +62,14 @@
 
 **1**. Lucy opens the app or website: 
 
-<img width=900 src="https://user-images.githubusercontent.com/74511892/198895659-71e8049f-c3f3-4b87-bf9b-d6729cee572e.png" alt="Snow" style="width:100%">
+<img width=900 src="https://user-images.githubusercontent.com/74511892/199103583-d49b7b41-649c-4198-bda7-efde77db57d9.png" alt="Snow" style="width:100%">
 <br />
 <img width=300 src="https://user-images.githubusercontent.com/61624884/199057055-07244840-dcb1-4e33-9972-e8de378407b7.png" alt="Forest" style="width:100%">
 
 
 **2**. Lucy checks out the posts and articles.:
 
-<img width=900 src="https://user-images.githubusercontent.com/74511892/198895703-08950d2a-5136-4858-b8d0-cf86e5e053e5.png" alt="Snow" style="width:100%">
+<img width=900 src="https://user-images.githubusercontent.com/74511892/199103716-43ada219-a03e-4b2a-8943-e748ee7435e2.png" alt="Snow" style="width:100%">
 <br />
 <img width=300 src="https://user-images.githubusercontent.com/61624884/199057280-804b502a-5727-407e-b7f7-bca59a2ba4e8.png" alt="Snow" style="width:100%">
 <img width=300 src="https://user-images.githubusercontent.com/61624884/199057405-66f4732d-89ee-421c-9629-7ae03250fba5.png" alt="Forest" style="width:100%">
@@ -77,7 +77,7 @@
 
 **3**. Lucy decides to join the website and goes to the signup page.:
 
-<img width=900 src="" alt="Snow" style="width:100%">
+<img width=900 src="https://user-images.githubusercontent.com/74511892/199104740-d8babb7d-1722-43a0-92e9-746a5ec9dff8.png" alt="Snow" style="width:100%">
 <br />
 <img width=300 src="https://user-images.githubusercontent.com/61624884/199058091-ab90e6ed-2ad3-4b61-a2a3-141c526e6717.png" alt="Forest" style="width:100%">
 <img width=300 src="https://user-images.githubusercontent.com/61624884/199058192-ac0cdd8f-dda0-48f9-9861-b6fc4aff82c8.png" alt="Forest" style="width:100%">
