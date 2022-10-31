@@ -26,6 +26,7 @@
 ## Goals
 * Lucy aims to see the posts on the website.
 * Lucy aims to read articles on the website.
+* Lucy aims to upvote some articles that she liked.
 
 
 ## Actions
