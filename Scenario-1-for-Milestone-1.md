@@ -39,7 +39,7 @@
 
 
 ## Acceptance Criteria
-- **1.1.1.1.1** Registered users shall select their user types (Doctor-Member) while registering.
+- **1.1.1.1.1** Guest Users shall select their user types (Doctor-Member) while registering.
 - **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
 - **1.1.1.1.4** Doctors shall provide their real names.
 - **1.1.1.1.6** Registered users shall confirm their password while registering.
