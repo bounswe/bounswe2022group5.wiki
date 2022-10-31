@@ -48,7 +48,7 @@ I'm Ozan. I am a senior student in computer science department at Boğaziçi Uni
 |1|React practise.  |240 minutes  |Practice|
 |2|Posts and forum part of the homescreen is coded according to the sketches at the figma page: https://www.figma.com/file/c9akZ5H2c2KvrycxlgH8wu/CMPE352?node-id=0%3A1. Task is [issue #223]. |200 minutes  |Implementation|
 |3|Pull request is: https://github.com/bounswe/bounswe2022group5/pull/254 opened for the above task |15 minutes |Documentation|
-|4|Issues are rewieved and some branches are merged. [#257](https://github.com/bounswe/bounswe2022group5/pull/257), [#241](https://github.com/bounswe/bounswe2022group5/pull/241),[#258](https://github.com/bounswe/bounswe2022group5/issues/258),[#249](https://github.com/bounswe/bounswe2022group5/pull/249),[#243](https://github.com/bounswe/bounswe2022group5/pull/243), [#256](https://github.com/bounswe/bounswe2022group5/pull/256).|75 minutes |Review|
+|4|Issues are rewieved and some branches are merged. [#257](https://github.com/bounswe/bounswe2022group5/pull/257),[#241](https://github.com/bounswe/bounswe2022group5/pull/241),[#258](https://github.com/bounswe/bounswe2022group5/issues/258),[#249](https://github.com/bounswe/bounswe2022group5/pull/249),[#243](https://github.com/bounswe/bounswe2022group5/pull/243), [#256](https://github.com/bounswe/bounswe2022group5/pull/256).|75 minutes |Review|
 |5|Weekly efforts are written.  |50 minutes |Documentation|
 |6|Individual contributions for Milestone 1 are added to deliverables.   |60 minutes |Documentation|
 
