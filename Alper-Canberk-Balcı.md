@@ -1,4 +1,6 @@
 # Who am I?
+<img width="300" alt="PhotoCanberk" src="https://user-images.githubusercontent.com/47902320/199004635-dd2f1523-4580-457d-b5d7-f92b003846d3.png">
+
 I'm Canberk. This is my Senior year in Computer Engineering at Boğaziçi University. Studying Data Science/ML, Sustainable Development/World. Working part time as Data Analyst.  
 Interested in: AI/ML, Economics, Finance, History, Geography.  
 Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
