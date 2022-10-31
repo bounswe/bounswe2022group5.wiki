@@ -24,17 +24,21 @@
 * She is not registered.
 
 ## Goals
-* Lucy aims to see the posts on the website.
+* Lucy aims to see the posts about disorders she is interested in on the website.
 * Lucy aims to read articles on the website.
-* Lucy aims to upvote some articles that she liked.
 
 
 ## Actions
 **1.** Lucy opens the app or website.  
-**2.** Lucy checks out the posts and articles. 
+
+**2.** Lucy checks out the posts and articles.
+
 **3.** Lucy decides to join the website and goes to the signup page.
+
 **4.** Lucy signs up for the website with her email and password.  
+
 **5.** Lucy logs in to the website.  
+
 **6.** Lucy reviews her profile and logs out.  
 
 
@@ -42,12 +46,12 @@
 - **1.1.1.1.1** Guest Users shall select their user types (Doctor-Member) while registering.
 - **1.1.1.1.2** Doctors shall prove that he/she is a doctor by providing a document while registering.
 - **1.1.1.1.4** Doctors shall provide their real names.
-- **1.1.1.1.6** Registered users shall confirm their password while registering.
-- **1.1.1.1.7** Registered users shall register their unique e-mail to the system while registering.
-- **1.1.1.1.8** Registered users shall confirm their e-mail addresses via e-mail authentication while registering.
-- **1.1.1.1.9** Registered users shall register their date of birth to the system while registering.
+- **1.1.1.1.6** Guest users shall confirm their password while registering.
+- **1.1.1.1.7** Guest  users shall register their unique e-mail to the system while registering.
+- **1.1.1.1.9** Guest users shall register their date of birth to the system while registering.
 - **1.1.1.1.10** Doctors shall provide branches that they are specialized while registering.
 - **1.1.1.2.2** Doctors shall be able to sign-in to the system using e-mail and their password.
+- **1.1.1.2.4** Registered users shall be able to sign-out.
 
 
 
