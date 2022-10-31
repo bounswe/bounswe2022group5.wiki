@@ -12,7 +12,7 @@
 ## 2. Variable Naming Convention
 
 - We use snake_case in function and variable names.
-- We use CamelCase in class names.
+- We use PascalCase in class names.
 
 ## 3. Separations of Concerns
 
