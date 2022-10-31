@@ -70,17 +70,17 @@
 |8|Implementing Upper Layout(Top Bar)(Frontend) |Sinan Kerem Gündüz|29/10/2022 23:00|Burak Mert|30/10/2022 12:00|
 |9|Implementing Article Cards to be displayed on Homepage (Frontend). |Yavuz Samet Topcuoglu|29/10/2022 23:00|Sinan Kerem Gündüz|30/10/2022 12:00|
 |10|Implementing Forum (Posts) Cards to be displayed on Homepage (Frontend). |Ozan Kılıç|29/10/2022 23:00|Burak Mert|30/10/2022 12:00|
-|11|Dockerization and Deployment of frontend.(Frontend) |Burak Mert|29/10/2022 23:00||30/10/2022 12:00|
+|11|Dockerization and Deployment of frontend.(Frontend) |Burak Mert|29/10/2022 23:00|Yavuz Samet Topcuoglu|30/10/2022 12:00|
 |12|Documenting Frontend code conventions|Ozan Kılıç|29/10/2022 23:00|Team Frontend|30/10/2022 12:00|
 |13|Integration mobile pages and building app with initial pages(Mobile) |Halil Burak Pala|28/10/2022 23:00|Kardelen Demiral|29/10/2022 12:00|
 |14|Aligning design with frontend team(Mobile) |Halil Burak Pala|29/10/2022 23:00|Kardelen Demiral|30/10/2022 12:00|
 |15|Adding user type selection for Signup(Mobile) |Kardelen Demiral|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
-|16|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00||29/10/2022 12:00|
+|16|Adding static avatars for users(Mobile) |Engin Oğuzhan Şenol|28/10/2022 23:00|Halil Burak Pala|29/10/2022 12:00|
 |17|Documenting Mobile code conventions|Baver Bengin Beştaş |29/10/2022 23:00|Engin Oğuzhan Şenol |30/10/2022 12:00|
 |18|Changing requirements w.r.t discussion above |Engin Oğuzhan Şenol|26/10/2022 23:00|Baver Bengin Beştaş|27/10/2022 12:00|
 |19|Creating Scenario 1|Mehmet Emre Akbulut, Yavuz Samet Topcuoglu, Halil Burak Pala|30/10/2022 23:00|Engin Oğuzhan Şenol |31/10/2022 12:00|
 |20|Creating Scenario 2|Alper Canberk Balcı, Front, Engin Oğuzhan Şenol|30/10/2022 23:00|Oğuzhan Demirel|31/10/2022 12:00|
-|21|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00||31/10/2022 12:00|
+|21|Preparing project plan for deliverables of Milestone 1|Alper Canberk Balcı|30/10/2022 23:00|Mehmet Emre Akbulut|31/10/2022 12:00|
 |22|Documenting Individual Contribution Reports|Everyone|31/10/2022 12:00|Alphabetically next person|31/10/2022 23:00|
 |23|Creating a pre-release|Mehmet Emre Akbulut    |31/10/2022 23:00|Alper Canberk Balcı|31/10/2022 12:00|
 |24|Preparation for Demo| Everyone    |31/10/2022 23:00|  |01/11/2022 12:00|
