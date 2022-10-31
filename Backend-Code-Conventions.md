@@ -38,3 +38,6 @@ We may not encounter with hackers for this project. But knowing the HTTP error c
 - Health checks help with monitoring the uptime of your service so that you can resolve issues quickly and mitigate the impact before it prolongs.
 - We should have health checks and maybe later logging.
 
+## 6. Relevant Links
+- [Django Coding Style Documentation](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
+- [Best Practice Examples about Django Code Conventions](https://gist.github.com/TechRancher/6440451a05797d8e1c61642347ca6b69)
