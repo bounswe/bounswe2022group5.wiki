@@ -168,7 +168,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
 |2|Took the notes in [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1), uploaded it to necessary locations in Wiki. (It is not finished)|1 hour|Documentation|
 |3|Commented under the [Issue #177](https://github.com/bounswe/bounswe2022group5/issues/177) about pushing the deadline. |10 minutes |Documentation|
-|4|*Not Updated* the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). (will do it after meeting) |2 hours? |Documentation|
+|4|Will update the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). Just opened the issues. |10 minutes |Documentation|
 |5|Reviewed the [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) meeting notes, corrected typos. It needs further review. |20 minutes |Documentation|
 |6|Attended the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1).|2 hours|Meeting|
 |7|Reviewed, edited and contributed to the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1) meeting notes. |30 minutes |Documentation|
@@ -199,4 +199,5 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |7|Changed and added some requirements to the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) upon reviewing it. |10 minutes |Documentation|
 |8|Created and filled the [Scenario 2 for Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) page, added it to the Sidebar. Task of Meeting 16.1 and it is in the [Issue #266](https://github.com/bounswe/bounswe2022group5/issues/266). |2 hours |Documentation|
 |9|Reviewed all of the Pull Requests concerning Backend development and deployment. Understood them, asked questions, took notes. Have done it continuously, not at the end of the week. Read the PRs when they are opened, one reviewer may not be enough, also, I need to know which code and why others have written. |4 hours |Review|
+|10|Updated the [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) according to the role distribution in [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1). |5 hours |Documentation|
 </details>
