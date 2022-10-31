@@ -4,6 +4,7 @@
 ### ✅ [Pull Request Template](https://github.com/bounswe/bounswe2022group5/wiki/Pull-Request-Template)
 ### 🔀 [Branch Convention](https://github.com/bounswe/bounswe2022group5/wiki/Branch-Convention)
 ### 📝 [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Code-Conventions)
+### 📝 [Frontend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Code-Conventions)
 ### 📝 [Mobile Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Code-Conventions)
 
 ### 👤 Team Members
