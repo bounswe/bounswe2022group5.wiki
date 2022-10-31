@@ -6,6 +6,7 @@ Hello there! I am Baver Bengin Beştaş. Currently I am a junior Computer Engine
 * SQL
 * Python
 * Ruby
+* Flutter
 # How to Contact Me
 My [Github](https://github.com/bbenginbestas)
 
@@ -139,11 +140,14 @@ My E-Mail: bestasbengin@gmail.com
 |2|Attended to [Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1). I was assigned with designing login page of mobile development using Flutter.|1 Hour|Meeting|
 |3|I was assigned with mobile development in [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1). Also I was assigned for communication plan for mobile team. Made a temporary communication plan for the week.|15 Minutes|Communication|
 |4|I started learning flutter and how to use it. Made deep researchs about flutter and dart.|2 Hours|Research|
-|5|I started and finished the design of the login page for mobile application.|3 Hours|Coding|
+|5|I started and finished the design of the login page for mobile application.|4 Hours|Coding|
 
 ## Week 4 (25.10.2022 - 31.10.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended to [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 Hours|Meeting|
+|2|Did a research and thinking about our app name and logo. Suggested it in [#185](https://github.com/bounswe/bounswe2022group5/issues/185)|10 Minutes|Research|
+|3|Finished the design of the login page of mobile section [#225](https://github.com/bounswe/bounswe2022group5/issues/225).|1 Hour|Coding|
+|4|Created a [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) for mobile team  [#227](https://github.com/bounswe/bounswe2022group5/issues/227).|20 Minutes|Communication|
 
 </details>
