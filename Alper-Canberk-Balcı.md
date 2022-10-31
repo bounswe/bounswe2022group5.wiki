@@ -172,7 +172,8 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5|Reviewed the [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5) meeting notes, corrected typos. It needs further review. |20 minutes |Documentation|
 |6|Attended the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1).|2 hours|Meeting|
 |7|Reviewed, edited and contributed to the [Backend Meeting 1.1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1) meeting notes. |30 minutes |Documentation|
-|8|Attended the [Backend Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2).|2 hours|Meeting|
+|8.1|Attended the [Backend Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2).|2 hours|Meeting|
+|8.2|In the meeting helped design of the Database Schema. |2 hours|Design|
 |9|Reviewed and contributed to the [Backend Meeting 1.2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2) meeting notes. |30 minutes |Documentation|
 |10|Added some new labels for issues, and edited some of the labels. Can be seen as a comment under the [Issue #186](https://github.com/bounswe/bounswe2022group5/issues/186) |30 minutes |Documentation|
 |11|Connected the DB to the Django app. [Issue #197](https://github.com/bounswe/bounswe2022group5/issues/197) |20 minutes |Coding|
