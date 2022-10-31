@@ -41,3 +41,10 @@ We may not encounter with hackers for this project. But knowing the HTTP error c
 ## 6. Relevant Links
 - [Django Coding Style Documentation](https://docs.djangoproject.com/en/dev/internals/contributing/writing-code/coding-style/)
 - [Best Practice Examples about Django Code Conventions](https://gist.github.com/TechRancher/6440451a05797d8e1c61642347ca6b69)
+
+## 7. Commenting Conventions
+
+- Comments should be written in a new line under the code line we comment on.
+- Comments should start with a blank space " " as we write Python code, it is usual.
+- Comments should start with capital letters.
+- Comments should end with a ".".
