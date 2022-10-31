@@ -7,16 +7,16 @@
 
 * **Name**: Lucy Pepper
 * **Age**: 55
-* **Job**: Doctor / Neurologist, 
+* **Job**: Doctor / Ophthalmologist, 
     - Works in Sisli Etfal Hospital, 
     - Graduated from Cerrahpasa Faculty of Medicine
 * **Research Fields**:
-    * Epilepsy
-    * Neuro-oncology
-    * Neuromuscular diseases
+    * Vision and Eye Movements
+    * Age-Related Macular Degeneration
+    * Vision Impairment and Low Vision
 * **Lucy's Story**:
-    * Lucy observes an increase in some mental illnesses among her patients.
-    * Lucy wants to help and inform people about these illnesses.
+    * Lucy observes an increase in disorders related to the eye among her patients after corona period.
+    * Lucy wants to help and inform people about these disorders.
     * Lucy has searched the websites and apps that she can help people.
 
 ## Preconditions
