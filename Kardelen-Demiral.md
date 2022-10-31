@@ -221,7 +221,7 @@ Here is a photo of me 😊
 |14|Opened the [pull request #255](https://github.com/bounswe/bounswe2022group5/pull/255). Self-assigned it.| 10 minutes |Pull request|
 |15|Reviewed and merged the [pull request #270](https://github.com/bounswe/bounswe2022group5/pull/270).| 30 minutes |Review|
 |16|Opened the [issue #277](https://github.com/bounswe/bounswe2022group5/issues/277). Self-assigned it.|5 minutes|Documentation|
-|17|Fixed the bug mentioned in the [issue #277](https://github.com/bounswe/bounswe2022group5/issues/277). | 30minutes|Documentation|
+|17|Fixed the bug mentioned in the [issue #277](https://github.com/bounswe/bounswe2022group5/issues/277). | 30 minutes|Coding, Bugfix|
 |18|Opened the [pull request #278](https://github.com/bounswe/bounswe2022group5/pull/278). Self-assigned it.| 10 minutes |Pull request|
 
 </details>
