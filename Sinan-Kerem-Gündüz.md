@@ -215,3 +215,14 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |5|Reviewed the [issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) which is related with creating the issue template  |15 minutes |Review|
 
 </details>
+
+<details>
+<summary> Week #2 (11/10/2022 - 17/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented to the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1) together with [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5)|120 minutes |Meeting|
+|2|As stated in the [issue #178](https://github.com/bounswe/bounswe2022group5/issues/178), reviewed and made the necessary changes together with [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) to the [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)|90 minutes |Review & Documentation |
+|3|Reviewed the [issue #182](https://github.com/bounswe/bounswe2022group5/issues/182) and the related scenarios and mockups stated in the issue.|25 minutes|Review|
+|4|Made some research about the technologies that we can use while implementing the project. I especially focused on the frontend technologies|60 minutes |Research|
+</details>
