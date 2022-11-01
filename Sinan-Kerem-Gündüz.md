@@ -31,6 +31,9 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 # Weekly Personal Efforts
 
 <details>
+<summary><h2>Cmpe 352</h2></summary>
+
+<details>
 <summary> Week #1 (01/03/2022 - 07/03/2022): </summary>
 
 |#|Task|Duration|Type of Work|
@@ -140,7 +143,6 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |1|Read the assignment about the practice-app and researched some external API's that can be used in the app. |60 minutes|Research|
 |2|Updated my personal wiki page and filled the weekly efforts table for the eighth week. |5 minutes |Documentation |
 
-</details>
 
 </details>
 
@@ -194,4 +196,22 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |6|Reviewed issues and pull requests: [#135](https://github.com/bounswe/bounswe2022group5/issues/135), [#137](https://github.com/bounswe/bounswe2022group5/issues/137), [#138](https://github.com/bounswe/bounswe2022group5/pull/138) |30 minutes|Review|
 |7|[Attended Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). We have finalized our milestone report, and together we have uploaded to the Moodle page. |60 minutes|Meeting, Documentation|
 |8|Updated my personal wiki page and filled the weekly efforts table for the twelfth week. |30 minutes |Documentation |
+</details>
+
+</details>
+
+<details>
+<summary><h2>Cmpe 451</h2></summary>
+
+<details>
+<summary> Week #1 (04/10/2022 - 10/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented to the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1)|100 minutes |Meeting|
+|2|Updated the [Communication plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page) page for the rest of the semester, related issue is [#174](https://github.com/bounswe/bounswe2022group5/issues/174)|20 minutes |Documentation |
+|3|Created the place for this semesters weekly notes in my personal wiki page, and slightly updated it. |25 minutes|Documentation|
+|4|I have reviewed the [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements) in order to remember them and correct if there are any mistakes|45 minutes |Review|
+|5|Reviewed the [issue #169](https://github.com/bounswe/bounswe2022group5/issues/169) which is related with creating the issue template  |15 minutes |Review|
+
 </details>
