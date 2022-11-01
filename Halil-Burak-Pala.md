@@ -16,6 +16,38 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
+## Week 5 (01/11/2022 - 07/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Presented our app in the Milestone 1 presentation with my teammate [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut).|30 minutes|Presentation|
+|2|Attended the presentations of other teams. Wrote some reviews for them.|1 hour|Meeting|
+
+## Week 4 (25/10/2022 - 31/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1).|2 hours|Meeting|
+|2|Attended [Mobile Team Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2) in which we implemented connection of mobile pages.|3 hours|Meeting, Coding|
+|3|Attended [Mobile Team Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-3) in which we implemented API service functions for mobile and led our team.|2 hours 15 mins|Meeting, Coding|
+|4|Created an issue and opened a PR for connection of mobile pages which we implemented in [Mobile Team Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2). Documented the changes. Relevant issue: [#229](https://github.com/bounswe/bounswe2022group5/issues/229), Relevant PR: [#230](https://github.com/bounswe/bounswe2022group5/pull/230)|1 hour|Documentation|
+|5| Updated the mobile home page to use API services. Relevant issue: [#260](https://github.com/bounswe/bounswe2022group5/issues/260), Relevant PR: [#269](https://github.com/bounswe/bounswe2022group5/pull/269)|4 hours|Coding|
+|6| Updated the drawer head in the mobile Home page.  Relevant issue: [#279](https://github.com/bounswe/bounswe2022group5/issues/279), Relevant PR: [#280](https://github.com/bounswe/bounswe2022group5/pull/280)|30 minutes|Coding|
+|7| Fixed some minor bugs in our mobile app.  Relevant issue: [#281](https://github.com/bounswe/bounswe2022group5/issues/281), Relevant PR: [#282](https://github.com/bounswe/bounswe2022group5/pull/282)|30 minutes|Coding|
+|8| Contributed to the creation of [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-1) by adding mobile screens.  Relevant issue: [#268](https://github.com/bounswe/bounswe2022group5/issues/268)|30 minutes|Documentation|
+|9| Contributed to the creation of [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) by adding mobile screens.  Relevant issue: [#266](https://github.com/bounswe/bounswe2022group5/issues/266)|30 minutes|Documentation|
+|10| Reviewed the initial mobile profile page. Relevant issue: [#207](https://github.com/bounswe/bounswe2022group5/issues/207), Relevant PR: [#228](https://github.com/bounswe/bounswe2022group5/pull/228)|15 minutes|Code Review|
+|11| Added my comments about aligning mobile and frontend implementation. Relevant issue: [#214](https://github.com/bounswe/bounswe2022group5/issues/214)|15 minutes|Review|
+|12| Reviewed the feature of selecting branch info for doctors. Relevant issue: [#216](https://github.com/bounswe/bounswe2022group5/issues/216), Relevant PR: [#215](https://github.com/bounswe/bounswe2022group5/pull/215)|15 minutes|Code Review|
+|13| Reviewed mobile communication plan. Relevant issue: [#227](https://github.com/bounswe/bounswe2022group5/issues/227)|5 minutes|Review|
+|14| Reviewed the API service methods we implemented. Relevant issue: [#240](https://github.com/bounswe/bounswe2022group5/issues/240), Relevant PR: [#244](https://github.com/bounswe/bounswe2022group5/pull/244)|15 minutes|Code Review|
+|15| Reviewed handling API calls for the signup page. Relevant issue: [#271](https://github.com/bounswe/bounswe2022group5/issues/271), Relevant PR: [#272](https://github.com/bounswe/bounswe2022group5/pull/272)|10 minutes|Code Review|
+|16| Reviewed an update of the profile page. Relevant issue: [#275](https://github.com/bounswe/bounswe2022group5/issues/275), Relevant PR: [#276](https://github.com/bounswe/bounswe2022group5/pull/276)|10 minutes|Code Review|
+|17| Added my individual report to [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)|1 hour|Documentation|
+|18| Prepared for the Milestone 1 presentation.|30 minutes|Presentation Preperation|
+
+
+
 ## Week 3 (18/10/2022 - 24/10/2022)
 
 |#|Task|Duration|Type of Work|
