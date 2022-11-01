@@ -238,5 +238,21 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). Thanks to [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert), it was very clear and fast introduction and initialization of the structure. Afterwards, we have made some designs on the figma that we can use while implementing the code. |120 Minutes|Meeting|
 </details>
 
+<details>
+<summary> Week #4 (25/10/2022 - 31/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1)|110 minutes |Meeting|
+|2|Continued Working on react, html and css and some designs|120 minutes|Research|
+|3|As Stated in [issue #235](https://github.com/bounswe/bounswe2022group5/issues/235), I have implemented the navigation bar as a component in react.|200 minutes |Implementation|
+|4|Opened PR [#256](https://github.com/bounswe/bounswe2022group5/pull/256) related with the issue [#235](https://github.com/bounswe/bounswe2022group5/issues/235) which is the implementation of the navigation bar|20 Minutes|Documentation|
+|5|As Stated in issue [#250](https://github.com/bounswe/bounswe2022group5/issues/250), I have implemented the homepage layout that we will use as a landing page in the website. And inserted Posts and Articles component that my teammates created in it. |210 minutes |Implementation |
+|6|Opened PR [#257](https://github.com/bounswe/bounswe2022group5/pull/257) related with issue [#250](https://github.com/bounswe/bounswe2022group5/issues/250) |20 minutes| Documentation |
+|7|Opened a quick PR [#259](https://github.com/bounswe/bounswe2022group5/pull/259) related with issue [#258](https://github.com/bounswe/bounswe2022group5/issues/258), it was about some alignments in the homepage. |10 minutes| Documentation |
+|8|Implemented and opened PR [#267](https://github.com/bounswe/bounswe2022group5/pull/267) to hide Create Post Button whenever user not logged in. Related issue was [#265](https://github.com/bounswe/bounswe2022group5/issues/265). |45 minutes|Implementation & Documentation |
+|9|Reviewed issue [#202](https://github.com/bounswe/bounswe2022group5/issues/202) about the login and signup pages. |20 minutes |Review |
+|10|Created [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) for the demo of the website together with [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balcı) and [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol) in a meeting as issue [#266](https://github.com/bounswe/bounswe2022group5/issues/266) states. |75 minutes |Meeting & Documentation | 
+</details>
 
 </details>
