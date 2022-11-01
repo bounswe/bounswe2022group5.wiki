@@ -226,3 +226,17 @@ Currently I am a student assistant for the [Cmpe230 - System Programming](https:
 |3|Reviewed the [issue #182](https://github.com/bounswe/bounswe2022group5/issues/182) and the related scenarios and mockups stated in the issue.|25 minutes|Review|
 |4|Made some research about the technologies that we can use while implementing the project. I especially focused on the frontend technologies|60 minutes |Research|
 </details>
+
+<details>
+<summary> Week #3 (18/10/2022 - 24/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented to the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1)|110 minutes |Meeting|
+|2|Reviewed the [issue #185](https://github.com/bounswe/bounswe2022group5/issues/185).|20 minutes|Review|
+|3|Started learning React and Design principles made in react.|150 minutes |Research|
+|4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). Thanks to [Burak Mert](https://github.com/bounswe/bounswe2022group5/wiki/Burak-Mert), it was very clear and fast introduction and initialization of the structure. Afterwards, we have made some designs on the figma that we can use while implementing the code. |120 Minutes|Meeting|
+</details>
+
+
+</details>
