@@ -226,6 +226,11 @@ Here is a photo of me 😊
 |19|Prepared my individual Milestone 1 report. See: [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)| 40 minutes |Documentation|
 |20|Reviewed the [issue #177](https://github.com/bounswe/bounswe2022group5/issues/177).| 10 minutes |Review|
 
+### Week 5 (1/11/2022 - 7/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Reviewed the [issue #283](https://github.com/bounswe/bounswe2022group5/issues/283).|10 minutes|Review|
 
 </details>
 
