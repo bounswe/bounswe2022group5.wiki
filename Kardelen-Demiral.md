@@ -225,12 +225,15 @@ Here is a photo of me 😊
 |18|Opened the [pull request #278](https://github.com/bounswe/bounswe2022group5/pull/278). Self-assigned it.| 10 minutes |Pull request|
 |19|Prepared my individual Milestone 1 report. See: [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)| 40 minutes |Documentation|
 |20|Reviewed the [issue #177](https://github.com/bounswe/bounswe2022group5/issues/177).| 10 minutes |Review|
+|21|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|20 minutes |Documentation|
 
 ### Week 5 (1/11/2022 - 7/11/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Reviewed the [issue #283](https://github.com/bounswe/bounswe2022group5/issues/283).|10 minutes|Review|
+|2|Prepared the [List & Status of Deliverables table](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#2-list-and-status-of-deliverables) for [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)|10 minutes|Documentation|
+|3|Wrote the [Evaluation of Tools and Processes for Mobile](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#mobile) in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)|20 minutes|Documentation|
 
 </details>
 
