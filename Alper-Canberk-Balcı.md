@@ -203,7 +203,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |11|Created and filled the [README.md](https://github.com/bounswe/bounswe2022group5/blob/master/app/backend/README.md) page for backend. [Issue #237](https://github.com/bounswe/bounswe2022group5/issues/237). |1 hour |Documentation|
 |12| Added [Project Plan](https://github.com/bounswe/bounswe2022group5/wiki/Project-Plan) and [RAM](https://github.com/bounswe/bounswe2022group5/wiki/RAM) into the Milestone 1 report. Also, sorted members according to their surnames alpahabetically. |10 minutes|Documentation|
 |13| Added my [individual report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#member-alper-canberk-balc%C4%B1---group-5) for Milestone 1. |1.5 hours|Documentation|
-</details>
+
 
 ### Week 5 (01/11/2022 - 07/11/2022)
 
@@ -212,3 +212,5 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the Milestone 1 presentations of the other teams, gave feed back to 3 groups.|1.5 hours|Presentation, Milestone, Review|
 |2|Attended our own Milestone 1 presentation, took [presentation notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-1-Presentation-Notes). [Issue #283](https://github.com/bounswe/bounswe2022group5/issues/283). Helped the presentation by answering questions from customers and students.|30 minutes|Presentation, Milestone, Documentation|
 |3|Wrote Milestone 1 Group Review [Part 6](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#6-overall-description-of-responsibilities-that-are-assigned-to-each-member) and [Part 7](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#7-a-summary-of-work-performed-by-each-team-member). Took a lot of effort. Also, sorted the individual reports again. |4 hours |Milestonoe, Documentation|
+
+</details>
