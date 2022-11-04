@@ -232,8 +232,9 @@ Here is a photo of me 😊
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Reviewed the [issue #283](https://github.com/bounswe/bounswe2022group5/issues/283).|10 minutes|Review|
-|2|Prepared the [List & Status of Deliverables table](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#2-list-and-status-of-deliverables) for [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)|10 minutes|Documentation|
-|3|Wrote the [Evaluation of Tools and Processes for Mobile](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#mobile) section in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md)|20 minutes|Documentation|
+|2|Prepared the [List & Status of Deliverables table](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#2-list-and-status-of-deliverables) for [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|10 minutes|Documentation|
+|3|Wrote the [Evaluation of Tools and Processes for Mobile](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#mobile) section in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|20 minutes|Documentation|
+|4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|10 minutes |Documentation|
 
 </details>
 
