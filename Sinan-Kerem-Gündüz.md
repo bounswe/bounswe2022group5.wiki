@@ -7,7 +7,6 @@
 
 
 Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in Bogazici University. Interested in machine learning and web development. Besides these, I like watching movies and seeing theaters, playing football, and solving puzzles.
-Currently I am a student assistant for the [Cmpe230 - System Programming](https://www.cmpe.boun.edu.tr/tr/courses/cmpe230) course.
 
 # Area of Interests
 - Backend Development.
