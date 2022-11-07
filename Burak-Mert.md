@@ -162,4 +162,15 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 5 | Participating [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). | 2 hours | Communication |
 
 
+## Week4 (25/10/2022 - 31/10/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1). | 2 hours | Communication |
+| 2 | Further implementation for signup page. Implementing a flipping card to switching between doctors' form and members' form | 4.5 hours | Implementation |
+| 3 | Implementing API connection between backend and frontend. | 2 hours | Implementation |
+| 4 | Making research about AWS EC2 instances and deploying a docker container in it. | 3 hours | Research |
+| 5 | Creating a Dockerfile for deploying frontend project. | 2 hours | Implementation |
+
+
 </details>
