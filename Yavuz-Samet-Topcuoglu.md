@@ -221,7 +221,7 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |1|Attented [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).  |110 minutes  |Meeting|
 |2|Opened [issue #185](https://github.com/bounswe/bounswe2022group5/issues/185) to gather suggestions for the name and logo of our project. |10 minutes  |Documentation|
 |3|Started to work on basic React projects to learn about it. |180 minutes |Practice|
-|4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1). The initial project is created in the meeting and pushed by @burakmert236. I have also contributed to the Figma drawings of the frontend of the website. |120 minutes |Meeting|
+|4|Attended [Frontend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-1) and took notes. The initial project is created in the meeting and pushed by @burakmert236. I have also contributed to the Figma drawings of the frontend of the website. |120 minutes |Meeting|
 </details>
 
 
