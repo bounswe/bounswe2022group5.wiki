@@ -247,7 +247,7 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the Milestone 1 Presentation meeting in the lab, and gave feedback to three groups.|180 minutes|Meeting|
-|2|Wrote the [Evaluation of Tools and Processes for Frontend](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#Frontend) section in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|20 minutes|Documentation|
+|2|Wrote the [Evaluation of Tools and Processes for Frontend](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#Frontend) section in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md). See [issue #286](https://github.com/bounswe/bounswe2022group5/issues/286). |20 minutes|Documentation|
 |3|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu).|10 minutes |Documentation|
 
 </details>
