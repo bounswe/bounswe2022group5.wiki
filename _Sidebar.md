@@ -90,6 +90,7 @@
 - [Mobile Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-1)
 - [Mobile Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-2)
 - [Mobile Meeting 3](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-3)
+- [Mobile Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-4)
 
 </details>
 
