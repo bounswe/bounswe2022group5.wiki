@@ -1,4 +1,4 @@
-# Meeting 16.1
+# Meeting 17.1
 
 ## Meeting Information 
 
@@ -53,7 +53,7 @@
 - Trivial frontend and mobile changes
 
 ## Additional Notes
-
+This meeting has been done in 18th week. Coventionally, we need to update it to be 18.1.
 
 ## Action Items (to be edited)
 
