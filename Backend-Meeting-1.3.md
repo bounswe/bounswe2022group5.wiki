@@ -27,6 +27,7 @@
     <summary>New Tables</summary>
 
 post:
+
     - id (pk)
     - body
     - date
@@ -34,7 +35,9 @@ post:
     - downvote
     - author (user) (fk)
 
+
 comment:
+
     - id (pk)
     - title
     - body
@@ -43,12 +46,16 @@ comment:
     - downvote
     - author (user) (fk)
 
+
 post_image:
+
     - id (pk)
     - image_url
     - post (post) (fk)
 
+
 comment_image:
+
     - id (pk)
     - image_url
     - comment (comment) (fk)
