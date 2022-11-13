@@ -68,10 +68,10 @@ This meeting has been done in 18th week. Coventionally, we need to update it to 
 |7|Implementing Post page for mobile ||14/11/2022 23:00||15/11/2022 12:00|
 |8|Implementing upvote and downvote system for mobile||14/11/2022 23:00||15/11/2022 12:00|
 |9|Finalizing signup and login APIs ||14/11/2022 23:00||15/11/2022 12:00|
-|10|Implementing Post endpoints|Mehmet Emre Akbulut|14/11/2022 23:00|Oğuzhan Demirel|15/11/2022 12:00|
+|10|Implementing Post endpoints|Mehmet Emre Akbulut|14/11/2022 23:00|Oğuzhan Demirel, Alper Canberk Balcı|15/11/2022 12:00|
 |11|Developing Personal Info API|Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |12|Implementing Upvote-Downvote endpoints|Oğuzhan Demirel|14/11/2022 23:00|Alper Canberk Balcı|15/11/2022 12:00|
-|13|Revising Database Schema with respect to new features|İrfan Bozkurt|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
+|13|Revising Database Schema with respect to new features|İrfan Bozkurt, Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |14|Improving API Documentation |Mehmet Emre Akbulut, Alper Canberk Balcı|14/11/2022 23:00|İrfan Bozkurt|15/11/2022 12:00|
 
 
