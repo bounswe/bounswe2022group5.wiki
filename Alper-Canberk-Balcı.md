@@ -213,4 +213,13 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |2|Attended our own Milestone 1 presentation, took [presentation notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-1-Presentation-Notes). [Issue #283](https://github.com/bounswe/bounswe2022group5/issues/283). Helped the presentation by answering questions from customers and students.|30 minutes|Presentation, Milestone, Documentation|
 |3|Wrote Milestone 1 Group Review [Part 6](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#6-overall-description-of-responsibilities-that-are-assigned-to-each-member) and [Part 7](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#7-a-summary-of-work-performed-by-each-team-member). Took a lot of effort. Also, sorted the individual reports again. |4 hours |Milestonoe, Documentation|
 
+
+### Week 6 (08/11/2022 - 14/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 hours|Meeting|
+|2|Reviewed the notes in [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). Added some notes from my meeting notes. |10 minutes|Documentation|
+|3|Reviewed the [Pull Request #291](https://github.com/bounswe/bounswe2022group5/pull/291). Detected problems and added comments for them. Later, we also talked with Emre about the last one on the group. |1 hour |Review, Documentation|
+|4|Attended the [Backend Meeting 1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3).|2 hours|Meeting|
 </details>
