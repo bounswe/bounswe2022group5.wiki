@@ -55,6 +55,7 @@
 ## Additional Notes
 This meeting has been done in 18th week. Coventionally, we need to update it to be 18.1.
 
+
 ## Action Items (to be edited)
 
 |#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
@@ -63,15 +64,15 @@ This meeting has been done in 18th week. Coventionally, we need to update it to 
 |2|Creating a Profile page for registered users.|Yavuz Samet Topçuoğlu|14/11/2022 23:00|Ozan Kılıç|15/11/2022 12:00|
 |3|Implementing Post page.|Burak Mert|14/11/2022 23:00|Yavuz Samet Topçuoğlu|15/11/2022 12:00|
 |4|Making improvements on the forum, connecting to the backend. |Ozan Kılıç|14/11/2022 23:00|Sinan Kerem Gündüz|15/11/2022 12:00|
-|5|Post Create and Read operations for mobile ||14/11/2022 23:00||15/11/2022 12:00|
-|6|Profile page for mobile ||14/11/2022 23:00||15/11/2022 12:00|
-|7|Implementing Post page for mobile ||14/11/2022 23:00||15/11/2022 12:00|
-|8|Implementing upvote and downvote system for mobile||14/11/2022 23:00||15/11/2022 12:00|
+|5|Implementing mobile Post and Article Creation Pages|Kardelen Demiral|18/11/2022 23:59|Halil Burak Pala|19/11/2022 12:00|
+|6|Implementing mobile Articles home page|Halil Burak Pala|18/11/2022 23:59|Kardelen Demiral|19/11/2022 12:00|
+|7|Implementing mobile Post and Article Reading Pages|Baver Bengin Beştaş|18/11/2022 23:59|Engin Oğuzhan Şenol|19/11/2022 12:00|
+|8|Updating mobile profile page|Engin Oğuzhan Şenol|18/11/2022 23:59|Baver Bengin Beştaş|19/11/2022 12:00|
 |9|Finalizing signup and login APIs ||14/11/2022 23:00||15/11/2022 12:00|
-|10|Implementing Post endpoints|Mehmet Emre Akbulut|14/11/2022 23:00|Oğuzhan Demirel, Alper Canberk Balcı|15/11/2022 12:00|
+|10|Implementing Post endpoints|Mehmet Emre Akbulut|14/11/2022 23:00|Oğuzhan Demirel|15/11/2022 12:00|
 |11|Developing Personal Info API|Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |12|Implementing Upvote-Downvote endpoints|Oğuzhan Demirel|14/11/2022 23:00|Alper Canberk Balcı|15/11/2022 12:00|
-|13|Revising Database Schema with respect to new features|İrfan Bozkurt, Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
+|13|Revising Database Schema with respect to new features|İrfan Bozkurt|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |14|Improving API Documentation |Mehmet Emre Akbulut, Alper Canberk Balcı|14/11/2022 23:00|İrfan Bozkurt|15/11/2022 12:00|
 
 
