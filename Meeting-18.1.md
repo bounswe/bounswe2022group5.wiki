@@ -53,7 +53,10 @@
 - Trivial frontend and mobile changes
 
 ## Additional Notes
-
+- Feedbacks from the TA and Prof.:
+  - Introduction of the team and the presentation, detailing it are important.
+  - Always have backup plans for unexpected turn of events. 
+- TA informed us about annotations and onthology. He will inform us about the semantic search.
 
 ## Action Items (to be edited)
 
@@ -71,7 +74,7 @@
 |10|Implementing Post endpoints|Mehmet Emre Akbulut|14/11/2022 23:00|Oğuzhan Demirel|15/11/2022 12:00|
 |11|Developing Personal Info API|Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |12|Implementing Upvote-Downvote endpoints|Oğuzhan Demirel|14/11/2022 23:00|Alper Canberk Balcı|15/11/2022 12:00|
-|13|Revising Database Schema with respect to new features|İrfan Bozkurt|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
+|13|Revising Database Schema with respect to new features|İrfan Bozkurt, Alper Canberk Balcı|14/11/2022 23:00|Mehmet Emre Akbulut|15/11/2022 12:00|
 |14|Improving API Documentation |Mehmet Emre Akbulut, Alper Canberk Balcı|14/11/2022 23:00|İrfan Bozkurt|15/11/2022 12:00|
 
 
