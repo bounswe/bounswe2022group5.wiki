@@ -20,12 +20,12 @@
 - Fourth meeting of the Mobile Team in which we discuss how to proceed after Milestone 1.
 
 ## Agenda
-- Reviewing [Meeting 17.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-17.1)
+- Reviewing [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1)
 - Discussing new mobile pages that we are going to create
 - Work distribution
 
 ## Discussion
-- We reviewed what we discussed in [Meeting 17.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-17.1).
+- We reviewed what we discussed in [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).
 - We took a look at what other teams have done.
 - We discussed which models do we need in the medium term and how they should be structured. These are the models and their fields we came up with:
 	- __Post__: id, title, body, date, location, author, images, comments, upvote number, downvote number, commentedbydoctor
