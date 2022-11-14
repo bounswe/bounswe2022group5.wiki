@@ -171,11 +171,30 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 3 | Implementing API connection between backend and frontend. | 2 hours | Implementation |
 | 4 | Making research about AWS EC2 instances and deploying a docker container in it. | 3 hours | Research |
 | 5 | Creating a Dockerfile for deploying frontend project. | 2 hours | Implementation |
-| 6 | Opened the [issue #236](https://github.com/bounswe/bounswe2022group5/issues/236). Self-assigned it. | 10 minuted | Documentation |
+| 6 | Opened the [issue #236](https://github.com/bounswe/bounswe2022group5/issues/236). Self-assigned it. | 10 minutes | Documentation |
 | 7 | Reviewing and changing signup form fields to align them with mobile application. | 2 hours | Implementation |
 | 8 | Preparing individual Milestone 1 Report. | 1 hours | Documentation |
 | 9 | Opened the [pull-request #252](https://github.com/bounswe/bounswe2022group5/pull/252).  | 10 minutes | Documentation |
 | 10 | Reviewing the [issue #235](https://github.com/bounswe/bounswe2022group5/issues/235).  | 30 minutes | Review |
+
+
+
+## Week4 (01/11/2022 - 07/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-2). | 2 hours | Communication | 
+| 2 | Making research about markup editing tools in React. | 1 hours | Research | 
+
+
+
+## Week5 (08/11/2022 - 14/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). | 2 hours | Communication |
+| 2 | Opened the [issue #289](https://github.com/bounswe/bounswe2022group5/issues/289). Self-assigned it. | 10 minutes | Documentation | | 1 hours | Documentation | 
+| 3 | Starting the finalizing login and signup pages in frontend. | 2 hours | Implementation |
 
 
 </details>
