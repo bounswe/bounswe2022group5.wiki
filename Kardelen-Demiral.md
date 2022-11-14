@@ -236,6 +236,18 @@ Here is a photo of me 😊
 |3|Wrote the [Evaluation of Tools and Processes for Mobile](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#mobile) section in the [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|20 minutes|Documentation|
 |4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|10 minutes |Documentation|
 
+
+### Week 6 (8/11/2022 - 14/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 hours|Meeting|
+|2|Attended the [Mobile Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-4). |1 hour|Meeting|
+|3|Opened the [issue #293](https://github.com/bounswe/bounswe2022group5/issues/293). Self-assigned it.|5 minutes|Documentation|
+|4|Opened the [issue #294](https://github.com/bounswe/bounswe2022group5/issues/294). Self-assigned it.|5 minutes|Documentation|
+|5|Started the task of finalizing the sign-up for mobile ([issue #293](https://github.com/bounswe/bounswe2022group5/issues/293)). Implemented document upload functionality.|2 hours|Coding|
+|6|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|15 minutes |Documentation|
+
 </details>
 
 
