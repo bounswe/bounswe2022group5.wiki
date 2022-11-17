@@ -15,6 +15,10 @@ Mail: oguzhan.demirel@boun.edu.tr
 
 # Weekly Personal Efforts
 
+<details>
+
+<summary> Weekly Personal Efforts For CMPE352 </summary>
+
 ## Week 1 (01/03/2022 - 07/03/2022):
 
 |#|Task|Duration|Type of Work|
@@ -123,3 +127,41 @@ Mail: oguzhan.demirel@boun.edu.tr
 |3|I wrote my part in the Milestone Report 2. |1 hour |Documentation|
 |4|Attended [Meeting 12.3](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-12.3). We have completed our milestone report and have published it to the Moodle website as a group. |1 hour |Meeting, Documentation|
 |5|Added weekly effort table.  |30 minutes |Documentation|
+
+</details>
+
+<details>
+
+<summary> Weekly Personal Efforts For CMPE451 </summary>
+
+### Week 1 (04/10/2022 - 10/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|1.5 hours|Meeting|
+|2|Revising the [Class Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Class-Diagram) according to requirements.|2 hours|Documentation|
+|3|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel) and added this week's effort. |30 minutes |Documentation|
+
+### Week 2 (11/10/2022 - 17/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|2 hours|Meeting|
+|2|Made modifications on Class diagram according to new requirement changes.|2 hours|Documentation|
+|3|Started to learn Django framework for our backend application.|3 hours|Learning|
+|4|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel).|20 minutes |Documentation|
+
+
+### Week 3 (18/10/2022 - 24/10/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 15.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-15.1).|2 hours|Meeting|
+|2|Attended [Backend Meeting 1](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.1).|2 hours|Meeting|
+|3|Attended [Backend Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.2).|1,5 Hours|Meeting|
+|4|Made improvements on the [Pull Request Template](https://github.com/bounswe/bounswe2022group5/wiki/Pull-Request-Template). See [Issue #184](https://github.com/bounswe/bounswe2022group5/issues/184)|30 minutes|Documentation|
+|5|Made contribution on [Issue #183](https://github.com/bounswe/bounswe2022group5/issues/183)|10 minutes|Meeting|
+|6|Continued to learn Django.| 4 Hours |Learning|
+|7|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel).|15 minutes |Documentation|
+
+</details>
