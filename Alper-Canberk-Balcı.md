@@ -221,5 +221,13 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 hours|Meeting|
 |2|Reviewed the notes in [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). Added some notes from my meeting notes. |10 minutes|Documentation|
 |3|Reviewed the [Pull Request #291](https://github.com/bounswe/bounswe2022group5/pull/291). Detected problems and added comments for them. Later, we also talked with Emre about the last one on the group. |1 hour |Review, Documentation|
-|4|Attended the [Backend Meeting 1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3).|2 hours|Meeting|
+|4|Attended the [Backend Meeting 1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3). Opened [issue #292](https://github.com/bounswe/bounswe2022group5/issues/292). During the meeting designed the new schemas. Written down the meeting notes and documented the schemas in [Backend-Meeting-1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3#discussion)|2 hours|Meeting, Design, Documentation|
+
+
+### Week 7 (15/11/2022 - 21/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1), took the meeting notes.|2 hours|Meeting|
 </details>
+
