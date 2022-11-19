@@ -100,5 +100,6 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Attended [weekly meeting](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1)
+|Performed code refactor on the backend: [issue](https://github.com/bounswe/bounswe2022group5/issues/297) and [PR](https://github.com/bounswe/bounswe2022group5/pull/298)
 
 </details>
