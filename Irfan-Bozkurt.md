@@ -104,6 +104,6 @@ irfanbozkurt123@gmail.com
 |Performed bug fixes: [issue](https://github.com/bounswe/bounswe2022group5/issues/299) and [PR](https://github.com/bounswe/bounswe2022group5/pull/300)
 |S3 bucket integration to back-end: [issue](https://github.com/bounswe/bounswe2022group5/issues/306) and [PR](https://github.com/bounswe/bounswe2022group5/pull/307)
 |Added "user_profile" module and profile picture uploading capability: [issue](https://github.com/bounswe/bounswe2022group5/issues/308) and PUT_PR_LINK_HERE
-|Reviewed [this PR](https://github.com/bounswe/bounswe2022group5/pull/304)
+|Reviewed & tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/304)
 
 </details>
