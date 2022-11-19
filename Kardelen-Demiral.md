@@ -253,7 +253,7 @@ Here is a photo of me 😊
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).|2 hours|Meeting|
-|2|Implemented "create post" and "create article" pages for the mobile application. See [#issue 294].
+|2|Implemented "create post" and "create article" pages for the mobile application. See [#issue 294]
 (https://github.com/bounswe/bounswe2022group5/issues/294). |3 hours|Coding|
 |3|Opened the [pull request #296](https://github.com/bounswe/bounswe2022group5/pull/296). Self-assigned it.| 10 minutes |Pull request|
 
