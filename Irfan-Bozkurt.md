@@ -70,3 +70,35 @@ irfanbozkurt123@gmail.com
 |Created following pull requests: [here](https://github.com/bounswe/bounswe2022group5/pull/231) and [here](https://github.com/bounswe/bounswe2022group5/pull/247)
 
 </details>
+
+<details>
+
+<summary> Week 5: 01/10/2022 - 07/10/2022</summary>
+
+|Task|
+|---|
+|Attended the presentations of other teams. Wrote some reviews for them.
+|Helped our presentation by answering questions from customers and students.
+
+</details>
+
+<details>
+
+<summary> Week 6: 08/10/2022 - 14/10/2022</summary>
+
+|Task|
+|---|
+|Attended the [Backend Meeting 1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3) about [this issue](https://github.com/bounswe/bounswe2022group5/issues/292). During the meeting designed the new schemas.
+|Sick week...
+
+</details>
+
+<details>
+
+<summary> Week 7: 15/10/2022 - 21/10/2022</summary>
+
+|Task|
+|---|
+|Attended [weekly meeting](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1)
+
+</details>
