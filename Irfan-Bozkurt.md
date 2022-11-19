@@ -101,6 +101,6 @@ irfanbozkurt123@gmail.com
 |---|
 |Attended [weekly meeting](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1)
 |Performed code refactor on the backend: [issue](https://github.com/bounswe/bounswe2022group5/issues/297) and [PR](https://github.com/bounswe/bounswe2022group5/pull/298)
-|Performed bug fixes: [issue](https://github.com/bounswe/bounswe2022group5/issues/299) and [PR]()
+|Performed bug fixes: [issue](https://github.com/bounswe/bounswe2022group5/issues/299) and [PR](https://github.com/bounswe/bounswe2022group5/pull/300)
 
 </details>
