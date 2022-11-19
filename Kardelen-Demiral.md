@@ -248,6 +248,14 @@ Here is a photo of me 😊
 |5|Started the task of finalizing the sign-up for mobile ([issue #293](https://github.com/bounswe/bounswe2022group5/issues/293)). Implemented document upload functionality.|2 hours|Coding|
 |6|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Kardelen-Demiral).|15 minutes |Documentation|
 
+### Week 7 (15/11/2022 - 21/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).|2 hours|Meeting|
+|2|Implemented "create post" and "create article" pages for the mobile application. See [#issue 294](https://github.com/bounswe/bounswe2022group5/issues/294) |3 hours|Coding|
+|3|Opened the [pull request #296](https://github.com/bounswe/bounswe2022group5/pull/296). Self-assigned it.| 10 minutes |Pull request|
+
 </details>
 
 
