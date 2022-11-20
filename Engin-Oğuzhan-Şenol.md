@@ -36,6 +36,39 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <blockquote>
 <details open>
 <summary> 
+<h3>Week 19 (15.11.2022 - 21.11.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
+<summary> 
+<h3>Week 18 (08.11.2022 - 14.11.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
+<summary> 
+<h3>Week 17 (01.11.2022 - 07.11.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
+<summary> 
 <h3>Week 16 (25.10.2022 - 31.10.2022) </h3>
 </summary>
 
