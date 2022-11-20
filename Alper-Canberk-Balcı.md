@@ -231,5 +231,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1), took the meeting notes.|2 hours|Meeting|
 |2|Reviewed the [Pull Request #298](https://github.com/bounswe/bounswe2022group5/pull/298). |10 minutes |Review|
 |3|Reviewed the [Pull Request #300](https://github.com/bounswe/bounswe2022group5/pull/300). |10 minutes |Review|
+|3|Reviewed the [Pull Request #304](https://github.com/bounswe/bounswe2022group5/pull/304). |45 minutes |Review|
+|3|Reviewed the [Pull Request #311](https://github.com/bounswe/bounswe2022group5/pull/311). |45 minutes |Review|
 </details>
 
