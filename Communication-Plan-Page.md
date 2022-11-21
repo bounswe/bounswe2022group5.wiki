@@ -1,3 +1,5 @@
+Who is the communicator? And how can they be contacted for what purpose?  
+
 |Audience	     | Purpose                                              | Platform 	   | Time    	                   |        
 |----------------    |--------------------------------------------------    |----------	   |---------------------------    |
 |All team members    | Weekly meetings for project                          | Discord  	   | Every Sunday 12.00 (Tentative)     	   |
