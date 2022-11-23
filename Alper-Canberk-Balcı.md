@@ -233,5 +233,11 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |3|Reviewed the [Pull Request #300](https://github.com/bounswe/bounswe2022group5/pull/300). |10 minutes |Review|
 |4|Reviewed the [Pull Request #304](https://github.com/bounswe/bounswe2022group5/pull/304), added comments. |1 hour |Review|
 |5|Reviewed the [Pull Request #311](https://github.com/bounswe/bounswe2022group5/pull/311), added comments. |1 hour |Review|
+
+### Week 8 (22/11/2022 - 28/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1), will review the meeting notes.|2 hours|Meeting|
 </details>
 
