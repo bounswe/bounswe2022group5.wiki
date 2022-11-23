@@ -239,5 +239,8 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1), will review the meeting notes.|2 hours|Meeting|
+|2|Revised the [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page).|15 minutes|Documentation|
+|3|Revised and improved the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template).|30 minutes|Documentation|
+
 </details>
 
