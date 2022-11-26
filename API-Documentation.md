@@ -1,5 +1,10 @@
 #### Hippocrates
 
+When Permission Required == 'IsAuthenticated', Token must be satisfied.
+```json
+DateFormat = Will be given
+```
+
 # Sign Up
 
 Signup user with credentials that are needed to create a user.
