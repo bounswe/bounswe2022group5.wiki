@@ -6,7 +6,7 @@
 ### 📝 [Backend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Code-Conventions)
 ### 📝 [Frontend Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Code-Conventions)
 ### 📝 [Mobile Code Conventions](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Code-Conventions)
-
+### 📑 [API Documentation](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation)
 ### 👤 Team Members
 * [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balc%C4%B1)
 * [Baver Bengin Beştaş](https://github.com/bounswe/bounswe2022group5/wiki/Baver-Bengin-Be%C5%9Fta%C5%9F)
@@ -115,12 +115,7 @@
 - [Scenario 3 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
 <details>
 
-<summary> API Documentation</summary>
 
-- [Signup](https://github.com/bounswe/bounswe2022group5/wiki/Signup-API-Documentation)
-- [Login](https://github.com/bounswe/bounswe2022group5/wiki/Login-API-Documentation)
-- [Personal Information](https://github.com/bounswe/bounswe2022group5/wiki/Personal-Info-documentation)
-- [Logout](https://github.com/bounswe/bounswe2022group5/wiki/Logout-Documentation)
 
 </details>
 
