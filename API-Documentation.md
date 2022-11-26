@@ -171,16 +171,346 @@ This endpoint gives all the posts using pagination.
 ## Success Response
 
 ```json
-    "items":{
+    "items":[{
              "title" : "Test Title"
-             "author" = "Test Author"
-             "body" = "Test Body"
-             "date" = DateFormat
-             "upvote" = 3
-             "downvote" = 2
-     }
+             "author" :  "Test Author"
+             "body" :  "Test Body"
+             "date" :   DateFormat
+             "upvote" :  3
+             "downvote" :  2
+     },
+     {
+             "title" : "Test Title"
+             "author" : "Test Author"
+             "body" :  "Test Body"
+             "date" :  DateFormat
+             "upvote" :  3
+             "downvote" :  2
+     },
+     .
+     .
+     .
+]
+     "count": 13,
+     "next": link,
+     "previout": link
      
 ```
 
 **Code** : `200 OK`
 
+
+# Get Post by Id
+
+Fetch post data by id
+
+**URL** : `/forum/post/<id: int>`
+
+**Method** : `GET`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+
+## Success Response
+
+```json
+{       "title" : "Test Title"
+        "author" :  "Test Author"
+        "body" :  "Test Body"
+        "date" :  DateFormat
+        "upvote" :  3
+        "downvote" :  2
+}
+```
+**Code** : `200 OK`
+
+# Create Post 
+
+Create a new post with necessary info.
+
+**URL** : `/forum/post`
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+```json
+{       "title" : "Test Title"
+        "author" :  "Test Author"
+        "body" :  "Test Body"
+        "image_urls": ["url1", "url2"]
+}
+```
+## Success Response
+
+```json
+{       "post: {
+               "title" : "Test Title",
+               "author" :  "Test Author",
+               "body" :  "Test Body",
+               "date" :  DateFormat,
+               "upvote" :  0,
+                "downvote" : 0,
+               },
+        "image_urls":["url1", "url2"]
+}
+```
+**Code** : `200 OK`
+
+
+# Upvote and Downvote Post by Id
+
+Fetch post data by id
+
+**URL** : `/forum/post/<id: int>/upvote`
+**URL** : `/forum/post/<id: int>/downvote`
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+
+## Success Response
+
+```json
+{       "title" : "Test Title"
+        "author" :  "Test Author"
+        "body" :   "Test Body"
+        "date" :   DateFormat
+        "upvote" :   3
+        "downvote" :   2
+}
+```
+**Code** : `200 OK`
+
+# Upvote and Downvote Comment by Id
+
+Fetch post data by id
+
+**URL** : `/forum/post/comment/<id: int>/upvote`
+**URL** : `/forum/post/comment/<id: int>/downvote`
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+
+## Success Response
+
+```json
+{       
+        "author" :  "Test Author"
+        "body" :   "Test Body"
+        "date" :   DateFormat
+        "upvote" :   3
+        "downvote" :   2
+}
+```
+**Code** : `200 OK`
+
+ Get all Articles
+
+This endpoint gives all the articles using pagination.
+
+**URL** : `/articles/all`
+
+**Method** : `GET`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+
+**Query**
+```
+    ?page=int
+```
+**Body**
+
+
+## Success Response
+
+```json
+    "items":[{
+             "title" : "Test Title"
+             "author" :  "Test Author"
+             "body" :   "Test Body"
+             "date" :   DateFormat
+             "upvote" :   3
+             "downvote" :  2
+     },
+     {
+             "title" : "Test Title"
+             "author" :   "Test Author"
+             "body" :   "Test Body"
+             "date" :   DateFormat
+             "upvote" :   3
+             "downvote" :   2
+     },
+     .
+     .
+     .
+]
+     "count": 13,
+     "next": link,
+     "previous": link
+     
+```
+
+**Code** : `200 OK`
+
+# Create Article 
+
+Create a new article with necessary info.
+
+**URL** : `/articles/article`
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+```json
+{       "title" : "Test Title"
+        "author" = "Test Author"
+        "body" = "Test Body"
+}
+```
+## Success Response
+
+```json
+{
+               "title" : "Test Title",
+               "author" :   "Test Author",
+               "body" :  "Test Body",
+               "date" :   DateFormat,
+               "upvote" :   0,
+                "downvote" :  0,
+}
+
+```
+**Code** : `200 OK`
+
+# Get, Update and Delete Article by Id
+
+Fetch, update or delete article data by id
+
+
+**URL** : `/articles/article/<id: int>`
+
+**Method** : `GET, POST, DELETE`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+
+## Success Response
+if method == GET or UPDATE
+```json
+{       "title" : "Test Title"
+        "author" : "Test Author"
+        "body" : "Test Body"
+        "date" :  DateFormat
+        "upvote" :  3
+        "downvote" :  2
+}
+```
+**Code** : `200 OK`
+
+
+if method == DELETE
+**Code** : `200 OK`
+
+
+# Upvote and Downvote Comment by Id
+
+Fetch post data by id
+
+**URL** : `/articles/article/<id: int>/upvote`
+**URL** : `/articles/article/<id: int>/downvote`
+
+**Method** : `POST`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+
+## Success Response
+
+```json
+{       
+        "title" : "Test Title"
+        "author" :   "Test Author"
+        "body" : "Test Body"
+        "date" : DateFormat
+        "upvote" : 3
+        "downvote" : 2
+}
+```
+**Code** : `200 OK`
