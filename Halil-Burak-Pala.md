@@ -16,12 +16,28 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
+## Week 7 (15/11/2022 - 21/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).|2 hours|Meeting|
+|2|Updated mobile models, created new ones and created new mock data. Relevant issue: [#295](https://github.com/bounswe/bounswe2022group5/issues/295), Relevant PR: [#317](https://github.com/bounswe/bounswe2022group5/pull/317)|3 hours|Coding|
+|3|Reviewed initial implementations of post creation and article creation pages. Merged the relevant pull request. Relevant issue: [#294](https://github.com/bounswe/bounswe2022group5/issues/294), Relevant PR: [#295](https://github.com/bounswe/bounswe2022group5/pull/295)|1 hour|Coding|
+
+## Week 6 (08/11/2022 - 14/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 hours|Meeting|
+|2|Attended the [Mobile Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-4). Took notes during the meeting.|1 hour|Meeting|
+
 ## Week 5 (01/11/2022 - 07/11/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Presented our app in the Milestone 1 presentation with my teammate [Mehmet Emre Akbulut](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut).|30 minutes|Presentation|
 |2|Attended the presentations of other teams. Wrote some reviews for them.|1 hour|Meeting|
+|3|Added "[The requirements addressed in this milestone](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md#5-the-requirements-addressed-in-this-milestone)" section to [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|20 minutes|Documentation|
 
 ## Week 4 (25/10/2022 - 31/10/2022)
 
