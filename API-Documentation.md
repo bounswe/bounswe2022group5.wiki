@@ -294,10 +294,10 @@ Fetch posts by passing-in user id
 
 Fetch posts by passing-in user id.
 
-**URL** : `/forum/post/user/<user_id: int>`
+**URL** : `/profile/upvoted_posts/<user_id: int>`
 - Returns upvoted posts of user with given ID
 
-**URL** : `/forum/post/user`
+**URL** : `/profile/upvoted_posts/`
 - Returns upvoted posts of user who makes the request
 
 **Method** : `GET`
@@ -607,6 +607,87 @@ if method == GET or UPDATE
 
 if method == DELETE
 **Code** : `200 OK`
+
+
+# Get Articles that were upvoted by a User
+
+Fetch articles by passing-in user id.
+
+**URL** : `/profile/upvoted_articles/<user_id: int>`
+- Returns upvoted articles of user with given ID
+
+**URL** : `/profile/upvoted_articles`
+- Returns upvoted articles of user who makes the request
+
+**Method** : `GET`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+```json
+{
+    "page_number": 0,
+    "sort": "desc" or "asc"
+}
+```
+
+## Success Response
+
+```json
+{
+    "data": [
+        {
+            "id": 5,
+            "title": "5",
+            "body": "test article body",
+            "date": "2022-11-27T14:56:08.129099",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 23
+        },
+        {
+            "id": 4,
+            "title": "4",
+            "body": "test article body",
+            "date": "2022-11-27T14:56:04.684648",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 23
+        },
+        {
+            "id": 3,
+            "title": "3",
+            "body": "test article body",
+            "date": "2022-11-27T14:56:01.724406",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 23
+        },
+        {
+            "id": 2,
+            "title": "second",
+            "body": "test article body",
+            "date": "2022-11-27T14:55:58.392944",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 23
+        }
+    ],
+    "total": 4,
+    "page_number": 0,
+    "last_page": 0
+}
+```
+**Code** : `200 OK`
+
 
 
 # Upvote and Downvote Comment by Id
