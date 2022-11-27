@@ -238,6 +238,58 @@ Fetch post data by id
 ```
 **Code** : `200 OK`
 
+
+
+
+# Get Posts of a User with Pagination
+
+Fetch posts by passing-in user id
+
+**URL** : `/forum/post/user/<user_id: int>`
+
+**Method** : `GET`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+```json
+{
+    "page_number": 0,
+    "sort": "desc"
+}
+```
+
+## Success Response
+- Page size is 10. The example below can be misleading in that sense.
+```json
+{
+    "data": [
+        {
+            "id": 4,
+            "title": "qweqw1111eqwe",
+            "body": "asdasf2222dsfasd",
+            "date": "2022-11-27T12:41:34.749348",
+            "upvote": 0,
+            "downvote": 0,
+            "author": 13
+        }
+    ],
+    "total": 9,
+    "page_number": 2,
+    "last_page": 2
+}
+```
+**Code** : `200 OK`
+
+
 # Create Post 
 
 Create a new post with necessary info.
