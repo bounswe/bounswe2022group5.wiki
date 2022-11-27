@@ -112,7 +112,7 @@ irfanbozkurt123@gmail.com
 
 <details>
 
-<summary> Week 8: 12/10/2022 - 28/10/2022</summary>
+<summary> Week 8: 22/10/2022 - 28/10/2022</summary>
 
 |Task|
 |---|
