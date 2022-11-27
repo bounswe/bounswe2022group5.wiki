@@ -117,5 +117,6 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Reviewed and closed [this issue](https://github.com/bounswe/bounswe2022group5/issues/292)
+|Peer-coded, tested, and reviewed: [issue](https://github.com/bounswe/bounswe2022group5/issues/313) and [PR](https://github.com/bounswe/bounswe2022group5/pull/331)
 
 </details>
