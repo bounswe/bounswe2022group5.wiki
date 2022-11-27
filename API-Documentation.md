@@ -263,7 +263,7 @@ Fetch posts by passing-in user id
 ```json
 {
     "page_number": 0,
-    "sort": "desc"
+    "sort": "desc" or "asc"
 }
 ```
 
@@ -288,6 +288,78 @@ Fetch posts by passing-in user id
 }
 ```
 **Code** : `200 OK`
+
+
+# Get Posts that were upvoted by a User
+
+Fetch posts by passing-in user id.
+
+**URL** : `/forum/post/user/<user_id: int>`
+- Returns upvoted posts of user with given ID
+
+**URL** : `/forum/post/user`
+- Returns upvoted posts of user who makes the request
+
+**Method** : `GET`
+
+**Auth required** : YES
+
+**Permissions required** : IsAuthenticated
+
+**Header**
+```json
+{
+    "Authorization": "Token 944b09199c62bcf9418ad846dd0e4bbdfc6ee4b"
+}
+```
+**Body**
+```json
+{
+    "page_number": 0,
+    "sort": "desc" or "asc"
+}
+```
+
+## Success Response
+
+```json
+{
+    "data": [
+        {
+            "id": 3,
+            "title": "Title",
+            "body": "Body",
+            "date": "2022-11-21T19:03:12.207500",
+            "upvote": 5,
+            "downvote": 5,
+            "author": 5
+        },
+        {
+            "id": 4,
+            "title": "qweqw1111eqwe",
+            "body": "asdasf2222dsfasd",
+            "date": "2022-11-27T12:41:34.749348",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 13
+        },
+        {
+            "id": 5,
+            "title": "ewqeqweqwe",
+            "body": "eeeee",
+            "date": "2022-11-27T12:41:41.367483",
+            "upvote": 1,
+            "downvote": 0,
+            "author": 13
+        }
+    ],
+    "total": 3,
+    "page_number": 0,
+    "last_page": 0
+}
+```
+**Code** : `200 OK`
+
 
 
 # Create Post 
@@ -401,7 +473,7 @@ Fetch post data by id
 ```
 **Code** : `200 OK`
 
- Get all Articles
+# Get all Articles
 
 This endpoint gives all the articles using pagination.
 
