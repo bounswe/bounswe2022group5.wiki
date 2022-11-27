@@ -118,5 +118,7 @@ irfanbozkurt123@gmail.com
 |---|
 |Reviewed and closed [this issue](https://github.com/bounswe/bounswe2022group5/issues/292)
 |Peer-coded, tested, and reviewed: [issue](https://github.com/bounswe/bounswe2022group5/issues/313) and [PR](https://github.com/bounswe/bounswe2022group5/pull/331)
+|Written "get posts of a user" endpoint. [issue](https://github.com/bounswe/bounswe2022group5/issues/332), [PR](https://github.com/bounswe/bounswe2022group5/pull/333), and [wiki](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#:~:text=Get%20Posts%20of%20a%20User%20with%20Pagination)
+|Written "get upvotes (post) of a user" endpoint. [issue](https://github.com/bounswe/bounswe2022group5/issues/334), [PR](https://github.com/bounswe/bounswe2022group5/pull/335), and [wiki](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#get-posts-that-were-upvoted-by-a-user)
 
 </details>
