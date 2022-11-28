@@ -238,9 +238,17 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1), will review the meeting notes.|2 hours|Meeting|
+|1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1), revised the meeting notes, edited it, uploaded to wiki and necessary places like sidebar.|2.5 hours|Meeting, Documentation|
 |2|Revised the [Communication Plan](https://github.com/bounswe/bounswe2022group5/wiki/Communication-Plan-Page).|15 minutes|Documentation|
 |3|Revised and improved the [Meeting Notes Template](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-Notes-Template).|30 minutes|Documentation|
+|4|Read the [Pull Request #321](https://github.com/bounswe/bounswe2022group5/pull/321)|10 minutes|Review|
+|5|Read the [Pull Request #328](https://github.com/bounswe/bounswe2022group5/pull/328)|20 minutes|Review|
+|6|Read the [Pull Request #331](https://github.com/bounswe/bounswe2022group5/pull/331)|20 minutes|Review|
+|7|Read the [Pull Request #333](https://github.com/bounswe/bounswe2022group5/pull/333)|10 minutes|Review|
+|8|Read the [Pull Request #335](https://github.com/bounswe/bounswe2022group5/pull/335)|20 minutes|Review|
+|9|Read the [Pull Request #337](https://github.com/bounswe/bounswe2022group5/pull/337)|10 minutes|Review|
+|10|Opened the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1) initial page for meeting notes |20 minutes |Meeting, Documentation|
+
 
 </details>
 
