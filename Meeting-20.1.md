@@ -31,24 +31,41 @@
 ## Agenda
 - Brief review from each team for memory refresh.
 - Talking about tasks done by each team, these tasks were reported to all group members.
-- Tasks 
 - Urgent tasks will be discussed.
 - Annotation discussion.
 
 
 ## Discussion
-- Save location as longitude-latitude , location button goes to google maps link with these variables
-- Screens Developed Mobile: Post Creation, Article Creation, Read Not Implemented for Both
-- Add field to Posts (answered by Doctor)
-- Click on Upvoted Comments then go related Post
-- Mobile: Artiicle-Post Read and Backend Connection (Forum Page)
-- Urgent Screens to develope:  
-- 
-- Herhangi bir text or image
-- For the next week everybody will do research about WADM and study it.
-- Backend team may do extra and start making some design choices about the annotation standards for our application.
+1. Save location as longitude-latitude, location button goes to Google Maps link with these variables.
+2. Screens Developed Mobile: Post Creation, Article Creation. Read not implemented yet for neither.
+3. Add field to Posts (answered by Doctor).
+4. Click on Upvoted Comments, then go related Post. We will implement this as fields not as a table.
+5. Mobile: Article-Post Read and Backend Connection (Forum Page). 
+6. For the next week everybody will do research about WADM.
+7. Backend team may do extra and start making some design choices about the annotation standards for our application.
 
 ## Additional Notes
+
+## Action Items 
+
+|#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
+|---|---|---|---|---|---|
+|1| Article, Post Creation| Halil Burak Pala, İrfan Bozkurt | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] Revise screens: Read Article, Post | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] Revise screens: Forums homepage | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] Revise screens: Articles homepage | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] New screens: Activity history | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] New screens: Edit Profile | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] Revise Post UI | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Mobile] Post and Comments page | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Frontend] Create Post page | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Frontend] Profile Page | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Backend] Upvote, Downvote Posts, articles, comments. | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Backend] API Documentation | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| E-mail verification, forgot password | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+
+
+
 
 ## Action Items (to be edited)
 HBpala irfan article, post creation,
@@ -58,12 +75,10 @@ Post and Comments Page
 Post Create Kerem
 Profil sayfası Samet
 Upvote Downvote - All Post and Articles ->
-Backend - Maymunluk
 Documentation Backend URGENTTTTTTT!!!!!
 (Email verification-Forgot Password)
 User'a Upvote Downvote fields
-|#|Task|Assignee|Task Deadline|Reviewer |Review Deadline|
-|---|---|---|---|---|---|
+
 
 
 
@@ -71,5 +86,5 @@ User'a Upvote Downvote fields
 
 |||
 |---|---|
-|Date|22/11/2022 15:00 - 17:00|
+|Date|29/11/2022 15:00 - 17:00|
 |Platform|Cmpe Building, BM4, Lab Session|
