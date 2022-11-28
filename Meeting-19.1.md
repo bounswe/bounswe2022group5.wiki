@@ -26,7 +26,7 @@
 ## Description
 
 - Weekly routine meeting held on Tuesday in the LAB.
-- The sith meeting of the semester. 
+- The sixth meeting of the semester. 
 
 ## Agenda
 
