@@ -257,6 +257,14 @@ Here is a photo of me 😊
 |3|Opened the [pull request #296](https://github.com/bounswe/bounswe2022group5/pull/296). Self-assigned it.| 10 minutes |Pull request|
 |4|Reviewed and merged the [pull request #317](https://github.com/bounswe/bounswe2022group5/pull/317).| 20 minutes |Review|
 
+### Week 8 (22/11/2022 - 28/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Reviewed and merged the [pull request #339](https://github.com/bounswe/bounswe2022group5/pull/339).| 20 minutes |Review|
+|2|Opened the [issue #330](https://github.com/bounswe/bounswe2022group5/issues/330). Self-assigned it.|5 minutes|Documentation|
+|3|Started the implementation of API calls for create post and create article. |3 hours|Coding|
+
 </details>
 
 
