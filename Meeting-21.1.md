@@ -33,8 +33,10 @@
   
 A. Reporting each task performed by each team last week. A quick review and information/catching up session. These talking points should be written by the team member that will talk about that task, *before the meeting*.  
 1. Backend:  
-  1.1 Task-1  
-  1.2 Task-2  
+  1.1 Upvote/Downvote Comments, Posts, Articles. Related endpoints.
+  1.2 Little additions like new fields to old tables.
+  1.3 New deployment
+  1.4 ???
 2. Mobile:  
   2.1 Task-1  
   2.2 Task-2  
