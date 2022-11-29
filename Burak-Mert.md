@@ -213,12 +213,11 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
-| 1 | Participating [Meeting19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). | 2 hours | Communication |
-| 2 | Opened the [issue #323](https://github.com/bounswe/bounswe2022group5/issues/323). Self-assigned it. | 10 minutes | Documentation | | 
-| 3 | Implementing basic layout and design for discussion thread page for frontend. | 4 hours | Implementation |
-| 4 | Searching for a suitable React package for creating a comment editor. | 2 hours | Research |
-| 5 | Implementing a comment editor with image upload functionality. | 5 hours | Implementation |
-| 6 | Starting to implement voting mechanisms of a post and its comments in discussion thread page. | 3 hours | Implementation |
+| 1 | Participating [Meeting20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1). | 2 hours | Communication |
+| 2 | Finishing voting mechanisms in discussion thread page. | 2 hours | Implementation | | 
+| 3 | Implementing backend API connections for discussion thread page. | 3 hours | Implementation |
+| 4 | Debugging on sharing a comment with images. | 2 hours | Debugging |
+| 5 | Opened the [pull request #349](https://github.com/bounswe/bounswe2022group5/pull/349). Self-assigned it. | 10 minutes | Documentation |
 
 
 </details>
