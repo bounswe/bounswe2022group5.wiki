@@ -265,6 +265,16 @@ Here is a photo of me 😊
 |2|Opened the [issue #330](https://github.com/bounswe/bounswe2022group5/issues/330). Self-assigned it.|5 minutes|Documentation|
 |3|Started the implementation of API calls for create post and create article. |3 hours|Coding|
 
+### Week 9 (29/11/2022 - 5/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the [issue #351](https://github.com/bounswe/bounswe2022group5/issues/352). Self-assigned it.|5 minutes|Documentation|
+|2|Continued the implementation of API calls for create post and create article. Fixed a bug about sending image to the endpoint. |2 hours|Coding|
+|3|Opened the [pull request #350](https://github.com/bounswe/bounswe2022group5/pull/350). Self-assigned it.| 15 minutes |Pull request|
+|3|Opened the [pull request #351](https://github.com/bounswe/bounswe2022group5/pull/351). Self-assigned it.| 15 minutes |Pull request|
+
+
 </details>
 
 
