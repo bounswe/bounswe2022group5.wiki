@@ -179,7 +179,7 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 
 
-## Week4 (01/11/2022 - 07/11/2022):</h2>
+## Week5 (01/11/2022 - 07/11/2022):</h2>
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
@@ -188,13 +188,37 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 
 
 
-## Week5 (08/11/2022 - 14/11/2022):</h2>
+## Week6 (08/11/2022 - 14/11/2022):</h2>
 
 | #  | Task | Duration | Type of Work |
 | :---: | :---: | :---: | :---: |
 | 1 | Participating [Meeting18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). | 2 hours | Communication |
-| 2 | Opened the [issue #289](https://github.com/bounswe/bounswe2022group5/issues/289). Self-assigned it. | 10 minutes | Documentation | | 1 hours | Documentation | 
+| 2 | Opened the [issue #289](https://github.com/bounswe/bounswe2022group5/issues/289). Self-assigned it. | 10 minutes | Documentation | | 
 | 3 | Starting the finalizing login and signup pages in frontend. | 2 hours | Implementation |
+
+
+## Week7 (15/11/2022 - 21/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). | 2 hours | Communication |
+| 2 | Opened the [issue #323](https://github.com/bounswe/bounswe2022group5/issues/323). Self-assigned it. | 10 minutes | Documentation | | 
+| 3 | Implementing basic layout and design for discussion thread page for frontend. | 4 hours | Implementation |
+| 4 | Searching for a suitable React package for creating a comment editor. | 2 hours | Research |
+| 5 | Implementing a comment editor with image upload functionality. | 5 hours | Implementation |
+| 6 | Starting to implement voting mechanisms of a post and its comments in discussion thread page. | 3 hours | Implementation |
+
+
+## Week8 (22/11/2022 - 28/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). | 2 hours | Communication |
+| 2 | Opened the [issue #323](https://github.com/bounswe/bounswe2022group5/issues/323). Self-assigned it. | 10 minutes | Documentation | | 
+| 3 | Implementing basic layout and design for discussion thread page for frontend. | 4 hours | Implementation |
+| 4 | Searching for a suitable React package for creating a comment editor. | 2 hours | Research |
+| 5 | Implementing a comment editor with image upload functionality. | 5 hours | Implementation |
+| 6 | Starting to implement voting mechanisms of a post and its comments in discussion thread page. | 3 hours | Implementation |
 
 
 </details>
