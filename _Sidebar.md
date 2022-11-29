@@ -116,11 +116,7 @@
 - [Scenario 1 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
 - [Scenario 2 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
 - [Scenario 3 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
-<details>
 
-
-
-</details>
 
 ### 💹 Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
