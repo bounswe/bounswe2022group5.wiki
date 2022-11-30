@@ -16,6 +16,16 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
+## Week 8 (22/11/2022 - 28/11/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1).|2 hours|Meeting|
+|2|Created mobile Articles home page. Relevant issue: [#322](https://github.com/bounswe/bounswe2022group5/issues/322), Relevant PR: [#325](https://github.com/bounswe/bounswe2022group5/pull/325)|4 hours|Coding|
+|3|Updated the app theme and colors. Wrote [color selection guide](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Code-Conventions#app-theme-and-colors) for our team members. Redesigned Post and Article reading pages. Relevant issue: [#327](https://github.com/bounswe/bounswe2022group5/issues/327), Relevant PR: [#339](https://github.com/bounswe/bounswe2022group5/pull/339)|3 hours|Coding|
+|4|Changed model structure to prevent some inconsistencies in the code. Relevant issue: [#340](https://github.com/bounswe/bounswe2022group5/issues/340), Relevant PR: [#345](https://github.com/bounswe/bounswe2022group5/pull/345)|1 hour|Coding|
+|5|Reviewed and commented on the changes made in article and post reading pages. Relevant issue: [#326](https://github.com/bounswe/bounswe2022group5/issues/326)|30 minutes|Review|
+
 ## Week 7 (15/11/2022 - 21/11/2022)
 
 |#|Task|Duration|Type of Work|
