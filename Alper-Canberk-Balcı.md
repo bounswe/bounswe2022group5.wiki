@@ -257,6 +257,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |1|Attended the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1), took the Meeting Notes according to the new changes (new agenda etc.). Uploaded to wiki and necessary places like sidebar. Edited it.|2.5 hours|Meeting, Documentation|
 |2|Reviewed the [Pull Request #355](https://github.com/bounswe/bounswe2022group5/pull/355#pullrequestreview-1201443894)|30 minutes|Review|
 |3|Read the [Pull Request #344](https://github.com/bounswe/bounswe2022group5/pull/344). left some comments|1 hour|Review|
-sidebar
+|4|Implemented get/update personal info APIs. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). Opened the [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |5 hours|Coding|
 </details>
 
