@@ -70,7 +70,7 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
-|1| [Specify Team] Task description, at least candidate to be the issue title or beyond more detailed.| Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|1| [Backend] Developing Personal Info API. [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316)| Alper Canberk Balcı | 03/12/2022 20:00 | Mehmet Emre Akbulut | 03/12/2022 23:00 |
 |2| [Specify Team] Task description | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
 
 ## Next Meeting Info
