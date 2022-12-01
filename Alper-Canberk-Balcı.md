@@ -248,6 +248,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |8|Read the [Pull Request #335](https://github.com/bounswe/bounswe2022group5/pull/335)|20 minutes|Review|
 |9|Read the [Pull Request #337](https://github.com/bounswe/bounswe2022group5/pull/337)|10 minutes|Review|
 |10|Opened the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1) initial page for meeting notes |20 minutes |Meeting, Documentation|
+|11|Reviewed the [Pull Request #348](https://github.com/bounswe/bounswe2022group5/pull/348)|20 minutes|Review|
 
 ### Week 9 (29/11/2022 - 05/12/2022)
 
@@ -255,8 +256,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |---|---|---|---|
 |1|Attended the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1), took the Meeting Notes according to the new changes (new agenda etc.). Uploaded to wiki and necessary places like sidebar. Edited it.|2.5 hours|Meeting, Documentation|
 |2|Reviewed the [Pull Request #355](https://github.com/bounswe/bounswe2022group5/pull/355#pullrequestreview-1201443894)|30 minutes|Review|
-|3|Read the [Pull Request #348](https://github.com/bounswe/bounswe2022group5/pull/348)|1 hour|Review|
-
+|3|Read the [Pull Request #344](https://github.com/bounswe/bounswe2022group5/pull/344)|1 hour|Review|
 sidebar
 </details>
 
