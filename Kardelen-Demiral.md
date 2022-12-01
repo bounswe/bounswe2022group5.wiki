@@ -261,18 +261,22 @@ Here is a photo of me 😊
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Reviewed and merged the [pull request #339](https://github.com/bounswe/bounswe2022group5/pull/339).| 20 minutes |Review|
-|2|Opened the [issue #330](https://github.com/bounswe/bounswe2022group5/issues/330). Self-assigned it.|5 minutes|Documentation|
-|3|Started the implementation of API calls for create post and create article. |3 hours|Coding|
+|1|Attended the [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1).|2 hours|Meeting|
+|2|Reviewed and merged the [pull request #339](https://github.com/bounswe/bounswe2022group5/pull/339).| 20 minutes |Review|
+|3|Opened the [issue #330](https://github.com/bounswe/bounswe2022group5/issues/330). Self-assigned it.|5 minutes|Documentation|
+|4|Started the implementation of API calls for create post and create article. |3 hours|Coding|
 
 ### Week 9 (29/11/2022 - 5/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Opened the [issue #352](https://github.com/bounswe/bounswe2022group5/issues/352). Self-assigned it.|5 minutes|Documentation|
-|2|Continued the implementation of API calls for create post and create article. Fixed a bug about sending image to the endpoint. |2 hours|Coding|
-|3|Opened the [pull request #350](https://github.com/bounswe/bounswe2022group5/pull/350). Self-assigned it.| 15 minutes |Pull request|
-|3|Opened the [pull request #351](https://github.com/bounswe/bounswe2022group5/pull/351). Self-assigned it.| 15 minutes |Pull request|
+|1|Attended the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 hours|Meeting|
+|2|Opened the [issue #352](https://github.com/bounswe/bounswe2022group5/issues/352). Self-assigned it.|5 minutes|Documentation|
+|3|Continued the implementation of API calls for create post and create article. Fixed a bug about sending image to the endpoint. |2 hours|Coding|
+|4|Opened the [pull request #350](https://github.com/bounswe/bounswe2022group5/pull/350). Self-assigned it.| 15 minutes |Pull request|
+|5|Opened the [pull request #351](https://github.com/bounswe/bounswe2022group5/pull/351). Self-assigned it.| 15 minutes |Pull request|
+|6|Finalized signup for mobile application making calls to the finalized API endpoints for member signup and doctor signup. | 2 hours |Pull request|
+|7|Opened the [pull request #354](https://github.com/bounswe/bounswe2022group5/pull/354). Self-assigned it.| 10 minutes |Pull request|
 
 
 </details>
