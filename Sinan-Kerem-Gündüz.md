@@ -254,4 +254,56 @@ Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in B
 |10|Created [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-1) for the demo of the website together with [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balcı) and [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol) in a meeting as issue [#266](https://github.com/bounswe/bounswe2022group5/issues/266) states. |75 minutes |Meeting & Documentation | 
 </details>
 
+<details>
+<summary> Week #5 (01/11/2022 - 07/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Has Written Executive Summary for the Milestone 1 together with [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)|45 minutes |Documentation|
+|2|Reviewed issue [#263](https://github.com/bounswe/bounswe2022group5/issues/263) for frontend code conventions|20 minutes|Review|
+|3|Took note in the Milestone 1 Presentation|20 minutes |Documentation|
+|4|Reviewed issue [#274](https://github.com/bounswe/bounswe2022group5/issues/274) for the communication plan of frontend team |10 minutes |Review|
+|5|Updated my personal wiki page | 5 minutes|Documentation|
+</details>
+
+<details>
+<summary> Week #6 (08/11/2022 - 14/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1)|120 minutes |Meeting|
+|2|Added notes that I have taken during presentation to [Milestone 1 Presentation Notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-1-Presentation-Notes) page as issue [#283](https://github.com/bounswe/bounswe2022group5/issues/283)states.|30 minutes|Documentation|
+|3|Updated my personal wiki page | 5 minutes|Documentation|
+</details>
+
+<details>
+<summary> Week #7 (15/11/2022 - 21/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1)|120 minutes |Meeting|
+|3|Updated my personal wiki page | 5 minutes|Documentation|
+</details>
+
+<details>
+<summary> Week #8 (22/11/2022 - 28/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1)|120 minutes |Meeting|
+|2|Started searching a text input component to be used in create-post page |30 minutes |Research|
+|2|Updated my personal wiki page | 5 minutes|Documentation|
+</details>
+
+<details>
+<summary> Week #9 (29/11/2022 - 05/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1)|120 minutes |Meeting|
+|2|Continued searching a text input component to be used in create-post page and found one as [React-Quill](https://www.npmjs.com/package/react-quill) |20 minutes |Research|
+|2|Updated my personal wiki page | 5 minutes|Documentation|
+</details>
+
+
 </details>
