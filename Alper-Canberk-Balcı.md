@@ -261,5 +261,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5|Implemented get doctor info API, and unit tests. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |2 hours|Coding|
 |6|Opened [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). Will prepare new scenarios for Milestone 2.|0 hours|Documentation|
 |7|Reviewed [Issue #305](https://github.com/bounswe/bounswe2022group5/issues/305).|10 minutes|Review|
+|8|I edit Sidebar time to time, will continue doing it, but priority is low.|10 minutes|Review|
 </details>
 
