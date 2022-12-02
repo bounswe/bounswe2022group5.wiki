@@ -277,6 +277,10 @@ Here is a photo of me 😊
 |5|Opened the [pull request #351](https://github.com/bounswe/bounswe2022group5/pull/351). Self-assigned it.| 15 minutes |Pull request|
 |6|Finalized signup for mobile application making calls to the finalized API endpoints for member signup and doctor signup. | 2 hours |Coding|
 |7|Opened the [pull request #354](https://github.com/bounswe/bounswe2022group5/pull/354). Self-assigned it.| 10 minutes |Pull request|
+|8|Opened the [issue #358](https://github.com/bounswe/bounswe2022group5/issues/358). Self-assigned it.|5 minutes|Documentation|
+|9|Opened the [issue #359](https://github.com/bounswe/bounswe2022group5/issues/359). Self-assigned it.|5 minutes|Documentation|
+|10|Opened the [issue #360](https://github.com/bounswe/bounswe2022group5/issues/360). Self-assigned it.|5 minutes|Documentation|
+|11|Attended the [Mobile Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-5).|1 hour|Meeting|
 
 
 </details>
