@@ -255,8 +255,11 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1), took the Meeting Notes according to the new changes (new agenda etc.). Uploaded to wiki and necessary places like sidebar. Edited it.|2.5 hours|Meeting, Documentation|
-|2|Reviewed the [Pull Request #355](https://github.com/bounswe/bounswe2022group5/pull/355#pullrequestreview-1201443894)|30 minutes|Review|
+|2|Reviewed and Merged the [Pull Request #355](https://github.com/bounswe/bounswe2022group5/pull/355#pullrequestreview-1201443894) and commented under the [Issue #353](https://github.com/bounswe/bounswe2022group5/issues/353). |1.5 hours|Review|
 |3|Read the [Pull Request #344](https://github.com/bounswe/bounswe2022group5/pull/344). left some comments|1 hour|Review|
-|4|Implemented get/update personal info APIs. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). Opened the [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |5 hours|Coding|
+|4|Implemented get/update personal info APIs, and unit tests. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). Opened the [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |5 hours|Coding|
+|5|Implemented get doctor info API, and unit tests. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |2 hours|Coding|
+|6|Opened [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). Will prepare new scenarios for Milestone 2.|0 hours|Documentation|
+|7|Reviewed [Issue #305](https://github.com/bounswe/bounswe2022group5/issues/305).|10 minutes|Review|
 </details>
 
