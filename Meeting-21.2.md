@@ -4,8 +4,8 @@
 
 |||
 |---|---|
-|Date|29/11/2022 15:10 - 17:00|
-|Platform|Cmpe Building, BM4, Lab Session|
+|Date|29/11/2022 17:10 - 18:30|
+|Platform|Discord - or, if we are available, in Cmpe Lounge|
 |Note Taker - Reviewer|Alper Canberk Balcı - Mehmet Emre Akbulut|
 
 ## Participants 
