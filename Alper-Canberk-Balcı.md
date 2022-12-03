@@ -262,5 +262,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |6|Opened [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). Will prepare new scenarios for Milestone 2.|0 hours|Documentation|
 |7|Reviewed [Issue #305](https://github.com/bounswe/bounswe2022group5/issues/305).|10 minutes|Review|
 |8|I edit Sidebar time to time, will continue doing it, but priority is low.|10 minutes|Review|
+|9|Reviewed the [Pull Request #378](https://github.com/bounswe/bounswe2022group5/pull/378#pullrequestreview-1203569087). |30 minutes|Review|
 </details>
 
