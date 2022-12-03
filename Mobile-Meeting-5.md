@@ -51,18 +51,18 @@
 
 |#|Task|Assignee|Task Deadline|Reviewer|Review Deadline|
 |---|---|---|---|---|---|
-|1|Overflow bug in the post reading page should be fixed.|Bengin|04.12.2022 12:00|Oğuzhan|04.12.2022 23:59|
-|2|Report button should be removed from the post reading page. Dropdowns for deleting and editing a post/article/comment should be added. Session activity and the logged-in user controls should be done in corresponding pages.|Bengin|18.11.2022 23:59|Halil|19.11.2022 12:00|
-|3|Drawer should be updated to show username of a member user or full name of a doctor user. Notifications and settings buttons should be removed.|Halil|04.12.2022 12:00|Oğuzhan|04.12.2022 23:59|
-|4|Necessary form fields should be added to the edit profile page.|Oğuzhan|04.12.2022 12:00|Bengin|04.12.2022 23:59|
-|5|Comment creation page should be created.|Kardelen|04.12.2022 12:00|Halil|04.12.2022 23:59|
-|6|API functions for getting all posts and articles in the home page should be created and connected to the home page. Pagination should be handled also.|Halil|04.12.2022 12:00|Kardelen|04.12.2022 23:59|
-|7|API functions for getting a single post and a function for getting a single article should be created. They should be connected to the home page also.|Halil|04.12.2022 12:00|Oğuzhan|04.12.2022 23:59|
-|8|API functions for upvote/downvote functionalities should be created. Necessary page connections to this function should be done.|Kardelen|04.12.2022 12:00|Bengin|04.12.2022 23:59|
-|9|API function for comment creation should be created. Necessary page connections to this function should be done.|Kardelen|04.12.2022 12:00|Halil|04.12.2022 23:59|
-|10|API functions for getting a user's upvotes, posts and comments should be created. Necessary page connections to these functions should be done.|Oğuzhan|04.12.2022 12:00|Kardelen|04.12.2022 23:59|
-|11|API functions for post/comment/article deletions should be created. Necessary page connections to these functions should be done.|Kardelen|04.12.2022 12:00|Bengin|04.12.2022 23:59|
-|12|A doctor profile page that can be reached by all users should be created.|Oğuzhan|04.12.2022 12:00|Kardelen|04.12.2022 23:59|
+|1|Overflow bug in the post reading page should be fixed.|Bengin|04.12.2022 21:00|Oğuzhan|05.12.2022 12:00|
+|2|Report button should be removed from the post reading page. Dropdowns for deleting and editing a post/article/comment should be added. Session activity and the logged-in user controls should be done in corresponding pages.|Bengin|18.11.2022 23:59|Halil|19.11.2022 21:00|
+|3|Drawer should be updated to show username of a member user or full name of a doctor user. Notifications and settings buttons should be removed.|Halil|04.12.2022 21:00|Oğuzhan|05.12.2022 12:00|
+|4|Necessary form fields should be added to the edit profile page.|Oğuzhan|04.12.2022 21:00|Bengin|05.12.2022 12:00|
+|5|Comment creation page should be created.|Kardelen|04.12.2022 21:00|Halil|05.12.2022 12:00|
+|6|API functions for getting all posts and articles in the home page should be created and connected to the home page. Pagination should be handled also.|Halil|04.12.2022 21:00|Kardelen|05.12.2022 12:00|
+|7|API functions for getting a single post and a function for getting a single article should be created. They should be connected to the home page also.|Halil|04.12.2022 21:00|Oğuzhan|05.12.2022 12:00|
+|8|API functions for upvote/downvote functionalities should be created. Necessary page connections to this function should be done.|Kardelen|04.12.2022 21:00|Bengin|05.12.2022 12:00|
+|9|API function for comment creation should be created. Necessary page connections to this function should be done.|Kardelen|04.12.2022 21:00|Halil|05.12.2022 12:00|
+|10|API functions for getting a user's upvotes, posts and comments should be created. Necessary page connections to these functions should be done.|Oğuzhan|04.12.2022 21:00|Kardelen|05.12.2022 12:00|
+|11|API functions for post/comment/article deletions should be created. Necessary page connections to these functions should be done.|Kardelen|04.12.2022 21:00|Bengin|05.12.2022 12:00|
+|12|A doctor profile page that can be reached by all users should be created.|Oğuzhan|04.12.2022 21:00|Kardelen|05.12.2022 12:00|
 
 ## Additional Notes
 - Screens and functions about the search functionality is not mentioned in this meeting. It will be considered in the following meetings.
