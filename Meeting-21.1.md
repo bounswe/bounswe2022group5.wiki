@@ -76,7 +76,10 @@ A. Reporting each task performed by each team last week. A quick review and info
 |4| [Frontend] Add necessary create and redirect buttons in homepage and navbar  | Sinan Kerem Gündüz | 04/12/2022 21:00 | Frontend | 05/12/2022 12:00 |
 |5| [Frontend] Adding functionalities to the Profile Page | Yavuz Samet Topcuoglu | 04/12/2022 21:00 | Burak Mert | 05/12/2022 12:00 |
 |6| [Frontend] Display Post and Articles that are fetched from backend  | Yavuz Samet Topcuoglu | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
-
+|7| [Mobile] Fixing bugs in the post/article reading pages | Baver Bengin Bestas | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
+|8| [Mobile] API functions in the home page | Halil Burak Pala | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
+|9| [Mobile] API functions in the post/article reading pages | Kardelen Demiral | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
+|10| [Mobile] Profile page improvements | Engin Oguzhan Senol| 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
 ## Next Meeting Info
 
 |||
