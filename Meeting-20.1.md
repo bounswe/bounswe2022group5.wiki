@@ -60,7 +60,7 @@
 |2| [Mobile] Post and Comments page | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
 |2| [Frontend] Create Post page | Burak Mert | 29.11.2022 12.00 | Yavuz Samet Topçuoğlu, Ozan Kılıç | 29.11.2022 15.00 |
 |2| [Frontend] Create Create-Post page | Sinan Kerem Gündüz | 04.12.2022 12.00 | Burak Mert | 05.12.2022 15.00 |
-|2| [Frontend] Profile Page | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
+|2| [Frontend] Profile Page | Yavuz Samet Topcuoglu | 04.12.2022 12.00 | Ozan Kilic | 05.12.2022 15.00 |
 |2| [Backend] Upvote, Downvote Posts, articles, comments. | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
 |2| [Backend] API Documentation | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
 |2| E-mail verification, forgot password | Assignee Name | Deadline Date | Reviewer Name | Deadline Date |
