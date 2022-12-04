@@ -289,7 +289,7 @@ Here is a photo of me 😊
 |17|Opened the [issue #393](https://github.com/bounswe/bounswe2022group5/issues/393). Self-assigned it.|5 minutes|Documentation|
 |18|Implemented Upvote/Downvote functionality for post/article/comment. | 2 hours |Coding|
 |19|Revised create post and create article API caller functions since the endpoints are changed. | 1 hour |Coding|
-|20|Opened the [pull request #368](https://github.com/bounswe/bounswe2022group5/pull/393). Self-assigned it.| 15 minutes |Pull request|
+|20|Opened the [pull request #395](https://github.com/bounswe/bounswe2022group5/pull/395). Self-assigned it.| 15 minutes |Pull request|
 
 
 
