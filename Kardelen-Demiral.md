@@ -284,6 +284,7 @@ Here is a photo of me 😊
 |12|Implemented the API caller functions for Article/Post/Comment Upvote/Downvote, Post Comment and Article/Post/Comment Delete. | 2 hours |Coding|
 |13|Created the comment create page. Connected comment create API to the comment button on the post view page. | 1 hour |Coding|
 |14|Opened the [pull request #368](https://github.com/bounswe/bounswe2022group5/pull/368). Self-assigned it.| 15 minutes |Pull request|
+|15|Reviewed and merged the [pull request #380](https://github.com/bounswe/bounswe2022group5/pull/380).| 20 minutes |Review|
 
 
 
