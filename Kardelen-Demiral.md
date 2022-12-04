@@ -286,6 +286,10 @@ Here is a photo of me 😊
 |14|Opened the [pull request #368](https://github.com/bounswe/bounswe2022group5/pull/368). Self-assigned it.| 15 minutes |Pull request|
 |15|Reviewed and merged the [pull request #380](https://github.com/bounswe/bounswe2022group5/pull/380).| 20 minutes |Review|
 |16|Reviewed and merged the [pull request #390](https://github.com/bounswe/bounswe2022group5/pull/390).| 20 minutes |Review|
+|17|Opened the [issue #393](https://github.com/bounswe/bounswe2022group5/issues/393). Self-assigned it.|5 minutes|Documentation|
+|18|Implemented Upvote/Downvote functionality for post/article/comment. | 2 hours |Coding|
+|19|Revised create post and create article API caller functions since the endpoints are changed. | 1 hour |Coding|
+
 
 
 
