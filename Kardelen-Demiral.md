@@ -294,6 +294,8 @@ Here is a photo of me 😊
 |22|Reviewed and merged the [pull request #410](https://github.com/bounswe/bounswe2022group5/pull/410).| 25 minutes |Review|
 |23|Implemented the article/comment/post upvote/downvote functionality.| 2 hours |Coding|
 |24|Opened the [pull request #415](https://github.com/bounswe/bounswe2022group5/pull/415). Self-assigned it.| 15 minutes |Pull request|
+|25|Implemented the article/post delete functionality.| 1 hour |Coding|
+|26|Opened the [pull request #419](https://github.com/bounswe/bounswe2022group5/pull/419). Self-assigned it.| 15 minutes |Pull request|
 
 
 
