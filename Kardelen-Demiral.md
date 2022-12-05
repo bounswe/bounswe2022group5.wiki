@@ -284,19 +284,20 @@ Here is a photo of me 😊
 |12|Implemented the API caller functions for Article/Post/Comment Upvote/Downvote, Post Comment and Article/Post/Comment Delete. | 2 hours |Coding|
 |13|Created the comment create page. Connected comment create API to the comment button on the post view page. | 1 hour |Coding|
 |14|Opened the [pull request #368](https://github.com/bounswe/bounswe2022group5/pull/368). Self-assigned it.| 15 minutes |Pull request|
-|15|Reviewed and merged the [pull request #380](https://github.com/bounswe/bounswe2022group5/pull/380).| 20 minutes |Review|
-|16|Reviewed and merged the [pull request #390](https://github.com/bounswe/bounswe2022group5/pull/390).| 20 minutes |Review|
+|15|Reviewed and merged the [pull request #380](https://github.com/bounswe/bounswe2022group5/pull/380).| 10 minutes |Review|
+|16|Reviewed and merged the [pull request #390](https://github.com/bounswe/bounswe2022group5/pull/390).| 10 minutes |Review|
 |17|Opened the [issue #393](https://github.com/bounswe/bounswe2022group5/issues/393). Self-assigned it.|5 minutes|Documentation|
 |18|Implemented Upvote/Downvote functionality for post/article/comment. | 2 hours |Coding|
 |19|Revised create post and create article API caller functions since the endpoints are changed. | 1 hour |Coding|
 |20|Opened the [pull request #395](https://github.com/bounswe/bounswe2022group5/pull/395). Self-assigned it.| 15 minutes |Pull request|
-|21|Reviewed and merged the [pull request #400](https://github.com/bounswe/bounswe2022group5/pull/400).| 25 minutes |Review|
-|22|Reviewed and merged the [pull request #410](https://github.com/bounswe/bounswe2022group5/pull/410).| 25 minutes |Review|
+|21|Reviewed and merged the [pull request #400](https://github.com/bounswe/bounswe2022group5/pull/400).| 10 minutes |Review|
+|22|Reviewed and merged the [pull request #410](https://github.com/bounswe/bounswe2022group5/pull/410).| 15 minutes |Review|
 |23|Implemented the article/comment/post upvote/downvote functionality.| 2 hours |Coding|
-|24|Opened the [pull request #415](https://github.com/bounswe/bounswe2022group5/pull/415). Self-assigned it.| 15 minutes |Pull request|
+|24|Opened the [pull request #415](https://github.com/bounswe/bounswe2022group5/pull/415). Self-assigned it.| 10 minutes |Pull request|
 |25|Implemented the article/post delete functionality.| 1 hour |Coding|
 |26|Opened the [pull request #419](https://github.com/bounswe/bounswe2022group5/pull/419). Self-assigned it.| 15 minutes |Pull request|
 |27|Reviewed the [issue #401](https://github.com/bounswe/bounswe2022group5/issues/401). | 10 minutes |Review|
+|28|Reviewed and merged the [pull request #420](https://github.com/bounswe/bounswe2022group5/pull/420).| 10 minutes |Review|
 
 
 
