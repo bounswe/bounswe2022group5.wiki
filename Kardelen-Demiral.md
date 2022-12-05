@@ -290,6 +290,7 @@ Here is a photo of me 😊
 |18|Implemented Upvote/Downvote functionality for post/article/comment. | 2 hours |Coding|
 |19|Revised create post and create article API caller functions since the endpoints are changed. | 1 hour |Coding|
 |20|Opened the [pull request #395](https://github.com/bounswe/bounswe2022group5/pull/395). Self-assigned it.| 15 minutes |Pull request|
+|16|Reviewed and merged the [pull request #400](https://github.com/bounswe/bounswe2022group5/pull/400).| 25 minutes |Review|
 
 
 
