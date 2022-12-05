@@ -3,54 +3,37 @@
 
 ## User and Their Persona
 * **Photo** 
-<img widht=200 height=200 src="https://user-images.githubusercontent.com/74511892/205698494-d015afe9-8ec9-45a5-8e8b-2d1e2ca4914f.jpeg">
+<img widht=200 height=200 src="https://user-images.githubusercontent.com/47902320/205707151-6183fc09-afa1-471d-aa96-5df39698daf8.png">
 
-* **Name**: Elsa Long
-* **Age**: 36
-* **Job**: Kindergarten Teacher
+* **Name**: Mehmet Keser
+* **Age**: 28
+* **Job**: Butcher 
 
-* **Elsa's Story**:
-    * Elsa has recently observed that the number of children in her class who are sick is increasing.
-    * She thinks most of them have the flu.
-    * She wants to search the internet if anyone has experienced similar situations.
+* **Mehmet's Story**:
+    * Mehmet had played in a football match where he injured his ankle.
+    * He went to the hospital and had a CT scan of the ankle. Doctors didn't find any bone fracture.
+    * He is in a lot of pain and he wants to get another opinion from the doctors by sharing his situation on our app.
 
 ## Preconditions
-* Elsa is registered the website already.
+* Mehmet is already registered to the website already.
 
 ## Goals
-* Elsa aims to see the posts about kid flue on the website.
-* Elsa aims to read articles on the website about flu epidemic among children.
+* Mehmet aims to log in to the website.
+* Mehmet aims to search similar posts to his condition.
+* Mehmet aims to create a post while uploading CT scans of his ankle.
 
 
 ## Actions
-**1.** Elsa logins 
+**1.** Mehmet logs in to the website.
 
-**2.** Elsa scrolls the posts in forum and click one of them.
+**2.** Mehmet searches posts with keywords: `ankle twist`.
 
-**3.** She writes the search bar the keywords she want to search: `flu epidemic among children`.
+**3.** Then, he creates a post with a title, body, CT scans of his ankle, use my location button, tag and category adding.
 
-**4.** She clicks the post shown up.  
-
-**5.** She reads the post and decided to write a comment.  
-
-**6.** She shares that she also observe an increase.
-
-**7.** She upvotes the comment of doctor and goes to forum again.
-
-**8.** She wants to read some articles about this topic and goes the forum page.
-
-**9.** She sees an article on top and click on it.
-
-**10.** She reads the article and understands the reason of increase.
 
 
 ## Acceptance Criteria
-- **1.1.1.2.1** Members shall be able to sign-in to the system using their username or e-mail and their password.  
 - **1.1.1.2.1** Registered users shall be able to sign-out.  
-- **1.1.2.3.5** Users shall be able to read articles.
-- **1.1.2.3.7** Registered users shall be able to upvote or downvote an article.  
-
-
 
 
 
