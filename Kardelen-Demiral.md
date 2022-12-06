@@ -300,6 +300,12 @@ Here is a photo of me 😊
 |28|Reviewed and merged the [pull request #420](https://github.com/bounswe/bounswe2022group5/pull/420).| 10 minutes |Review|
 |29|Reviewed and merged the [pull request #427](https://github.com/bounswe/bounswe2022group5/pull/427).| 10 minutes |Review|
 
+### Week 10 (6/12/2022 - 12/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Took notes during the Customer Milestone 2 Presentation.|20 minutes|Documentation|
+|2|Prepared the [User Interface/User Experience](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#user-interface--user-experience) section for mobile in the Milestone 2 Report.|1 hour 30 minutes |Documentation|
 
 
 
