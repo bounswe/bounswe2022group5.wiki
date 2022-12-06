@@ -52,5 +52,52 @@ I'm Ozan. I am a senior student in computer science department at Boğaziçi Uni
 |5|Weekly efforts are written.  |50 minutes |Documentation|
 |6|Individual contributions for Milestone 1 are added to deliverables.   |60 minutes |Documentation|
 
+## Week5 (01/11/2022 - 07/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Meeting with frontend team [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-2). | 2 hours | Communication | 
+| 2 | Learning react. | 3 hours | Learning | 
+| 3 | Communication plans for frontend created [issue](https://github.com/bounswe/bounswe2022group5/issues/274) | 30mins | Documentation
+
+
+
+## Week6 (08/11/2022 - 14/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Started to learn how to send request and get response with react. | 2 hours | Learning |
+
+
+## Week7 (15/11/2022 - 21/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Meeting with team [Meeting19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). | 2 hours | Communication |
+| 2 | Forum page improvement task opened and started to work on it[issue](https://github.com/bounswe/bounswe2022group5/issues/302). | 1 hour | Implementation
+| 3 | Adding categories to the sidebar task created and started to work on it [issue](https://github.com/bounswe/bounswe2022group5/issues/301) | 2 hours | Implementation |
+
+
+## Week8 (22/11/2022 - 28/11/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Meeting with team [Meeting20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1). | 2 hours | Communication |
+| 2 | Learning hooks structure in react. | 3 hours | Learning
+
+
+## Week9 (29/11/2022 - 06/12/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Pagination for posts and articles in homepage is implemented [issue](https://github.com/bounswe/bounswe2022group5/issues/367) | 2 hours | Implementation | 
+| 2 | Reviewed and commented the [issue](https://github.com/bounswe/bounswe2022group5/issues/288) | 30 mins | Review |
+| 3 | Finishing the tasks of the [issue](https://github.com/bounswe/bounswe2022group5/issues/302) | 1 hour | Implementation |
+| 4 | Reviewing the discussion thread page [issue](https://github.com/bounswe/bounswe2022group5/pull/349) | 15 mins | Review |
+| 5 | Reviewing the adding button to navbar and homepage [PR](https://github.com/bounswe/bounswe2022group5/pull/372) | 30 mins | Review |
+| 6 | Reviewing the article creation [PR](https://github.com/bounswe/bounswe2022group5/pull/373) | 15 mins | Review |
+| 7 | Reviewing article display page at [PR](https://github.com/bounswe/bounswe2022group5/pull/392) | 20 mins | Review |
+| 8 | Reviewing label functionality branch at [PR](https://github.com/bounswe/bounswe2022group5/issues/416) | 30 mins | Review |
+| 9 | Finishing implementation of responsive categories box. [PR](https://github.com/bounswe/bounswe2022group5/pull/397) | 1 hour | Implementation |
 
 </details>
