@@ -298,6 +298,7 @@ Here is a photo of me 😊
 |26|Opened the [pull request #419](https://github.com/bounswe/bounswe2022group5/pull/419). Self-assigned it.| 15 minutes |Pull request|
 |27|Reviewed the [issue #401](https://github.com/bounswe/bounswe2022group5/issues/401). | 10 minutes |Review|
 |28|Reviewed and merged the [pull request #420](https://github.com/bounswe/bounswe2022group5/pull/420).| 10 minutes |Review|
+|29|Reviewed and merged the [pull request #427](https://github.com/bounswe/bounswe2022group5/pull/427).| 10 minutes |Review|
 
 
 
