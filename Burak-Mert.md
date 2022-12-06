@@ -220,4 +220,23 @@ Hi! I am a junior computer engineering student at Boğaziçi University. I also 
 | 5 | Opened the [pull request #349](https://github.com/bounswe/bounswe2022group5/pull/349). Self-assigned it. | 10 minutes | Documentation |
 
 
+
+## Week9 (29/11/2022 - 05/12/2022):</h2>
+
+| #  | Task | Duration | Type of Work |
+| :---: | :---: | :---: | :---: |
+| 1 | Participating [Meeting21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). | 2 hours | Communication |
+| 2 | Opened the [issue #364](https://github.com/bounswe/bounswe2022group5/issues/364). Self-assigned it. | 10 minutes | Documentation |
+| 3 | Opened the [issue #374](https://github.com/bounswe/bounswe2022group5/issues/374). Self-assigned it. | 10 minutes | Documentation |
+| 4 | Implementing geolocation features of discussion thread page. I enabled adding geolocation information while sharing a comment | 3 hours | Implementation |
+| 5 | Adding a google maps link to show geolocation information of a post and its comments | 2 hours | Implementation |
+| 6 | Implementing article display page to show article and its upvote/downvote functionality. | 3 hours | Implementation |
+| 7 | Debugging about geolocation functionality of the discussion thread page. | 1.5 hours | Debugging |
+| 8 | Improving styling of some frontend pages. | 5 hours | Implementation |
+| 9 | Creating a new AWS instance to deploy frontend application because free tier of the last account we used is finished. | 5 hours | Implementation |
+| 10 | Opening the [pull request #375](https://github.com/bounswe/bounswe2022group5/pull/375). Self-assigned it. | 10 minutes | Documentation |
+| 11 | Opening the [pull request #392](https://github.com/bounswe/bounswe2022group5/pull/392). Self-assigned it. | 10 minutes | Documentation |
+| 12 | Reviewing the [pull request #424](https://github.com/bounswe/bounswe2022group5/pull/424), [pull request #405](https://github.com/bounswe/bounswe2022group5/pull/405). | 1 hours | Documentation |
+
+
 </details>
