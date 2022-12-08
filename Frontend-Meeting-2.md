@@ -4,7 +4,7 @@
 
 |||
 |---|---|
-|Date|19/10/2022 21:00 - 21:40|
+|Date|9/11/2022 21:00 - 21:40|
 |Platform|Discord|
 |Note Taker|Yavuz Samet Topcuoglu|
 
@@ -51,5 +51,5 @@
 
 |||
 |---|---|
-|Date|16/10/2022 21:00 - 22:30|
+|Date|16/11/2022 21:00 - 22:30|
 |Platform|Discord|
