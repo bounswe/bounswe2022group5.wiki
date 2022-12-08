@@ -253,7 +253,73 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 </details>
 
 
+<details>
+<summary>Week #6 (8/11/2022 - 14/11/2022):</summary>
 
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).  |110 minutes  |Meeting|
+|2|Opened [issue #288](https://github.com/bounswe/bounswe2022group5/issues/288) to initialize the profile page for the registered users. |10 minutes  |Documentation|
+|3|Started to work on the profile page. |180 minutes |Coding|
+|4|Attended [Frontend Meeting 2](https://github.com/bounswe/bounswe2022group5/wiki/Frontend-Meeting-2) and took notes. The workload is discussed between group members and the tasks are divided for certain. |40 minutes |Meeting|
+</details>
+
+
+<details>
+<summary>Week #7 (15/11/2022 - 21/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).  |110 minutes  |Meeting|
+|2|Continued to work on the profile page. |100 minutes |Research|
+</details>
+
+
+<details>
+<summary>Week #8 (22/11/2022 - 28/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1).  |110 minutes  |Meeting|
+|2|Continued to work on the profile page and necessary components are discussed with Burak Mert. |120 minutes |Research and Discussion|
+</details>
+
+<details>
+<summary>Week #9 (29/11/2022 - 05/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attented [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).  |110 minutes  |Meeting|
+|2|Opened [issue #370](https://github.com/bounswe/bounswe2022group5/issues/370) to add the functionalities to the profile page for the registered users. |10 minutes  |Documentation|
+|3|Continued to work on the profile page and further functionalities are added with respect to previous research and discussion. |240 minutes |Coding|
+|4|Posts and Articles fetched from backend, and displayed in necessary parts of the web app. |80 minutes |Coding|
+|5|Opened [issue #401](https://github.com/bounswe/bounswe2022group5/issues/401) to inform the other team members about the logo and text designs chosen by the frontend team and created by me. |5 minutes  |Documentation|
+|6|Opened [issue #404](https://github.com/bounswe/bounswe2022group5/issues/404) to fix the bugs in the buttons. |5 minutes  |Documentation|
+|7|Navigation errors are handled. |30 minutes |Coding|
+|8|Opened [issue #406](https://github.com/bounswe/bounswe2022group5/issues/406) to add category selection to the post creation page. |5 minutes  |Documentation|
+|9|Added category selection to the post creation page. |45 minutes |Coding and Research|
+|10|Opened [issue #413](https://github.com/bounswe/bounswe2022group5/issues/413) to fix the bugs homepage. |5 minutes  |Documentation|
+|11|Disabled the voting functionality of the post and articles for the guest users. |20 minutes |Coding|
+|12|Opened [issue #416](https://github.com/bounswe/bounswe2022group5/issues/416) to add label addition to the post creation page. |5 minutes  |Documentation|
+|13|Added label addition to the post creation page. |90 minutes |Coding and Research|
+|14|Opened [issue #423](https://github.com/bounswe/bounswe2022group5/issues/423) to make the final touches to the profile page. |5 minutes  |Documentation|
+|15|Final improvements are made to the profile page with respect to inputs coming from team members. |70 minutes |Coding and Research|
+|16|Opened pull requests [#356](https://github.com/bounswe/bounswe2022group5/pull/356), [#384](https://github.com/bounswe/bounswe2022group5/pull/384), [#405](https://github.com/bounswe/bounswe2022group5/pull/405), [#407](https://github.com/bounswe/bounswe2022group5/pull/407), [#414](https://github.com/bounswe/bounswe2022group5/pull/414), [#417](https://github.com/bounswe/bounswe2022group5/pull/417), [#424](https://github.com/bounswe/bounswe2022group5/pull/424). |45 minutes |Documentation|
+|17|Reviewed issues and their pull requests. [#323](https://github.com/bounswe/bounswe2022group5/issues/323) and [#349](https://github.com/bounswe/bounswe2022group5/pull/349), [#367](https://github.com/bounswe/bounswe2022group5/issues/367) and [#369](https://github.com/bounswe/bounswe2022group5/pull/369), [#364](https://github.com/bounswe/bounswe2022group5/issues/364) and [#375](https://github.com/bounswe/bounswe2022group5/pull/375), [#302](https://github.com/bounswe/bounswe2022group5/issues/302) and [#385](https://github.com/bounswe/bounswe2022group5/pull/385), [#301](https://github.com/bounswe/bounswe2022group5/issues/301) and [#397](https://github.com/bounswe/bounswe2022group5/pull/397).  |60 minutes |Review|
+
+
+</details>
+
+<details>
+<summary>Week #10 (6/12/2022 - 12/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Attended Milestone 2 Presentations and gave feedback.  |180 minutes  |Meeting|
+|2|Updated weekly efforts.  |50 minutes |Documentation|
+|3|Documented my individual contributions for the Milestone 2 deliverables.  |50 minutes |Documentation|
+|4|Take screenshots of the web app and linked them with the code URLs and added these pieces of information to the Milestone 2 Deliverables.  |50 minutes |Documentation|
+</details>
 
 </details>
 
