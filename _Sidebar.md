@@ -110,6 +110,7 @@
 - [Customer Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-4)
 - [Customer Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5)
 - [Milestone 1 Presentation Notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-1-Presentation-Notes)
+- [Milestone 2 Presentation Notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes)
 ### 📌 Project
 - [Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Requirements)
 - [Scenario 1 for CMPE451:Milestone 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-1)
