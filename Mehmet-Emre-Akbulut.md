@@ -163,29 +163,30 @@ Week #11 (10/05/2022 - 16/05/2022):
 
 <summary> Weekly Personal Efforts For CMPE451 </summary>
 
-
-### Week 1 (04/10/2022 - 10/10/2022)
+<details>
+<summary> Week 1 (04/10/2022 - 10/10/2022): </summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 13.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-13.1).|90 minutes|Meeting|
 |2|Opened issue and self-assigned: [Issue #170](https://github.com/bounswe/bounswe2022group5/issues/170)|10 minutes|Documentation|
 |3|Revised Scenarios and Mockups. Preconditions and goals were not very clear. Adding some new preconditions and goals to the scenarios. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)   |30 minutes |Documentation|
-|5|Revised and took some notes about requirements. |120 minutes |Documentation|
+|4|Revised and took some notes about requirements. |120 minutes |Documentation|
 |5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
-
-### Week 2 (11/10/2022 - 17/10/2022)
+</details>
+<details>
+<summary> Week 2 (11/10/2022 - 17/10/2022): </summary> 
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 14.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1).|90 minutes|Meeting|
 |2|Opened issue and self-assigned: [Issue #182](https://github.com/bounswe/bounswe2022group5/issues/182)|10 minutes|Documentation|
 |3|Revised Scenarios and Mockups. See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1),[Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2),[Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)  5 |30 minutes |Documentation|
-|5|Revised and took some notes about requirements. |120 minutes |Documentation|
+|4|Revised and took some notes about requirements. |120 minutes |Documentation|
 |5|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
-
-
-### Week 3 (18/10/2022 - 24/10/2022)
+</details>
+<details>
+<summary> Week 3 (18/10/2022 - 24/10/2022):</summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -200,8 +201,89 @@ Week #11 (10/05/2022 - 16/05/2022):
 |9|Documented API Documentation for Signup |120 minutes |Documentation|
 |10|Opened a wiki page for Tech Stack of the project|120 minutes |Documentation|
 |11|Updated [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Mehmet-Emre-Akbulut). |30 minutes |Documentation|
+</details>
+<details>
+<summary> Week #4 (25/10/2022 - 31/10/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 16.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-16.1)|110 minutes |Meeting|
+|2|Continued Auth Endpoints|120 minutes|Research|
+|3|Implemented Login and Signup Endpoint[issue #218](https://github.com/bounswe/bounswe2022group5/issues/218)|200 minutes |Implementation|
+|4|Opened PR [#219](https://github.com/bounswe/bounswe2022group5/pull/219) related with the issue [#218](https://github.com/bounswe/bounswe2022group5/issues/218) which is the implementation of Login and Signup|20 Minutes|Implementation|
+|5|Implementing and Documenting `me` endpoint[#236](https://github.com/bounswe/bounswe2022group5/issues/236) |210 minutes |Implementation |
+|6|Enabling CORS Header for project [#238](https://github.com/bounswe/bounswe2022group5/issues/238) |210 minutes |Implementation, Documentation |
+|7|Opened PR [#239](https://github.com/bounswe/bounswe2022group5/pull/239) related with issue [#238](https://github.com/bounswe/bounswe2022group5/issues/238) |20 minutes| Implementation |
+|8|Opened a PR [#242](https://github.com/bounswe/bounswe2022group5/pull/242) related with issue [#236](https://github.com/bounswe/bounswe2022group5/issues/236) |10 minutes| Implementation |
+|9|Creating Scenario 1 for Milestone 1[#268](https://github.com/bounswe/bounswe2022group5/pull/268)for demo of Milestone 1 together with [Yavuz Samet Topçuoğlu](https://github.com/bounswe/bounswe2022group5/wiki/Yavuz-Samet-Topcuoglu) and [Halil Burak Pala](https://github.com/bounswe/bounswe2022group5/wiki/Halil-Burak-Pala)|200 minutes| Documentation |
+</details>
+
+<details>
+<summary> Week #5 (01/11/2022 - 07/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Has Written Evaluation of Status of Deliverables (https://github.com/bounswe/bounswe2022group5/issues/285) for the Milestone 1 | 45 minutes |Documentation|
+|2|Presented Demo of Application|20 minutes |Documentation|
+</details>
+
+<details>
+<summary> Week #6 (08/11/2022 - 14/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1)|120 minutes |Meeting|
+|2|Discussed feedback of teammates about presentation [Milestone 1 Presentation Notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-1-Presentation-Notes)|30 minutes|Documentation|
+</details>
+
+<details>
+<summary> Week #7 (15/11/2022 - 21/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1)|120 minutes |Meeting|
+|2|Researched and improved deploying pipelines |120 minutes|Research|
+|3|Implemented Post Create, Read, Update and Delete Endpoints [issue #290](https://github.com/bounswe/bounswe2022group5/issues/290)|240 minutes |Implementation|
+|4|Opened PR [#291](https://github.com/bounswe/bounswe2022group5/pull/291) related with the issue [#290](https://github.com/bounswe/bounswe2022group5/issues/290) which is the implementation of Post Endpoints|20 Minutes|Implementation|
+|5|Implemented Article Create, Read, Update and Delete Endpoints [issue #303](https://github.com/bounswe/bounswe2022group5/issues/303)|240 minutes |Implementation|
+|6|Opened PR [#304](https://github.com/bounswe/bounswe2022group5/pull/304) related with the issue [#290](https://github.com/bounswe/bounswe2022group5/issues/303) which is the implementation of Post Endpoints|20 Minutes|Implementation|
+|7|Revising Auth APIs[issue #309](https://github.com/bounswe/bounswe2022group5/issues/309)|240 minutes |Implementation|
+|8|Opened PR [#311](https://github.com/bounswe/bounswe2022group5/pull/311) related with the issue [#309](https://github.com/bounswe/bounswe2022group5/issues/290) which is the revising of Auth APIs|20 Minutes|Implementation|
+
+</details>
+
+<details>
+<summary> Week #8 (22/11/2022 - 28/11/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1)|120 minutes |Meeting|
+|2|Researched and improved deploying pipelines |120 minutes|Research|
+|3|Extending Upvote-Downvote API for Comments [issue #324](https://github.com/bounswe/bounswe2022group5/issues/324)|240 minutes |Implementation|
+|4|Opened PR [#328](https://github.com/bounswe/bounswe2022group5/pull/328) related with the issue [#324](https://github.com/bounswe/bounswe2022group5/issues/324) which is the implementation of Post Endpoints|20 Minutes|Implementation|
+|5|Fixed Post and Article Endpoints[issue #338](https://github.com/bounswe/bounswe2022group5/issues/303)|240 minutes |Implementation|
+|6|Opened PR [#344](https://github.com/bounswe/bounswe2022group5/pull/344) related with the issue [#338](https://github.com/bounswe/bounswe2022group5/issues/338) which is the fixing bugs of  of Post and Article Endpoints|20 Minutes|Implementation|
+|7|Opened PR [#348](https://github.com/bounswe/bounswe2022group5/pull/348) related with the issue [#338](https://github.com/bounswe/bounswe2022group5/issues/338) which is adding voting info to Post and Article Endpoints|20 Minutes|Implementation|
+</details>
+
+<details>
+<summary> Week #9 (29/11/2022 - 05/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1)|120 minutes |Meeting|
+|2|Formatting responses of APIs [issue #366](https://github.com/bounswe/bounswe2022group5/issues/366)|240 minutes |Implementation|
+|3|Opened PR [#378](https://github.com/bounswe/bounswe2022group5/pull/378) related with the issue [#366](https://github.com/bounswe/bounswe2022group5/issues/366) which is improving response formats |20 Minutes|Implementation|
+|4|Opened PR [#379](https://github.com/bounswe/bounswe2022group5/pull/379) related with the issue [#366](https://github.com/bounswe/bounswe2022group5/issues/366) which is improving response formats |20 Minutes|Implementation|
+|5|Opened PR [#381](https://github.com/bounswe/bounswe2022group5/pull/381) related with the issue [#366](https://github.com/bounswe/bounswe2022group5/issues/366) which is improving response formats |20 Minutes|Implementation|
+|6|Implementing Catalog and Labels in backend [issue #383](https://github.com/bounswe/bounswe2022group5/issues/383)|240 minutes |Implementation|
+|7|Opened PR [#403](https://github.com/bounswe/bounswe2022group5/pull/378) related with the issue [#383](https://github.com/bounswe/bounswe2022group5/issues/383) which is improving response formats |20 Minutes|Implementation|
+|8|Created [Annotation Mockup](https://github.com/bounswe/bounswe2022group5/wiki/Annotation-Mockup) for presentation|20 Minutes|Documentation|
+|9|Created scenarios together with [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balcı) and [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)  for presentation|20 Minutes|Documentation|
+</details>
 
 
+</details>
 </details>
 
 
