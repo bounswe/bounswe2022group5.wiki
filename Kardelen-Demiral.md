@@ -306,7 +306,7 @@ Here is a photo of me 😊
 |---|---|---|---|
 |1|Took notes during the Customer Milestone 2 Presentation.|20 minutes|Documentation|
 |2|Prepared the [User Interface/User Experience](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#user-interface--user-experience) section for mobile in the Milestone 2 Report.|1 hour 30 minutes |Documentation|
-
+|3|Opened the [issue #428](https://github.com/bounswe/bounswe2022group5/issues/428). Self-assigned it.|5 minutes|Documentation|
 
 
 
