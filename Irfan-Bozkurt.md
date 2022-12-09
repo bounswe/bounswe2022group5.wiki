@@ -33,7 +33,6 @@ irfanbozkurt123@gmail.com
 
 |Task|
 |---|
-|I was very very sick this week =\
 |Attended [the weekly](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-14.1)
 |Kept myself up-to-date with the team
 
@@ -73,7 +72,7 @@ irfanbozkurt123@gmail.com
 
 <details>
 
-<summary> Week 5: 01/10/2022 - 07/10/2022</summary>
+<summary> Week 5: 01/11/2022 - 07/11/2022</summary>
 
 |Task|
 |---|
@@ -84,18 +83,18 @@ irfanbozkurt123@gmail.com
 
 <details>
 
-<summary> Week 6: 08/10/2022 - 14/10/2022</summary>
+<summary> Week 6: 08/11/2022 - 14/11/2022</summary>
 
 |Task|
 |---|
 |Attended the [Backend Meeting 1.3](https://github.com/bounswe/bounswe2022group5/wiki/Backend-Meeting-1.3) about [this issue](https://github.com/bounswe/bounswe2022group5/issues/292). During the meeting designed the new schemas.
-|Sick week...
+|Attended the [Customer Meeting](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meeting-5)
 
 </details>
 
 <details>
 
-<summary> Week 7: 15/10/2022 - 21/10/2022</summary>
+<summary> Week 7: 15/11/2022 - 21/11/2022</summary>
 
 |Task|
 |---|
@@ -112,14 +111,33 @@ irfanbozkurt123@gmail.com
 
 <details>
 
-<summary> Week 8: 22/10/2022 - 28/10/2022</summary>
+<summary> Week 8: 22/11/2022 - 28/11/2022</summary>
 
 |Task|
 |---|
+|Attended [weekly meeting](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1)
 |Reviewed and closed [this issue](https://github.com/bounswe/bounswe2022group5/issues/292)
 |Peer-coded, tested, and reviewed: [issue](https://github.com/bounswe/bounswe2022group5/issues/313) and [PR](https://github.com/bounswe/bounswe2022group5/pull/331)
 |Written "get posts of a user" endpoint. [issue](https://github.com/bounswe/bounswe2022group5/issues/332), [PR](https://github.com/bounswe/bounswe2022group5/pull/333), and [wiki](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#:~:text=Get%20Posts%20of%20a%20User%20with%20Pagination)
 |Written "get upvotes (post) of a user" endpoint. [issue](https://github.com/bounswe/bounswe2022group5/issues/334), [PR](https://github.com/bounswe/bounswe2022group5/pull/335), and [wiki](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#get-posts-that-were-upvoted-by-a-user)
 |Written "get upvotes (articles) of a user" endpoint. [issue](https://github.com/bounswe/bounswe2022group5/issues/336), [PR](https://github.com/bounswe/bounswe2022group5/pull/337), and [wiki](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#get-articles-that-were-upvoted-by-a-user)
+
+</details>
+
+
+<details>
+
+<summary> Week 9: 29/11/2022 - 6/12/2022</summary>
+
+|Task|
+|---|
+|Performed deployment several times.
+|Read [this issue](https://github.com/bounswe/bounswe2022group5/issues/353) and [this PR](https://github.com/bounswe/bounswe2022group5/pull/355), but wasn't available at time to review.
+|Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/379)
+|Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/381)
+|Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/403)
+|Attended the [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes)
+|Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
+|Been a hard week. Not feeling my best
 
 </details>
