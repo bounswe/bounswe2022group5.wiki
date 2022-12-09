@@ -162,4 +162,39 @@ My E-Mail: bestasbengin@gmail.com
 |15|I merged the [pull request #273](https://github.com/bounswe/bounswe2022group5/pull/273) after reviewing it.|20 Minutes|Pull Request|
 |16|I prepared my individual responsibility at [Milestone 1 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_1/M1_Report_Group5.md).|1 Hour|Documentation|
 
+## Week 5 (01.11.2022 - 07.11.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|For the upcoming mobile issues, I have researched about flutter widgets and how to use them-when to use them.|1 Hour|Research|
+|2|At [#185](https://github.com/bounswe/bounswe2022group5/issues/185), I thought about the names, and wrote about my opinion on the name of application 'Hippocrates'.|30 Minutes|Discussion|
+|3|At [#185](https://github.com/bounswe/bounswe2022group5/issues/185), I thought about the logo of our application, after the name was accepted. Told my opinion about logo being a hippo.|20 Minutes|Discussion|
+
+## Week 6 (08.11.2022 - 14.11.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Assigned with a task at [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 Hours|Meeting|
+|2|Assigned with a task at [Mobile Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-4).|1 Hour|Meeting|
+
+## Week 7 (15.11.2022 - 21.11.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).|2 Hours|Meeting|
+
+## Week 8 (22.11.2022 - 28.11.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended to [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1).|2 Hours|Meeting|
+|2|Created [issue #310](https://github.com/bounswe/bounswe2022group5/issues/310) about implementing Post and Article pages and self assigned it.|10 Minutes|Documentation|
+|3|Started creating ViewPost and ViewArticle pages for mobile section.|2.5 Hours|Coding|
+
+## Week 9 (29.11.2022 - 05.12.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Got assigned to fixing bugs in post/article viewing pages for mobile at [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 Hours|Meeting|
+
+## Week 10 (06.12.2022 - 12.12.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1||||
+
 </details>
