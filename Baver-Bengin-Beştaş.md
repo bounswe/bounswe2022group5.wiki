@@ -198,13 +198,14 @@ My E-Mail: bestasbengin@gmail.com
 |6|Made some bug fixes according to [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|30 Minutes|Coding|
 |7|Added dropdowns to posts and comments according to [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|30 Minutes|Coding|
 |8|Added dropdowns to articles according to [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|30 Minutes|Coding|
-|9|Created [Pull Request #390](https://github.com/bounswe/bounswe2022group5/pull/390) For [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|10 Minutes|Documentation|
-|10|Created [Pull Request #394](https://github.com/bounswe/bounswe2022group5/pull/394) For [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|10 Minutes|Documentation|
-|11|Created [Pull Request #396](https://github.com/bounswe/bounswe2022group5/pull/396) For [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|10 Minutes|Documentation|
-|12|Reviewed and merged [Pull Request #345](https://github.com/bounswe/bounswe2022group5/pull/345).|15 Minutes|Review|
-|13|Reviewed and merged [Pull Request #346](https://github.com/bounswe/bounswe2022group5/pull/346).|15 Minutes|Review|
-|14|Reviewed and approved [Pull Request #350](https://github.com/bounswe/bounswe2022group5/pull/350).|10 Minutes|Review|
-|15|Reviewed and merged [Pull Request #398](https://github.com/bounswe/bounswe2022group5/pull/398).|15 Minutes|Review|
+|9|Created [Pull Request #326](https://github.com/bounswe/bounswe2022group5/pull/326) For [issue #310](https://github.com/bounswe/bounswe2022group5/issues/386).|10 Minutes|Documentation|
+|10|Created [Pull Request #390](https://github.com/bounswe/bounswe2022group5/pull/390) For [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|10 Minutes|Documentation|
+|11|Created [Pull Request #394](https://github.com/bounswe/bounswe2022group5/pull/394) For [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|10 Minutes|Documentation|
+|12|Created [Pull Request #396](https://github.com/bounswe/bounswe2022group5/pull/396) For [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|10 Minutes|Documentation|
+|13|Reviewed and merged [Pull Request #345](https://github.com/bounswe/bounswe2022group5/pull/345).|15 Minutes|Review|
+|14|Reviewed and merged [Pull Request #346](https://github.com/bounswe/bounswe2022group5/pull/346).|15 Minutes|Review|
+|15|Reviewed and approved [Pull Request #350](https://github.com/bounswe/bounswe2022group5/pull/350).|10 Minutes|Review|
+|16|Reviewed and merged [Pull Request #398](https://github.com/bounswe/bounswe2022group5/pull/398).|15 Minutes|Review|
 
 
 
