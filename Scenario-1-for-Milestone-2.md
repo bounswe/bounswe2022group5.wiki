@@ -24,17 +24,28 @@
 
 
 ## Actions
-**1.** Mehmet logs in to the website.
+**1.** Mehmet logs in to the website.  
+![image](https://user-images.githubusercontent.com/100784281/206712568-4f9bb035-a183-422e-97ea-7c492e87d675.png)
 
-**2.** Mehmet takes a look around the landing page.
+
+**2.** Mehmet takes a look around the landing page.  
+![image](https://user-images.githubusercontent.com/100784281/206712648-dc69697e-b2ca-488e-bdaf-7094c458b344.png)
+
 
 **3.** Mehmet searches posts with keywords: `foot injury`. (Even if he made some little typo there, search works correctly.)
 
-**4.** Then, he creates a post with a title, body, CT scans of his ankle, use my location button, tag and category added.
+**4.** Then, he creates a post with a title, body, CT scans of his ankle, use my location button, tag and category added.  
+![image](https://user-images.githubusercontent.com/100784281/206713815-e265573e-0c48-49f8-83c4-46a9538e4b52.png)
 
-**5.** He finishes the post creation and he is left satisfied with the ease of use and the features of the website.
 
-**6.** He exits the website and waits an answer.
+
+**5.** He finishes the post creation and he is left satisfied with the ease of use and the features of the website.  
+![image](https://user-images.githubusercontent.com/100784281/206713908-7d53c934-ab7e-455f-bd72-c5c3776e4185.png)
+
+
+**6.** He exits the website and waits an answer.  
+![image](https://user-images.githubusercontent.com/100784281/206713953-667f5257-803f-4566-a226-c25cca2e425b.png)
+
 
 
 ## Acceptance Criteria
