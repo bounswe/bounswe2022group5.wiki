@@ -16,6 +16,34 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
 
+## Week 10 (06/12/2022 - 12/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Wrote executive summary and individual efforts part of the [Milestone 2 Report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md)|2 hours|Documentation|
+|2|Attended the [Milestone 2 Presentation](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes)|2 hours|Meeting|
+
+## Week 9 (29/11/2022 - 05/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 hours|Meeting|
+|2|Attended the [Mobile Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-5). Took notes during the meeting.|1 hour|Meeting|
+|3|Added article creation floating button. Relevant issue: [#341](https://github.com/bounswe/bounswe2022group5/issues/341), Relevant PR: [#347](https://github.com/bounswe/bounswe2022group5/pull/347)|1 hour|Coding|
+|4|Connected post and article reading/creation pages to the home page. Relevant issue: [#342](https://github.com/bounswe/bounswe2022group5/issues/342), Relevant PR: [#380](https://github.com/bounswe/bounswe2022group5/pull/380)|4 hours|Coding|
+|5|Implemented Home Page API connections. Relevant issue: [#343](https://github.com/bounswe/bounswe2022group5/issues/343), Relevant PR: [#400](https://github.com/bounswe/bounswe2022group5/pull/400)|6 hours|Coding|
+|6|Updated the drawer in the homepgae. Redesigned some previously created API functions. Relevant issue: [#382](https://github.com/bounswe/bounswe2022group5/issues/382), Relevant PR: [#389](https://github.com/bounswe/bounswe2022group5/pull/389)|3 hours|Coding|
+|7|Implemented the functionality of getting a specific post and article from backend and displaying them. Relevant issue: [#402](https://github.com/bounswe/bounswe2022group5/issues/402), Relevant PR: [#408](https://github.com/bounswe/bounswe2022group5/pull/408)|4 hours|Coding|
+|8| Fixed bugs in the comment dropdown menu. Relevant issue: [#409](https://github.com/bounswe/bounswe2022group5/issues/409), Relevant PR: [#410](https://github.com/bounswe/bounswe2022group5/pull/410)|1 hour|Coding|
+|9| Implemented the functionality of updating post page after new comment. Relevant issue: [#411](https://github.com/bounswe/bounswe2022group5/issues/411), Relevant PR: [#420](https://github.com/bounswe/bounswe2022group5/pull/420)|2 hours|Coding|
+|10| Implemented the functionality of showing HTML body of a post/article. Relevant issue: [#412](https://github.com/bounswe/bounswe2022group5/issues/412), Relevant PR: [#418](https://github.com/bounswe/bounswe2022group5/pull/418)|2 hours|Coding|
+|11| Implemented the functionality of showing images in a Post/Article/Comment. Relevant issue: [#421](https://github.com/bounswe/bounswe2022group5/issues/421), Relevant PR: [#425](https://github.com/bounswe/bounswe2022group5/pull/425)|5 hours|Coding|
+|12| Reviewed the finalized signup functionality. Relevant PR: [#354](https://github.com/bounswe/bounswe2022group5/pull/354)|15 minutes|Code Review|
+|13| Reviewed the post page dropdowns. Relevant PR: [#394](https://github.com/bounswe/bounswe2022group5/pull/394)|15 minutes|Code Review|
+|14| Reviewed upvote/downvote functionalities. Relevant PR: [#415](https://github.com/bounswe/bounswe2022group5/pull/415)|20 minutes|Code Review|
+|15| Reviewed post/article delete functionalities. Relevant PR: [#419](https://github.com/bounswe/bounswe2022group5/pull/419)|15 minutes|Code Review|
+|16| Reviewed the activity history pages. Relevant PR: [#422](https://github.com/bounswe/bounswe2022group5/pull/422)|15 minutes|Code Review|
+
 ## Week 8 (22/11/2022 - 28/11/2022)
 
 |#|Task|Duration|Type of Work|
