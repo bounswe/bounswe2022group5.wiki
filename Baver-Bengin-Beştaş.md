@@ -191,6 +191,22 @@ My E-Mail: bestasbengin@gmail.com
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Got assigned to fixing bugs in post/article viewing pages for mobile at [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 Hours|Meeting|
+|2|Attended to [Mobile Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-5).|1 Hour|Meeting|
+|3|Created [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|5 Minutes|Documentation|
+|4|Created [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|5 Minutes|Documentation|
+|5|Created [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|5 Minutes|Documentation|
+|6|Made some bug fixes according to [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|30 Minutes|Coding|
+|7|Added dropdowns to posts and comments according to [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|30 Minutes|Coding|
+|8|Added dropdowns to articles according to [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|30 Minutes|Coding|
+|9|Created [Pull Request #390](https://github.com/bounswe/bounswe2022group5/pull/390) For [issue #386](https://github.com/bounswe/bounswe2022group5/issues/386).|10 Minutes|Documentation|
+|10|Created [Pull Request #394](https://github.com/bounswe/bounswe2022group5/pull/394) For [issue #387](https://github.com/bounswe/bounswe2022group5/issues/387).|10 Minutes|Documentation|
+|11|Created [Pull Request #396](https://github.com/bounswe/bounswe2022group5/pull/396) For [issue #388](https://github.com/bounswe/bounswe2022group5/issues/388).|10 Minutes|Documentation|
+|12|Reviewed and merged [Pull Request #345](https://github.com/bounswe/bounswe2022group5/pull/345).|15 Minutes|Review|
+|13|Reviewed and merged [Pull Request #346](https://github.com/bounswe/bounswe2022group5/pull/346).|15 Minutes|Review|
+|14|Reviewed and approved [Pull Request #350](https://github.com/bounswe/bounswe2022group5/pull/350).|10 Minutes|Review|
+|15|Reviewed and merged [Pull Request #398](https://github.com/bounswe/bounswe2022group5/pull/398).|15 Minutes|Review|
+
+
 
 ## Week 10 (06.12.2022 - 12.12.2022)
 |#|Task|Duration|Type of Work|
