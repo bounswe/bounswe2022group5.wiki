@@ -213,5 +213,6 @@ My E-Mail: bestasbengin@gmail.com
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Created issue [#429](https://github.com/bounswe/bounswe2022group5/issues/429) about adding screenshots of mobile screens to scenarios.|45 Minutes|Documentation|
+|2|Prepared my individual report for Milestone 2.|40 Minutes|Documentation|
 
 </details>
