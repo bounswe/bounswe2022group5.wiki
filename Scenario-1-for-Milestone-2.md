@@ -20,16 +20,21 @@
 ## Goals
 * Mehmet aims to log in to the website.
 * Mehmet aims to search similar posts to his condition.
-* Mehmet aims to create a post while uploading CT scans of his ankle.
+* Mehmet aims to create a post while uploading CT scans of his ankle to get a diagnosis.
 
 
 ## Actions
 **1.** Mehmet logs in to the website.
 
-**2.** Mehmet searches posts with keywords: `ankle twist`.
+**2.** Mehmet takes a look around the landing page.
 
-**3.** Then, he creates a post with a title, body, CT scans of his ankle, use my location button, tag and category adding.
+**3.** Mehmet searches posts with keywords: `foot injury`. (Even if he made some little typo there, search works correctly.)
 
+**4.** Then, he creates a post with a title, body, CT scans of his ankle, use my location button, tag and category added.
+
+**5.** He finishes the post creation and he is left satisfied with the ease of use and the features of the website.
+
+**6.** He exits the website and waits an answer.
 
 
 ## Acceptance Criteria
