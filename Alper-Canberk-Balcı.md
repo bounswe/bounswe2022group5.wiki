@@ -263,7 +263,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |7|Reviewed [Issue #305](https://github.com/bounswe/bounswe2022group5/issues/305).|10 minutes|Review|
 |8|I edit Sidebar time to time, will continue doing it, but priority is low.|10 minutes|Review|
 |9|Reviewed the [Pull Request #378](https://github.com/bounswe/bounswe2022group5/pull/378#pullrequestreview-1203569087). |30 minutes|Review|
-|10|Opened up new [Meeting 21.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.2), we have done the meeting with few people. Presented my scenario suggestions. Then, edited scenarios with the feedback. See [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361) |2.5 + 2 hours|Documentation, Meeting|
+|10|Opened up new [Meeting 21.2](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.2), we have done the meeting with few people. Presented my scenario suggestions. Then, edited scenarios with the feedback, I will delete the meeting notes as there is no need for notes. See [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361) |2.5 + 2 hours|Documentation, Meeting|
 |11|Read the [Pull Request #379](https://github.com/bounswe/bounswe2022group5/pull/379). |30 minutes|Review|
 |12|Read the [Pull Request #381](https://github.com/bounswe/bounswe2022group5/pull/381). |30 minutes|Review|
 |13|Read the [Pull Request #403](https://github.com/bounswe/bounswe2022group5/pull/403). |30 minutes|Review|
