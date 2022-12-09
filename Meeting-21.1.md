@@ -71,7 +71,7 @@ A. Reporting each task performed by each team last week. A quick review and info
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
 |1| [Backend] Developing Personal Info API. [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316)| Alper Canberk Balcı | 03/12/2022 20:00 | Mehmet Emre Akbulut | 03/12/2022 23:00 |
-|2| [Milestone Presentation] Preparing scenarios that are covering the new functionalities for the Milestone 2. | Alper Canberk Balcı, Front, Mobile | 04/12/2022 21:00 | Reviewer Name | 05/12/2022 12:00 |
+|2| [Milestone Presentation] Preparing scenarios that are covering the new functionalities for the Milestone 2. | Alper Canberk Balcı, Front, Mobile | 04/12/2022 21:00 | Halil Burak Pala | 05/12/2022 12:00 |
 |3| [Frontend] Implement Create-Article Page | Sinan Kerem Gündüz | 04/12/2022 21:00 | Frontend | 05/12/2022 12:00 |
 |4| [Frontend] Add necessary create and redirect buttons in homepage and navbar  | Sinan Kerem Gündüz | 04/12/2022 21:00 | Frontend | 05/12/2022 12:00 |
 |5| [Frontend] Adding functionalities to the Profile Page | Yavuz Samet Topcuoglu | 04/12/2022 21:00 | Burak Mert | 05/12/2022 12:00 |
