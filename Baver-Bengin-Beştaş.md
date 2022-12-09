@@ -212,6 +212,6 @@ My E-Mail: bestasbengin@gmail.com
 ## Week 10 (06.12.2022 - 12.12.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1||||
+|1|Created issue [#429](https://github.com/bounswe/bounswe2022group5/issues/429) about adding screenshots of mobile screens to scenarios.|45 Minutes|Documentation|
 
 </details>
