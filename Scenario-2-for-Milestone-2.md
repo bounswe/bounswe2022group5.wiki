@@ -1,44 +1,47 @@
 ## User and Their Persona
 * **Photo** 
-<img widht=200 height=200 src="https://user-images.githubusercontent.com/74511892/205698494-d015afe9-8ec9-45a5-8e8b-2d1e2ca4914f.jpeg">
+<img widht=200 height=200 src="https://user-images.githubusercontent.com/47902320/206695585-e476529d-5816-416d-9519-4e967d77c29c.png">
 
-* **Name**: Elsa Long
+* **Name**: Ayşe Yılmaz
 * **Age**: 36
-* **Job**: Kindergarten Teacher
+* **Job**: Doctor
 
-* **Elsa's Story**:
-    * Elsa has recently observed that the number of children in her class who are sick is increasing.
-    * She thinks most of them have the flu.
-    * She wants to search the internet if anyone has experienced similar situations.
+* **Ayşe's Story**:
+    * Ayşe is working at the time, and she is in the hospital, looking at his computer, regularly using our app to help people.
+    * She also loves the Articles Section and adds her own articles there for people to read.
+    * She sees a new post, which Ahmet opened in Scenario 1, and opens it to answer the questions there.
+    * She thinks that there are a lot of sprained ankle posts and decides to write an article.
 
 ## Preconditions
-* Elsa is registered the website already.
+* Ayşe is registered the website already.
+* Ayşe is logged in already.
 
 ## Goals
-* Elsa aims to see the posts about kid flue on the website.
-* Elsa aims to read articles on the website about flu epidemic among children.
+* Ayşe aims to see the posts about Orthopedic Disorders/Surgery, which is her field of work.
+* Ayşe aims to write an article about sprained ankle as a lot of posts are opened about it.
+* After some time passes, Ayşe wants to find her article from her profile easily.
 
 
 ## Actions
-**1.** Elsa logins 
+**1.** Ayşe opens Forum Section
 
-**2.** Elsa scrolls the posts in forum and click one of them.
+**2.** Ayşe scrolls the posts in Forum and click one of them that interests her.
 
-**3.** She writes the search bar the keywords she want to search: `flu epidemic among children`.
+**3.** Ayşe reads the post and decides to comment under the post, stating her diagnosis.
 
-**4.** She clicks the post shown up.  
+**4.** Ayşe goes to the Articles Section.
 
-**5.** She reads the post and decided to write a comment.  
+**5.** She creates a new article and write her article there.  
 
-**6.** She shares that she also observe an increase.
+**6.** She shares the article on the Articles Section.
 
-**7.** She upvotes the comment of doctor and goes to forum again.
+**7.** Some time passes and she wonders if anyone upvoted her article, so she goes into her profile page.
 
-**8.** She wants to read some articles about this topic and goes the forum page.
+**8.** She clicks on the Articles button and finds her last article.
 
-**9.** She sees an article on top and click on it.
+**9.** She clicks on the article to see if anybody upvoted it.
 
-**10.** She reads the article and understands the reason of increase.
+**10.** She closes the web browser.
 
 
 ## Acceptance Criteria
