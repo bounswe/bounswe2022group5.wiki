@@ -259,7 +259,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |3|Read the [Pull Request #344](https://github.com/bounswe/bounswe2022group5/pull/344). left some comments|1 hour|Review|
 |4|Implemented get/update personal info APIs, and unit tests. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). Opened the [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |5 hours|Coding|
 |5|Implemented get doctor info API, and unit tests. See [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316). [Pull Request #357](https://github.com/bounswe/bounswe2022group5/pull/357). |2 hours|Coding|
-|6|Opened [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). Will prepare new scenarios for Milestone 2.|0 hours|Documentation|
+|6|Opened [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). Prepared new scenarios for [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes). See [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-2), [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-2), [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3-for-Milestone-2).|3 hours|Documentation|
 |7|Reviewed [Issue #305](https://github.com/bounswe/bounswe2022group5/issues/305).|10 minutes|Review|
 |8|I edit Sidebar time to time, will continue doing it, but priority is low.|10 minutes|Review|
 |9|Reviewed the [Pull Request #378](https://github.com/bounswe/bounswe2022group5/pull/378#pullrequestreview-1203569087). |30 minutes|Review|
@@ -267,5 +267,16 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |11|Read the [Pull Request #379](https://github.com/bounswe/bounswe2022group5/pull/379). |30 minutes|Review|
 |12|Read the [Pull Request #381](https://github.com/bounswe/bounswe2022group5/pull/381). |30 minutes|Review|
 |13|Read the [Pull Request #403](https://github.com/bounswe/bounswe2022group5/pull/403). |30 minutes|Review|
+
+
+
+### Week 10 (29/11/2022 - 05/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes), presented the _**introduction**_ and [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-2) parts.|20 minutes|Presentation, Demo|
+|2|Created the scenarios before the presentation. Documented them to the wiki, added them to the Sidebar. See [Issue #361](https://github.com/bounswe/bounswe2022group5/issues/361). [Scenario 1](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Milestone-2), [Scenario 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-2), [Scenario 3](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3-for-Milestone-2)|3 hours|Documentation|
+|3|Reviewed [Issue #428](https://github.com/bounswe/bounswe2022group5/issues/428), edited the typos.|20 minutes|Review, Documentation|
+
 </details>
 
