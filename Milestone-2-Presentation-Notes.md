@@ -5,11 +5,11 @@
 ## Notes about the presentation 
 
 - The presentation lasted a little longer than expected. We may cut the introduction of the application part a bit shorter.
-- It was better than the last presentation in terms of the amount of attention payed by the students. We can tell that it was not boring.  
+- It was better than the last presentation in terms of the amount of attention paid by the students. We can tell that it was not boring.  
 
 ###  Questions from the customers
 
-- **Suzan Hoca asked:** What is the doctor's comment? We cannot see. (this is probably because the low resolution) Explain the scenario more detailed. **Answer:** (we explained the scenario once again)
+- **Suzan Hoca asked:** What is the doctor's comment? We cannot see. (this is probably because of the low resolution) Explain the scenario more detailed. **Answer:** (we explained the scenario once again)
 - **Assistant asked:** Do you use upvotes as a bookmark mechanism? Isn't it confusing? **Answer:** We thought that a user may want to see something he/she upvoted later on, or use upvote mechanism to find something he/she is interested in easily. But if it is preferred, we may also provide a bookmark mechanism.
 - **Suzan Hoca asked:** What have you done with the ontologies? **Answer:** We haven't done anything yet, but we have it all planned. We'll use labels to attach posts/articles to categories etc. 
 
