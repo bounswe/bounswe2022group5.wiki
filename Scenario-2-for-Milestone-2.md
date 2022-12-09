@@ -23,25 +23,45 @@
 
 
 ## Actions
-**1.** Ayşe opens Forum Section
+**1.** Ayşe opens Forum Section  
+![image](https://user-images.githubusercontent.com/100784281/206715346-1e1ba3b2-eabc-4a52-bf46-6b9d24249379.png)
 
-**2.** Ayşe scrolls the posts in Forum and click one of them that interests her.
 
-**3.** Ayşe reads the post and decides to comment under the post, stating her diagnosis.
+**2.** Ayşe scrolls the posts in Forum and click one of them that interests her.  
+![image](https://user-images.githubusercontent.com/100784281/206715390-835652bb-d864-44b2-8e75-108cde179cff.png)
 
-**4.** Ayşe goes to the Articles Section.
+
+**3.** Ayşe reads the post and decides to comment under the post, stating her diagnosis.  
+![image](https://user-images.githubusercontent.com/100784281/206715725-df340577-8ba2-4f4b-9426-3999e77ef00b.png)
+
+
+**4.** Ayşe goes to the Articles Section.  
+![image](https://user-images.githubusercontent.com/100784281/206715824-b8a665c4-83a7-40b3-be7d-4b07fedfbf69.png)
+
 
 **5.** She creates a new article and write her article there.  
+![image](https://user-images.githubusercontent.com/100784281/206716289-53667d64-ebf0-4913-88fc-5327d213b58e.png)
 
-**6.** She shares the article on the Articles Section.
 
-**7.** Some time passes and she wonders if anyone upvoted her article, so she goes into her profile page.
+**6.** She shares the article on the Articles Section.  
+![image](https://user-images.githubusercontent.com/100784281/206716355-d49f9718-6a71-4478-8d50-683ee8580814.png)
 
-**8.** She clicks on the Articles button and finds her last article.
 
-**9.** She clicks on the article to see if anybody upvoted it.
+**7.** Some time passes and she wonders if anyone upvoted her article, so she goes into her profile page.  
+![image](https://user-images.githubusercontent.com/100784281/206716681-0fc6b440-9ab7-41de-9879-baff258bbc28.png)
 
-**10.** She closes the web browser.
+
+**8.** She clicks on the Articles button and finds her last article.  
+![image](https://user-images.githubusercontent.com/100784281/206716901-f6a20208-4ccd-4fcc-a997-70b05726a8c6.png)
+
+
+**9.** She clicks on the article to see if anybody upvoted it.  
+![image](https://user-images.githubusercontent.com/100784281/206716954-788e89a3-a4ac-4061-8dbe-6162344e1de2.png)
+
+
+**10.** She closes the web browser.  
+![image](https://user-images.githubusercontent.com/100784281/206717011-ac8f6903-f4c1-4479-9043-b47998ec4d76.png)
+
 
 
 ## Acceptance Criteria
