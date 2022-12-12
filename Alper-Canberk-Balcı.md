@@ -279,6 +279,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |3|Reviewed [Issue #428](https://github.com/bounswe/bounswe2022group5/issues/428), edited the typos.|20 minutes|Review, Documentation|
 |4|Reviewed [Issue #429](https://github.com/bounswe/bounswe2022group5/issues/429)|10 minutes|Review, Documentation|
 |5|Wrote the parts of Milestone 2 Group Report: [Status of the deliverables of Milestone 1](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#status-of-the-deliverables-of-milestone-1), [A Summary of work performed by each team member](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#a-summary-of-work-performed-by-each-team-member), [Individual Report - Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#member-alper-canberk-balc%C4%B1---group-5), [Annotations](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#annotations), [Standards](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#standards)|5 hours|Documentation|
-
+|6|Opened [Issue #430](https://github.com/bounswe/bounswe2022group5/issues/430), will implement it.|10 minutes|Coding, Documentation|
 </details>
 
