@@ -270,7 +270,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 
 
-### Week 10 (29/11/2022 - 05/12/2022)
+### Week 10 (06/11/2022 - 12/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -280,5 +280,15 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |4|Reviewed [Issue #429](https://github.com/bounswe/bounswe2022group5/issues/429)|10 minutes|Review, Documentation|
 |5|Wrote the parts of Milestone 2 Group Report: [Status of the deliverables of Milestone 1](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#status-of-the-deliverables-of-milestone-1), [A Summary of work performed by each team member](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#a-summary-of-work-performed-by-each-team-member), [Individual Report - Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#member-alper-canberk-balc%C4%B1---group-5), [Annotations](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#annotations), [Standards](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#standards)|5 hours|Documentation|
 |6|Opened [Issue #430](https://github.com/bounswe/bounswe2022group5/issues/430), will implement it.|10 minutes|Coding, Documentation|
+
+
+
+### Week 11 (13/11/2022 - 09/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1), opened the meeting notes, uploaded to wiki and necessary places like sidebar.|2.5 hours|Meeting, Documentation|
+
+
 </details>
 
