@@ -35,25 +35,26 @@ A. Reporting each task performed by each team last week. A quick review and info
 1. Backend:  
   1.1 Personal Info API Bug Fix: Written, not committed, to be discussed.  
   1.2 New deployment, version. 
+  1.3 Categories follow feature.  
 2. Mobile:  
-  2.1 x  
-  2.2 x  
+  2.1 Search implementation    
+  2.2 Geolocation works... ?  
   2.3 API Connections  
 3. Frontend  
-  3.1 Geolocation button  
-  3.2 x  
+  3.1 Geolocation button: we use http, so it doesn't work. What if we tried non secure mode of a browser  
+  3.2 Image size fix, before image annotation  
   3.3 Articles/Posts of a doctor  
-  3.4 x  
+  3.4  
 
 ## Discussion
 (List of discussion items talked about in the meeting, among the members, with customer, or T.A. Put emphasis on key aspects by using markdown, please.)  
 
 1. Semantic search, elastic search
-2. 
-3. 
-4. 
-5. Category onthology addition. backend ont desing. 
-6. 
+2. Chatbot: tree; manual, illnesses; 
+3. Notification
+4. Followed categories, recommendation system, landing page.
+5. Category onthology addition. backend ont desing. Annotation
+6. Geolocation based search endpoint. Mock data creation for it.
 7. Pagination
 ## Additional Notes
 
