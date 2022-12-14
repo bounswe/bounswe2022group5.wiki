@@ -287,7 +287,9 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1), opened the meeting notes, uploaded to wiki and necessary places like sidebar.|2.5 hours|Meeting, Documentation|
+|1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1), opened the meeting notes, uploaded to wiki and necessary places like sidebar. Took the meeting notes, added some action items. |2.5 hours|Meeting, Documentation|
+|2|Bugfix done for Personal Info API. See [Issue #430](https://github.com/bounswe/bounswe2022group5/issues/430). [Pull Request #432](https://github.com/bounswe/bounswe2022group5/pull/432) is opened too. |2 hours|Coding|
+
 
 
 </details>
