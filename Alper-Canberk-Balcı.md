@@ -283,7 +283,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 
 
-### Week 11 (13/11/2022 - 09/12/2022)
+### Week 11 (13/11/2022 - 19/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
