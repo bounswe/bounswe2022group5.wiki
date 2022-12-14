@@ -11,17 +11,17 @@
 ## Participants 
 
 - [X] Alper Canberk Balcı
-- [X] Baver Bengin Beştaş 
+- [ ] Baver Bengin Beştaş 
 - [X] Burak Mert 
-- [X] Engin Oğuzhan Şenol 
+- [ ] Engin Oğuzhan Şenol 
 - [X] Halil Burak Pala 
-- [X] İrfan Bozkurt 
-- [X] Kardelen Demiral 
-- [X] Mehmet Emre Akbulut 
+- [ ] İrfan Bozkurt 
+- [ ] Kardelen Demiral 
+- [ ] Mehmet Emre Akbulut 
 - [X] Oğuzhan Demirel 
-- [X] Ozan Kılıç
-- [X] Sinan Kerem Gündüz
-- [X] Yavuz Samet Topçuoğlu
+- [ ] Ozan Kılıç
+- [ ] Sinan Kerem Gündüz
+- [ ] Yavuz Samet Topçuoğlu
 
 ## Description
 
@@ -67,16 +67,12 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
-|1| [Backend] Developing Personal Info API. [Issue #316](https://github.com/bounswe/bounswe2022group5/issues/316)| Alper Canberk Balcı | 03/12/2022 20:00 | Mehmet Emre Akbulut | 03/12/2022 23:00 |
-|2| [Milestone Presentation] Preparing scenarios that are covering the new functionalities for the Milestone 2. | Alper Canberk Balcı, Front, Mobile | 04/12/2022 21:00 | Halil Burak Pala | 05/12/2022 12:00 |
-|3| [Frontend] Implement Create-Article Page | Sinan Kerem Gündüz | 04/12/2022 21:00 | Frontend | 05/12/2022 12:00 |
-|4| [Frontend] Add necessary create and redirect buttons in homepage and navbar  | Sinan Kerem Gündüz | 04/12/2022 21:00 | Frontend | 05/12/2022 12:00 |
-|5| [Frontend] Adding functionalities to the Profile Page | Yavuz Samet Topcuoglu | 04/12/2022 21:00 | Burak Mert | 05/12/2022 12:00 |
-|6| [Frontend] Display Post and Articles that are fetched from backend  | Yavuz Samet Topcuoglu | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
-|7| [Mobile] Fixing bugs in the post/article reading pages | Baver Bengin Bestas | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
-|8| [Mobile] API functions in the home page | Halil Burak Pala | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
-|9| [Mobile] API functions in the post/article reading pages | Kardelen Demiral | 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
-|10| [Mobile] Profile page improvements | Engin Oguzhan Senol| 04/12/2022 21:00 | Sinan Kerem Gündüz | 05/12/2022 12:00 |
+|1| [Backend] Personal Info API Bug Fix | Alper Canberk Balcı | 15/12/2022 20:00 | Mehmet Emre Akbulut | 16/12/2022 22:00 |
+|2| [Backend] Category Follow Implementation | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
+|3| [Mobile]  | Assignee | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
+|4| [Frontend]  | Assignee  | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
+https://github.com/bounswe/bounswe2022group5/issues/431
+
 ## Next Meeting Info
 
 |||
