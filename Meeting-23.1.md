@@ -71,7 +71,8 @@ A. Reporting each task performed by each team last week. A quick review and info
 |2| [Backend] Category Follow Implementation | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
 |3| [Mobile]  | Assignee | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
 |4| [Frontend]  | Assignee  | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
-https://github.com/bounswe/bounswe2022group5/issues/431
+|3| Chatbot conversations creation.  | Alper Canberk Balcı | 18/12/2022 21:00 | Burak Mert | 19/12/2022 22:00 |
+
 
 ## Next Meeting Info
 
