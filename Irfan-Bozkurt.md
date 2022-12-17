@@ -149,6 +149,7 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |CmpE443 week...
+|Had research on geospatial queries on psql so that we can support distance-based queries
 
 </details>
 
