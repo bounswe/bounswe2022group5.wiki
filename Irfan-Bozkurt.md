@@ -163,6 +163,8 @@ irfanbozkurt123@gmail.com
 |Detected a bug and performed bugfix: [issue](https://github.com/bounswe/bounswe2022group5/issues/443) and [PR](https://github.com/bounswe/bounswe2022group5/pull/444)
 |I finalized my research on geospatial search from last week, and documented my findings in [this issue](https://github.com/bounswe/bounswe2022group5/issues/440)
 |While adding new functionality, I detected bugs and some redundant code. [issue](https://github.com/bounswe/bounswe2022group5/issues/445) and [PR](https://github.com/bounswe/bounswe2022group5/pull/446)
+|Changed "post search" endpoint completely, just to be able to inject a custom query allowing us to perform "distance-based search". Here's [the issue](https://github.com/bounswe/bounswe2022group5/issues/447) and [the PR](https://github.com/bounswe/bounswe2022group5/pull/450/files)
+|Performed several deployments to support members from other teams.
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 
