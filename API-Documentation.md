@@ -150,6 +150,7 @@ Remove user's token to invalidate the token
 # Get all Posts
 
 This endpoint gives all the posts using pagination.
+You can also use this endpoint for your search inquiries
 
 **URL** : `/forum/posts`
 
@@ -169,6 +170,14 @@ This endpoint gives all the posts using pagination.
 **Query**
 ```
     ?page=int
+    ?page_size=int
+    ?q=space-separated string values
+    ?c=exact category name as string
+    ?dist=maximum distance as int
+      If you provide a dist param, you also have to provide "latitude" and "longitude" params, 
+      which are both float values where decimals and floating part are separated via a dot
+      ?longitude=1.233333
+      ?latitude=5.555555
 ```
 **Body**
 
@@ -198,7 +207,7 @@ This endpoint gives all the posts using pagination.
 ]
      "count": 13,
      "next": link,
-     "previout": link
+     "previous": link
      
 ```
 
