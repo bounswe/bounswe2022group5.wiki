@@ -160,6 +160,7 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/437)
+|Detected a bug and performed bugfix: [issue](https://github.com/bounswe/bounswe2022group5/issues/443) and [PR](https://github.com/bounswe/bounswe2022group5/pull/444)
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 
