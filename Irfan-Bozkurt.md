@@ -138,6 +138,28 @@ irfanbozkurt123@gmail.com
 |Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/403)
 |Attended the [Milestone 2 Demo Presentation](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes)
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
-|Been a hard week. Not feeling my best
+
+</details>
+
+
+<details>
+
+<summary> Week 10: 7/12/2022 - 13/12/2022</summary>
+
+|Task|
+|---|
+|CmpE443 week...
+
+</details>
+
+<details>
+
+<summary> Week 11: 14/12/2022 - 20/12/2022</summary>
+
+|Task|
+|---|
+|Pulled, read and tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/437)
+|Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
+
 
 </details>
