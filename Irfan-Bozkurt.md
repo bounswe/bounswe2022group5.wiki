@@ -166,6 +166,7 @@ irfanbozkurt123@gmail.com
 |Changed "post search" endpoint completely, just to be able to inject a custom query allowing us to perform "distance-based search". Here's [the issue](https://github.com/bounswe/bounswe2022group5/issues/447) and [the PR](https://github.com/bounswe/bounswe2022group5/pull/450/files)
 |Updated the [API Documentation](https://github.com/bounswe/bounswe2022group5/wiki/API-Documentation#get-all-posts) so that other teams can use the new functionality I implemented
 |Performed several deployments to support members from other teams.
+|Reviewed & tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/454)
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 
