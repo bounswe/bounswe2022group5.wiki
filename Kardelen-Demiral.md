@@ -310,6 +310,12 @@ Here is a photo of me 😊
 |4|Created the [Milestone 2 Presentation Notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes) page and added the notes I took there. | 20 minutes|Documentation|
 |5|Prepared my [individual report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Milestone_2/M2_Report_Group5.md#member-kardelen-demiral) for Milestone 2. | 30 minutes|Documentation|
 
+### Week 11 (13/12/2022 - 19/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened the [issue #456](https://github.com/bounswe/bounswe2022group5/issues/456). Self-assigned it.|5 minutes|Documentation|
+
 
 
 
