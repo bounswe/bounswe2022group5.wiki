@@ -308,7 +308,7 @@ Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in B
 |6|Created Pull requests for the above issues and solutions as [#371](https://github.com/bounswe/bounswe2022group5/pull/371), [#372](https://github.com/bounswe/bounswe2022group5/pull/372), [#373](https://github.com/bounswe/bounswe2022group5/pull/373), [#377](https://github.com/bounswe/bounswe2022group5/pull/377). |30 minutes|Coding, Documentation|
 |7|Prepared my individual report for milestone and reviewed the milestone document. |60 minutes|Documentation|
 |8|Reviewed issue [#367](https://github.com/bounswe/bounswe2022group5/issues/367), [#384](https://github.com/bounswe/bounswe2022group5/pull/384) |20 minutes| Review|
-|2|Updated my personal wiki page | 25 minutes|Documentation|
+|9|Updated my personal wiki page | 25 minutes|Documentation|
 </details>
 
 
