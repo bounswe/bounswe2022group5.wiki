@@ -302,7 +302,13 @@ Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in B
 |---|---|---|---|
 |1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1)|120 minutes |Meeting|
 |2|Continued searching a text input component to be used in create-post page and found one as [React-Quill](https://www.npmjs.com/package/react-quill) |20 minutes |Research|
-|2|Updated my personal wiki page | 5 minutes|Documentation|
+|3|Created post creation page for the frontend as issue [#362](https://github.com/bounswe/bounswe2022group5/issues/362) states.|150 minutes |Coding|
+|4|Created Article Creation page for the frontend as issue [#365](https://github.com/bounswe/bounswe2022group5/issues/365) states. |100 minutes |Coding|
+|5|Improving the existing code in the HomePage and NavBar, adding the functionalities of necessary buttons. More info in the issue [#363](https://github.com/bounswe/bounswe2022group5/issues/363)|120 minutes |Coding |
+|6|Created Pull requests for the above issues and solutions as [#371](https://github.com/bounswe/bounswe2022group5/pull/371), [#372](https://github.com/bounswe/bounswe2022group5/pull/372), [#373](https://github.com/bounswe/bounswe2022group5/pull/373), [#377](https://github.com/bounswe/bounswe2022group5/pull/377). |30 minutes|Coding, Documentation|
+|7|Prepared my individual report for milestone and reviewed the milestone document. |60 minutes|Documentation|
+|8|Reviewed issue [#367](https://github.com/bounswe/bounswe2022group5/issues/367), [#384](https://github.com/bounswe/bounswe2022group5/pull/384) |20 minutes| Review|
+|2|Updated my personal wiki page | 25 minutes|Documentation|
 </details>
 
 
