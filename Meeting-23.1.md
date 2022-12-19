@@ -70,8 +70,10 @@ A. Reporting each task performed by each team last week. A quick review and info
 |1| [Backend] Personal Info API Bug Fix | Alper Canberk Balcı | 15/12/2022 20:00 | Mehmet Emre Akbulut | 16/12/2022 22:00 |
 |2| [Backend] Category Follow Implementation | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
 |3| [Mobile]  | Assignee | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
-|4| [Frontend]  | Assignee  | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
-|3| Chatbot conversations creation.  | Alper Canberk Balcı | 18/12/2022 21:00 | Burak Mert | 19/12/2022 22:00 |
+|4| [Frontend] Category Follow Implementation  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Sinan Kerem Gündüz | 18/12/2022 23:00 |
+|5| [Frontend] Editing Medical History  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Burak Mert | 18/12/2022 23:00 |
+|6| [Frontend] Label Visualization  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Ozan Kilic | 18/12/2022 23:00 |
+|7| Chatbot conversations creation.  | Alper Canberk Balcı | 18/12/2022 21:00 | Burak Mert | 19/12/2022 22:00 |
 
 
 ## Next Meeting Info
