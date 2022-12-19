@@ -288,8 +288,8 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1), opened the meeting notes, uploaded to wiki and necessary places like sidebar. Took the meeting notes, added some action items. |2.5 hours|Meeting, Documentation|
-|2|Bugfix done for Personal Info API. See [Issue #430](https://github.com/bounswe/bounswe2022group5/issues/430). [Pull Request #432](https://github.com/bounswe/bounswe2022group5/pull/432) is opened too. However, PR was going to be closed. See the [comments](https://github.com/bounswe/bounswe2022group5/pull/432#issuecomment-1354403432) under PR. It's not needed, it will be merged. |2 hours|Coding|
-|3|Opened [Issue #433](https://github.com/bounswe/bounswe2022group5/issues/433). Will do the task. |10 minutes|Documentation|
+|2|Bugfix done for Personal Info API. See [Issue #430](https://github.com/bounswe/bounswe2022group5/issues/430). [Pull Request #432](https://github.com/bounswe/bounswe2022group5/pull/432) is opened as well. However, PR was going to be closed. See the [comments](https://github.com/bounswe/bounswe2022group5/pull/432#issuecomment-1354403432) under PR. Closing is not needed, it is merged. |2 hours|Coding|
+|3|Opened [Issue #433](https://github.com/bounswe/bounswe2022group5/issues/433). Created the Chatbot Conversation Tree in JSON format and documented on wiki. See [Chatbot Conversation Tree](https://github.com/bounswe/bounswe2022group5/wiki/Chatbot-Conversation-Tree) |3 hours|Documentation|
 |4|Reviewed and merged [Pull Request #435](https://github.com/bounswe/bounswe2022group5/pull/435). See [Issue #434](https://github.com/bounswe/bounswe2022group5/issues/434). |30 minutes|Review|
 
 
