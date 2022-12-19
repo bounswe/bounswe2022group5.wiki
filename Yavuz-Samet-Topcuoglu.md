@@ -333,7 +333,8 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |5|Opened [issue #451](https://github.com/bounswe/bounswe2022group5/issues/451) to implement the visualization of labels in the create post page. |5 minutes  |Documentation|
 |6|Implemented the visualization of labels above the post body part in the create post page. |70 minutes |Coding|
 |7|Continued to work on profile pages.  |50 minutes |Coding|
-|8|Updated weekly efforts.  |20 minutes |Documentation|
+|8|Opened pull requests [#439](https://github.com/bounswe/bounswe2022group5/pull/439), [#449](https://github.com/bounswe/bounswe2022group5/pull/449), [#452](https://github.com/bounswe/bounswe2022group5/pull/452). |15 minutes |Documentation|
+|9|Updated weekly efforts.  |20 minutes |Documentation|
 </details>
 
 
