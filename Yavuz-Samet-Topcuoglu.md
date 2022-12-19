@@ -321,6 +321,23 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |4|Take screenshots of the web app and linked them with the code URLs and added these pieces of information to the Milestone 2 Deliverables.  |50 minutes |Documentation|
 </details>
 
+<details>
+<summary>Week #11 (13/12/2022 - 19/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened [issue #438](https://github.com/bounswe/bounswe2022group5/issues/438) to implement the editing medical history feature for members of the platform. |5 minutes  |Documentation|
+|2|Implemented the editing functionality for medical history, users are now able to edit their medical histories. |120 minutes |Coding|
+|3|Opened [issue #448](https://github.com/bounswe/bounswe2022group5/issues/448) to implement the follow and unfollow feature for categories. |5 minutes  |Documentation|
+|4|Implemented the follow-unfollow mechanism for registered users. Everyone except guest users can now follow or unfollow the categories. |120 minutes |Coding|
+|5|Opened [issue #451](https://github.com/bounswe/bounswe2022group5/issues/451) to implement the visualization of labels in the create post page. |5 minutes  |Documentation|
+|6|Implemented the visualization of labels above the post body part in the create post page. |70 minutes |Coding|
+|7|Continued to work on profile pages.  |50 minutes |Coding|
+|8|Updated weekly efforts.  |20 minutes |Documentation|
+</details>
+
+
+
 </details>
 
 
