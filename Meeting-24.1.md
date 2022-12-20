@@ -32,31 +32,44 @@
 (List of topics that will be discussed in the meeting)  
   
 A. Reporting each task performed by each team last week. A quick review and information/catching up session. These talking points should be written by the team member that will talk about that task, *before the meeting*.  
-1. Backend:  
+1. Backend:  (done)
   1.1 Personal Info API Bug Fix
   1.2 Annotation  
   1.3 Categories follow feature.   
   1.4 Chatbot Conversation Tree  
   1.5 Geolocation search
-2. Mobile:  
-  2.1 Search implementation    
-  2.2 Geolocation search  
-  2.3 API Connections  
-3. Frontend  
-  3.1  
-  3.2 Image size fix, before image annotation  
+  1.00 (will do)  
+  1.6 recommendation system, landing page
+2. Mobile: (will do)
+  2.1 Search implementation, Geolocation search  kardelen
+  2.2 chatbot oğuzhan
+  2.3 category follow bengin
+  2.4 text annotation pala  
+  2.5 image annotation (m)
+  2.6 delete account, delete comment, edit all, profile page oğuzhan +
+3. Frontend   (done)  
+  3.1 text image annotation  
+  3.2 Image size fixed    
   3.3 Articles/Posts of a doctor  
-  3.4  
+  3.4 category follow  
+  3.5 label show
+  3.6 medical history editing (title, place holder bug)
+  3.00 (will do)  
+  3.7 post article comment edit, delete account, post owner, doctor comment, 
 
 ## Discussion
 (List of discussion items talked about in the meeting, among the members, with customer, or T.A. Put emphasis on key aspects by using markdown, please.)  
 
-1. Semantic search, elastic search  
-2. Chatbot: manual  
-3. Notification  
+1. Semantic search, ontology  
+2. Chatbot, user manual, system manual  
+3. Notification won't be implemented probably.
 4. Followed categories, recommendation system, landing  
 5. Category onthology addition. backend ont desing.   
 6. Geolocation based search endpoint. Mock data creation for it.  
+7. Annotation, Ontology requirements  
+8. Bookmark   
+9. upvoted post, comments of a user. bugfix
+
 
 Backend activity history author, get posts of user by id, geolocation search
 
@@ -64,6 +77,7 @@ Backend activity history author, get posts of user by id, geolocation search
 
 - Note 1:
   - Requirements page will be updated before final milestone to eliminate some unnecessary and not implemented functionalities.  
+
 
 
 
