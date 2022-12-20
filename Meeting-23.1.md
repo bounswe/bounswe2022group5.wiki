@@ -4,7 +4,7 @@
 
 |||
 |---|---|
-|Date|13/11/2022 15:10 - 17:00|
+|Date|13/12/2022 15:10 - 17:00|
 |Platform|Cmpe Building, BM4, Lab Session|
 |Note Taker - Reviewer| Alper Canberk Balcı - Halil Burak Pala|
 
@@ -80,5 +80,5 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 |||
 |---|---|
-|Date|18/11/2022 15:00 - 17:00|
+|Date|20/11/2022 15:00 - 17:00|
 |Platform|Cmpe Building, BM4, Lab Session|
