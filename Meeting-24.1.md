@@ -58,6 +58,8 @@ A. Reporting each task performed by each team last week. A quick review and info
 5. Category onthology addition. backend ont desing.   
 6. Geolocation based search endpoint. Mock data creation for it.  
 
+Backend activity history author, get posts of user by id, geolocation search
+
 ## Additional Notes
 
 - Note 1:
@@ -71,7 +73,10 @@ A. Reporting each task performed by each team last week. A quick review and info
 |---|---|---|---|---|---|
 |1| [Backend]  | Alper Canberk Balcı | 15/12/2022 20:00 | Mehmet Emre Akbulut | 16/12/2022 22:00 |
 |2| Category Follow Implementation  | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
-|3| [Mobile]  | Assignee | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
+|3| [Mobile] Implementing search functionality by Keyword, Category, Geolocation| Kardelen Demiral| 25/12/2022 23:59 | Halil Burak Pala | 26/12/2022 23:59 |
+|3| [Mobile] Implementing chatbot| Oğuzhan Şenol | 25/12/2022 23:59 |Baver Bengin Beştaş|26/12/2022 23:59 |
+|3| [Mobile] Category following| Baver Bengin Beştaş | 25/12/2022 23:59 |Kardelen Demiral| 26/12/2022 23:59|
+|3| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
 |4| [Frontend]   | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Sinan Kerem Gündüz | 18/12/2022 23:00 |
 |5| [Frontend]   | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Burak Mert | 18/12/2022 23:00 |
 |6| [Frontend]   | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Ozan Kilic | 18/12/2022 23:00 |
