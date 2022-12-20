@@ -84,5 +84,5 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 |||
 |---|---|
-|Date|05/11/2022 17:00 - 18:00 (Hour tentative)|
+|Date|05/12/2022 17:00 - 18:00 (Hour tentative)|
 |Platform|Discord - Presentation Practice|
