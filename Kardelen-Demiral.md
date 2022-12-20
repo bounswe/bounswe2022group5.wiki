@@ -316,6 +316,7 @@ Here is a photo of me 😊
 |---|---|---|---|
 |1|Opened the [issue #456](https://github.com/bounswe/bounswe2022group5/issues/456). Self-assigned it.|5 minutes|Documentation|
 |2|Opened the [issue #458](https://github.com/bounswe/bounswe2022group5/issues/458). Self-assigned it.|5 minutes|Documentation|
+|3|Started the implementation of search functionality for the mobile application. |2 hours|Coding|
 
 
 
