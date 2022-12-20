@@ -70,7 +70,7 @@ A. Reporting each task performed by each team last week. A quick review and info
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
 |1| [Backend]  | Alper Canberk Balcı | 15/12/2022 20:00 | Mehmet Emre Akbulut | 16/12/2022 22:00 |
-|2| [Backend]  | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
+|2| Category Follow Implementation  | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
 |3| [Mobile]  | Assignee | 04/12/2022 21:00 | Reviewer | 05/12/2022 12:00 |
 |4| [Frontend]   | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Sinan Kerem Gündüz | 18/12/2022 23:00 |
 |5| [Frontend]   | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Burak Mert | 18/12/2022 23:00 |
