@@ -315,7 +315,7 @@ Here is a photo of me 😊
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Opened the [issue #456](https://github.com/bounswe/bounswe2022group5/issues/456). Self-assigned it.|5 minutes|Documentation|
-
+|2|Opened the [issue #458](https://github.com/bounswe/bounswe2022group5/issues/458). Self-assigned it.|5 minutes|Documentation|
 
 
 
