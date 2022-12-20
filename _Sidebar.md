@@ -71,6 +71,8 @@
 - [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-20.1)
 - [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1)
 - [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1)
+- [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1)
+
 ### Team Meetings
 <details>
 
