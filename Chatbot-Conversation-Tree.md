@@ -2,7 +2,8 @@
 
 - Version: 1.0
 - Format: JSON
-- Document: [chatbot_conversation_v1.0.txt](https://github.com/bounswe/bounswe2022group5/files/10259971/chatbot_conversation_v1.0.txt)
+- Document: [chatbot_conversation_v1.1.txt](https://github.com/bounswe/bounswe2022group5/files/10282172/chatbot_conversation_v1.1.txt)
+
 
 This version is an initial version of the Chatbot conversation.  
 
