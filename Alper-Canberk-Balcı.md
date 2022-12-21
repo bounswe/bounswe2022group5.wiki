@@ -293,6 +293,11 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |4|Reviewed and merged [Pull Request #435](https://github.com/bounswe/bounswe2022group5/pull/435). See [Issue #434](https://github.com/bounswe/bounswe2022group5/issues/434). |30 minutes|Review|
 
 
+### Week 12 (20/11/2022 - 26/12/2022)
 
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1), opened the meeting notes, uploaded to wiki and necessary places like sidebar. Took the meeting notes, needs action items. |2.5 hours|Meeting, Documentation|
+|2|See [Issue #433](https://github.com/bounswe/bounswe2022group5/issues/433). Added new branches to the decision tree in the Chatbot Conversation Tree. See [Chatbot Conversation Tree](https://github.com/bounswe/bounswe2022group5/wiki/Chatbot-Conversation-Tree) |3 hours|Documentation|
 </details>
 
