@@ -13,15 +13,15 @@
 - [X] Alper Canberk Balcı
 - [ ] Baver Bengin Beştaş 
 - [X] Burak Mert 
-- [ ] Engin Oğuzhan Şenol 
+- [x] Engin Oğuzhan Şenol 
 - [X] Halil Burak Pala 
 - [ ] İrfan Bozkurt 
-- [ ] Kardelen Demiral 
+- [x] Kardelen Demiral 
 - [X] Mehmet Emre Akbulut 
 - [X] Oğuzhan Demirel 
-- [ ] Ozan Kılıç
-- [ ] Sinan Kerem Gündüz
-- [ ] Yavuz Samet Topçuoğlu
+- [x] Ozan Kılıç
+- [x] Sinan Kerem Gündüz
+- [x] Yavuz Samet Topçuoğlu
 
 ## Description
 
