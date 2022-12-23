@@ -92,6 +92,7 @@ Backend activity history author, get posts of user by id, geolocation search
 |3| [Mobile] Category following| Baver Bengin Beştaş | 25/12/2022 23:59 |Kardelen Demiral| 26/12/2022 23:59|
 |3| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
 |4| [Frontend] Creating doctor profile pages  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Burak Mert | 26/12/2022 23:00 |
+|4| [Frontend] Implementing ChatBot  | Sinan Kerem Gündüz, Ozan Kılıç  | 26/12/2022 22:00 | Yavuz Samet Topçuoğlu | 26/12/2022 23:00 |
 
 
 
