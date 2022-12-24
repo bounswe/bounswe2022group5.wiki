@@ -73,7 +73,9 @@ A. Reporting each task performed by each team last week. A quick review and info
 |4| [Frontend] Category Follow Implementation  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Sinan Kerem Gündüz | 18/12/2022 23:00 |
 |5| [Frontend] Editing Medical History  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Burak Mert | 18/12/2022 23:00 |
 |6| [Frontend] Label Visualization  | Yavuz Samet Topcuoglu  | 18/12/2022 22:00 | Ozan Kilic | 18/12/2022 23:00 |
-|7| [Documentation] Chatbot conversations creation.  | Alper Canberk Balcı | 18/12/2022 21:00 | Burak Mert | 19/12/2022 22:00 |
+|7| [Frontend] Images will be revised for annotations  | Burak Mert  | 18/12/2022 22:00 | Ozan Kilic | 21/12/2022 23:00 |
+|8| [Frontend] Implementation of image and text annotations  | Burak Mert  | 18/12/2022 22:00 | Sinan Kerem Gündüz | 21/12/2022 23:00 |
+|9| [Documentation] Chatbot conversations creation.  | Alper Canberk Balcı | 18/12/2022 21:00 | Burak Mert | 19/12/2022 22:00 |
 
 
 ## Next Meeting Info
