@@ -54,8 +54,7 @@ A. Reporting each task performed by each team last week. A quick review and info
   3.3 Articles/Posts of a doctor  
   3.4 category follow  
   3.5 label show  
-  3.6 medical history editing (title, place holder bug)  
- **(will do)**   
+  3.6 medical history editing (title, place holder bug)    
   3.7 post article comment edit, delete account, post owner, doctor comment,  
 
 ## Discussion
