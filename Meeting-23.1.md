@@ -64,7 +64,7 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 
 
-## Action Items (TO BE EDITED)
+## Action Items
 
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
