@@ -74,7 +74,8 @@ A. Reporting each task performed by each team last week. A quick review and info
 
 - Note 1:
   - Requirements page will be updated before final milestone to eliminate some unnecessary and not implemented functionalities.  
-
+  - real scenario, extensive, which core functionalities there are, requirements.
+  - 100 post+article for presentation
 
 
 
