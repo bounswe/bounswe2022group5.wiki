@@ -1,3 +1,4 @@
+
 # Glossary
 
 _Please keep alphabetic order while editing._
@@ -111,9 +112,9 @@ _Please keep alphabetic order while editing._
         * **1.1.1.4.2** Doctors shall be able to add/delete/change profile pictures.
         * **1.1.1.4.3** Members shall be able to add/delete/change avatars.
         * **1.1.1.4.4** Registered users shall be able to modify their personal information. 
-        * **1.1.1.4.5** Members shall be able to modify their usernames to other valid usernames.
+        * **1.1.1.4.5** Members shall be able to modify their usernames to other valid usernames. (will be deleted)
         * **1.1.1.4.6** Registered users be able to delete their accounts.
-        * **1.1.1.4.7** Registered users be able to modify their passwords confirming their old passwords.
+        * **1.1.1.4.7** Registered users be able to modify their passwords confirming their old passwords. (maybe will be deleted)
 
 * ### 1.1.2 Platforms
 
@@ -129,7 +130,7 @@ _Please keep alphabetic order while editing._
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
         * **1.1.2.1.9** Registered users shall be able to add tags to their posts.
         * **1.1.2.1.10** Doctors shall be able to add or remove tags from an existing post.
-        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads.
+        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads. (maybe will be deleted)
         * **1.1.2.1.12** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
         * **1.1.2.1.13** Registered users shall be able to upvote or downvote a post or a comment.
         * **1.1.2.1.14** Registered users shall be able to report a post or comment to an admin if they think that it contains inappropriate or misleading content.
@@ -137,7 +138,7 @@ _Please keep alphabetic order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
-        * **1.1.2.1.19** Registered users should be able to refer to a specific post or comment by stating their IDs.
+        * **1.1.2.1.19** Registered users should be able to refer to a specific post or comment by stating their IDs. (will be deleted)
 
     * ### 1.1.2.2 Chatbot
 
@@ -150,16 +151,16 @@ _Please keep alphabetic order while editing._
         * **1.1.2.3.3** Article-owners shall be able to edit articles they created.
         * **1.1.2.3.4** Article-owners shall be able to delete articles they created.
         * **1.1.2.3.5** Users shall be able to read articles.
-        * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles.
+        * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles. (will be edited. add categories)
         * **1.1.2.3.7** Registered users shall be able to upvote or downvote an article.
 
     * ### 1.1.2.4 Following Tags/Categories
-        * **1.1.2.4.1** Registered users shall be able to follow tags and categories.
-        * **1.1.2.4.2** Registered users shall be able to view their followed tags and categories.
-        * **1.1.2.4.3** Registered users shall be able to unfollow previously followed tags and categories.
-        * **1.1.2.4.4** Registered users shall have a personalized home page including recent discussion threads and articles about their followed tags and categories.
+        * **1.1.2.4.1** Registered users shall be able to follow tags and categories. (will be edited. delete tags)
+        * **1.1.2.4.2** Registered users shall be able to view their followed tags and categories. (will be edited. delete tags)
+        * **1.1.2.4.3** Registered users shall be able to unfollow previously followed tags and categories. (will be edited. delete tags)
+        * **1.1.2.4.4** Registered users shall have a personalized home page including recent discussion threads and articles about their followed tags and categories. (will be edited. delete tags and maybe aritcles)
 
-* ### 1.1.3 Notifications
+* ### 1.1.3 Notifications (will be deleted)
 
    * **1.1.3.1** Registered users shall get notification after signed up.
    * **1.1.3.2** Registered users shall get notification when their posts have commented.
@@ -177,13 +178,13 @@ _Please keep alphabetic order while editing._
         * **1.1.4.1.3** Users shall be able to search discussion threads and articles by tags.
         * **1.1.4.1.4** Users shall be able to search discussion threads, articles and user profiles by the names of the doctors that contributed to them.
         * **1.1.4.1.5** Users shall be able to search discussion threads, articles and user profiles by the usernames.
-        * **1.1.4.1.6** Users shall be able to search among discussion threads in the Forum with the titles, authors, dates of the posts.
-        * **1.1.4.1.7** Users shall be able to search among articles in the _Articles_ with the titles, authors, dates of the articles.
+        * **1.1.4.1.6** Users shall be able to search among discussion threads in the _Forum_ with the titles, authors, dates of the posts. (will be edited. delete dates)
+        * **1.1.4.1.7** Users shall be able to search among articles in the _Articles_ with the titles, authors, dates of the articles. (will be edited. delete dates)
         * **1.1.4.1.8** Registered users shall have a recent search history.
         * **1.1.4.1.9** Users shall be able to search among discussion threads and articles with semantic tags and keywords.
         * **1.1.4.1.10** Users shall be able to search with a given geolocation and radius.
 
-    * ### 1.1.4.2 Sorting
+    * ### 1.1.4.2 Sorting (will be deleted)
 
         * **1.1.4.2.1** Users shall be able to sort discussion threads in the Forum by the number of comments.
         * **1.1.4.2.2** Users shall be able to sort discussion threads in the Forum by the number of upvotes.
@@ -216,24 +217,24 @@ _Please keep alphabetic order while editing._
 
     * ### 1.2.1.1 Forum
 
-        * **1.2.1.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread.
+        * **1.2.1.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread. (will be deleted. doctors may be in a dialog in the comments section. It would be meaningless)
         * **1.2.1.1.2** System shall highlight post-owner's comments in a discussion thread by showing an _"Post owner"_ text on top of that comment.
         * **1.2.1.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.1.1.4** System should show previous versions of a post if it is edited by a registered user.
+        * **1.2.1.1.4** System should show previous versions of a post if it is edited by a registered user. (will be deleted. It is meaningless. Editing has a purpose such that old version got obsolete. No need to show it)
         * **1.2.1.1.5** System should indicate comments edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.1.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user.
-        * **1.2.1.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.
+        * **1.2.1.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user. (will be deleted. It is meaningless. Editing has a purpose such that old version got obsolete. No need to show it)
+        * **1.2.1.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.  (will be deleted. It is meaningless. Deleting has a purpose such that old version got obsolete. No need to show it)
         * **1.2.1.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
         * **1.2.1.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
         * **1.2.1.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
-        * **1.2.1.1.11** System shall sort comments of doctors in a discussion thread by the number of upvotes and show them at the top.
+        * **1.2.1.1.11** System shall sort comments of doctors in a discussion thread by the number of upvotes and show them at the top. (will be deleted. Dialog argument again)
         * **1.2.1.1.12** System shall sort comments of members in a discussion thread by the date of creation of the comments and show them below the comments of doctors.
 
-    * ### 1.2.1.2 Chatbot
+    * ### 1.2.1.2 Chatbot (add some requirements maybe)
 
         * **1.2.1.2.1** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.1.2.2** Chatbot shall use labels to find posts and articles related to user decisions.
-        * **1.2.1.2.3** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags.
+        * **1.2.1.2.2** Chatbot shall use labels to find posts and articles related to user decisions. (will be edited. delete tags, write categories)
+        * **1.2.1.2.3** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags. (will be edited. delete tags, write categories)
 
 
 # 2. Non-Functional Requirements
