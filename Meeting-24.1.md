@@ -33,29 +33,29 @@
 (List of topics that will be discussed in the meeting)  
   
 A. Reporting each task performed by each team last week. A quick review and information/catching up session. These talking points should be written by the team member that will talk about that task, *before the meeting*.  
-1. Backend:  (done)
-  1.1 Personal Info API Bug Fix
+1. Backend:  **(done)**  
+  1.1 Personal Info API Bug Fix  
   1.2 Annotation  
   1.3 Categories follow feature.   
   1.4 Chatbot Conversation Tree  
-  1.5 Geolocation search
- (will do)  
-  1.6 recommendation system, landing page
-2. Mobile: (will do)
-  2.1 Search implementation, Geolocation search kardelen
-  2.2 chatbot oğuzhan
-  2.3 category follow bengin
+  1.5 Geolocation search  
+ **(will do)**  
+  1.6 recommendation system, landing page  
+2. Mobile: **(will do)**  
+  2.1 Search implementation, Geolocation search kardelen  
+  2.2 chatbot oğuzhan  
+  2.3 category follow bengin  
   2.4 text annotation pala  
-  2.5 image annotation (maybe)
-  2.6 delete account, delete comment, edit all, profile page oğuzhan +
-3. Frontend   (done)  
+  2.5 image annotation (maybe)  
+  2.6 delete account, delete comment, edit all, profile page oğuzhan +  
+3. Frontend  **(done)**  
   3.1 text image annotation  
   3.2 Image size fixed    
   3.3 Articles/Posts of a doctor  
   3.4 category follow  
   3.5 label show  
   3.6 medical history editing (title, place holder bug)  
- (will do)   
+ **(will do)**   
   3.7 post article comment edit, delete account, post owner, doctor comment,  
 
 ## Discussion
