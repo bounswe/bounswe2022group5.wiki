@@ -93,7 +93,7 @@ A. Reporting each task performed by each team last week. A quick review and info
 |8| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
 |9| [Frontend] Creating doctor profile pages  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Burak Mert | 26/12/2022 23:00 |
 |10| [Frontend] Implementing ChatBot  | Sinan Kerem Gündüz, Ozan Kılıç  | 26/12/2022 22:00 | Yavuz Samet Topçuoğlu | 26/12/2022 23:00 |
-|11| [Documentation] Requirements editing for Final Milestone | Alper Canberk Balcı | 23/12/2022 20:00 | Mehmet Emre Akbulut | 23/12/2022 22:00 |
+|11| [Documentation] Requirements editing for Final Milestone | Alper Canberk Balcı | 25/12/2022 20:00 | Mehmet Emre Akbulut | 25/12/2022 22:00 |
 
 
 ## Next Meeting Info
