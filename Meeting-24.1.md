@@ -1,3 +1,4 @@
+
 # Meeting 24.1
 
 ## Meeting Information 
@@ -38,14 +39,14 @@ A. Reporting each task performed by each team last week. A quick review and info
   1.3 Categories follow feature.   
   1.4 Chatbot Conversation Tree  
   1.5 Geolocation search
-  1.00 (will do)  
+ (will do)  
   1.6 recommendation system, landing page
 2. Mobile: (will do)
-  2.1 Search implementation, Geolocation search  kardelen
+  2.1 Search implementation, Geolocation search kardelen
   2.2 chatbot oğuzhan
   2.3 category follow bengin
   2.4 text annotation pala  
-  2.5 image annotation (m)
+  2.5 image annotation (maybe)
   2.6 delete account, delete comment, edit all, profile page oğuzhan +
 3. Frontend   (done)  
   3.1 text image annotation  
@@ -54,7 +55,7 @@ A. Reporting each task performed by each team last week. A quick review and info
   3.4 category follow  
   3.5 label show
   3.6 medical history editing (title, place holder bug)
-  3.00 (will do)  
+ (will do)  
   3.7 post article comment edit, delete account, post owner, doctor comment, 
 
 ## Discussion
@@ -64,14 +65,11 @@ A. Reporting each task performed by each team last week. A quick review and info
 2. Chatbot, user manual, system manual  
 3. Notification won't be implemented probably.
 4. Followed categories, recommendation system, landing  
-5. Category onthology addition. backend ont desing.   
+5. Category ontology addition. Backend ontology desing.   
 6. Geolocation based search endpoint. Mock data creation for it.  
-7. Annotation, Ontology requirements  
-8. Bookmark   
-9. upvoted post, comments of a user. bugfix
-
-
-Backend activity history author, get posts of user by id, geolocation search
+7. Annotation&Ontology requirements  
+8. Bookmark 
+9. Upvoted post, comments of a user. bugfix
 
 ## Additional Notes
 
@@ -85,15 +83,16 @@ Backend activity history author, get posts of user by id, geolocation search
 
 |#| Task | Assignee | Task Deadline | Reviewer | Review Deadline |
 |---|---|---|---|---|---|
-|1| [Backend]  | Alper Canberk Balcı | 15/12/2022 20:00 | Mehmet Emre Akbulut | 16/12/2022 22:00 |
-|2| Category Follow Implementation  | Oğuzhan Demirel | 16/12/2022 20:00 | İrfan Bozkurt | 16/12/2022 22:00 |
-|3| [Mobile] Implementing search functionality by Keyword, Category, Geolocation| Kardelen Demiral| 25/12/2022 23:59 | Halil Burak Pala | 26/12/2022 23:59 |
-|3| [Mobile] Implementing chatbot| Oğuzhan Şenol | 25/12/2022 23:59 |Baver Bengin Beştaş|26/12/2022 23:59 |
-|3| [Mobile] Category following| Baver Bengin Beştaş | 25/12/2022 23:59 |Kardelen Demiral| 26/12/2022 23:59|
-|3| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
-|4| [Frontend] Creating doctor profile pages  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Burak Mert | 26/12/2022 23:00 |
-|4| [Frontend] Implementing ChatBot  | Sinan Kerem Gündüz, Ozan Kılıç  | 26/12/2022 22:00 | Yavuz Samet Topçuoğlu | 26/12/2022 23:00 |
-
+|1| [Backend] User search added to Get All Posts and Articles | Mehmet Emre Akbulut | 23/12/2022 20:00 | Alper Canberk Balcı | 23/12/2022 22:00 |
+|2| [Backend] Bookmark a Post/Article implementation | Oğuzhan Demirel | 23/12/2022 20:00 | Mehmet Emre Akbulut | 23/12/2022 22:00 |
+|3| [Backend] Fetching Upvoted Articles and Post by User Id | Mehmet Emre Akbulut | 23/12/2022 20:00 | Oğuzhan Demirel | 23/12/2022 22:00 |
+|4| [Mobile] Implementing search functionality by Keyword, Category, Geolocation| Kardelen Demiral| 25/12/2022 23:59 | Halil Burak Pala | 26/12/2022 23:59 |
+|5| [Mobile] Implementing chatbot| Oğuzhan Şenol | 25/12/2022 23:59 |Baver Bengin Beştaş|26/12/2022 23:59 |
+|6| [Mobile] Category following| Baver Bengin Beştaş | 25/12/2022 23:59 |Kardelen Demiral| 26/12/2022 23:59|
+|7| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
+|8| [Frontend] Creating doctor profile pages  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Burak Mert | 26/12/2022 23:00 |
+|9| [Frontend] Implementing ChatBot  | Sinan Kerem Gündüz, Ozan Kılıç  | 26/12/2022 22:00 | Yavuz Samet Topçuoğlu | 26/12/2022 23:00 |
+|10| [Documentation] Requirements editing for Final Milestone | Alper Canberk Balcı | 23/12/2022 20:00 | Mehmet Emre Akbulut | 23/12/2022 22:00 |
 
 
 ## Next Meeting Info
