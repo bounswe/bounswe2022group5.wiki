@@ -317,6 +317,21 @@ Here is a photo of me 😊
 |1|Opened the [issue #456](https://github.com/bounswe/bounswe2022group5/issues/456). Self-assigned it.|5 minutes|Documentation|
 |2|Opened the [issue #458](https://github.com/bounswe/bounswe2022group5/issues/458). Self-assigned it.|5 minutes|Documentation|
 |3|Started the implementation of search functionality for the mobile application. |2 hours|Coding|
+|4|Attended the [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6)| 1 hour|Meeting|
+
+
+
+### Week 12 (20/12/2022 - 26/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1)| 2 hours |Meeting|
+|2|Opened the [issue #473](https://github.com/bounswe/bounswe2022group5/issues/473). Self-assigned it.|5 minutes|Documentation|
+|3|Added the category label to post view and made categories more visible in article and post views. |30 minutes|Coding|
+|4|Opened the [pull request #474](https://github.com/bounswe/bounswe2022group5/pull/474).| 15 minutes |Pull request|
+
+
+
 
 
 
