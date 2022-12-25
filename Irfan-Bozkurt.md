@@ -171,3 +171,14 @@ irfanbozkurt123@gmail.com
 
 
 </details>
+
+
+<details>
+
+<summary> Week 12: 21/12/2022 - 27/12/2022</summary>
+
+|Task|
+|---|
+|Performed several deployments to support members from other teams.
+
+</details>
