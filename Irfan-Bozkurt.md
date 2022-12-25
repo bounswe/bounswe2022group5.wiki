@@ -180,5 +180,6 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Performed several deployments to support members from other teams.
+|Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 </details>
