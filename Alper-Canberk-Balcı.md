@@ -301,7 +301,8 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |2|See [Issue #433](https://github.com/bounswe/bounswe2022group5/issues/433). Added new branches to the decision tree in the Chatbot Conversation Tree. See [Chatbot Conversation Tree](https://github.com/bounswe/bounswe2022group5/wiki/Chatbot-Conversation-Tree) |3 hours|Documentation|
 |3|Reviewed and merged [Pull Request #463](https://github.com/bounswe/bounswe2022group5/pull/463). See [Issue #462](https://github.com/bounswe/bounswe2022group5/issues/462). |30 minutes|Review|
 |4|Reviewed and merged [Pull Request #476](https://github.com/bounswe/bounswe2022group5/pull/476). See [Issue #475](https://github.com/bounswe/bounswe2022group5/issues/475).  |40 minutes|Review|
-|5|Opened [Issue #478](https://github.com/bounswe/bounswe2022group5/issues/478).  |10 minutes|Documentation|
-|6|Opened [Issue #479](https://github.com/bounswe/bounswe2022group5/issues/479).  |10 minutes|Documentation|
+|5|Opened [Issue #478](https://github.com/bounswe/bounswe2022group5/issues/478).  |10 minutes|Coding|
+|6|Opened [Issue #479](https://github.com/bounswe/bounswe2022group5/issues/479). edited requirements |4+ hours|Documentation|
+|7|Reviewed [Pull Request #485](https://github.com/bounswe/bounswe2022group5/pull/485). |30 minutes|Review|
 </details>
 
