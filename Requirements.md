@@ -195,11 +195,11 @@ _Please keep alphabetical order while editing._
 
     * ### 1.2.1.1 Forum
 
-        * **1.2.1.1.2** System shall highlight post-owner's comments in a post by showing an _"Post owner"_ text on top of that comment.
-        * **1.2.1.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
-        * **1.2.1.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
-        * **1.2.1.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
-        * **1.2.1.1.12** System shall sort comments of members in a post by the date of creation of the comments.
+        * **1.2.1.1.1** System shall highlight post-owner's comments in a post by showing an _"Post owner"_ text on top of that comment.
+        * **1.2.1.1.2** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
+        * **1.2.1.1.3** System shall show number of upvotes given to a post or a comment in that post or comment.
+        * **1.2.1.1.4** System should show number of downvotes given to a post or a comment in that post or comment.
+        * **1.2.1.1.5** System shall sort comments of members in a post by the date of creation of the comments.
 
     * ### 1.2.1.2 Chatbot 
 
