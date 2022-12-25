@@ -180,6 +180,7 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Performed several deployments to support members from other teams.
+|Detected a bug on "get all posts" endpoint & fixed it. See the [issue](https://github.com/bounswe/bounswe2022group5/issues/495) and the [pr](https://github.com/bounswe/bounswe2022group5/pull/498)
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 </details>
