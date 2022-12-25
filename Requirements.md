@@ -1,7 +1,7 @@
 
 # Glossary
 
-_Please keep alphabetic order while editing._
+_Please keep alphabetical order while editing._
 
 - **_Admin_**: The administrator of the platform who is responsible for evaluating reports of users, verifying doctor profiles and maintaining the system.
 
