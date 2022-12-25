@@ -1,4 +1,5 @@
 
+
 # Glossary
 
 _Please keep alphabetical order while editing._
@@ -21,19 +22,17 @@ _Please keep alphabetical order while editing._
 
 - **_Comment_**: Responses given by registered users to a post.
 
-- **_Discussion thread_**: A forum content in which registered users can ask questions, make suggestions or reviews about medical-related subjects and other registered users can create comments below that. *It consists of one post and zero or more comments*.
-
 - **_Doctor_**: A registered user who has registered as a doctor and has verified that he/she is a doctor.
 
 - **_Downvote_**: A feature in the forum where registered users can use when they think a post or a comment does not contribute to the discussion, or they don't like or don't endorse it. 
 
-- **_Follow_**: To be interested about a tag/category and want to track new discussion threads and articles about this tag/category. 
+- **_Follow_**: To be interested about a tag/category and want to track new posts and articles about this tag/category. 
 
-- **_Forum_**: A platform in the project where registered users can ask questions, make suggestions or discussions about medical issues by discussion threads.
+- **_Forum_**: A platform in the project where registered users can ask questions, make suggestions or discussions about medical issues using posts.
 
 - **_Guest User_**: A user who hasn't registered to the application and does not have an account.
 
-- **_Home Page_**: The first page users see when they open the website/app. It is a personalized page for registered users including recent discussion threads and articles about their followed tags.
+- **_Home Page_**: The first page users see when they open the website/app. It is a personalized page for registered users including recent posts and articles about their followed tags.
 
 - **_Medical History_**: A member's past illnesses, allergies, chronic diseases, undergone operations, and used drugs. Registered users can add these information to their profile pages.
 
@@ -43,7 +42,7 @@ _Please keep alphabetical order while editing._
 
 - **_Personal Information_**: A registered user's full-name, location, medical history, weight, height, and age information.
 
-- **_Post_**: Starting content of a discussion thread in which a registered user can ask question about his/her disease, make suggestion or review of his/her medical experiences. It has a title and a body.
+- **_Post_**: Main content of the _Forum_ section, in which a registered user can ask question about his/her disease, make suggestions or share his/her medical experiences. It has a title and a body.
 
 - **_Post-owner_**: Registered user who creates the post in the forum.
 
@@ -112,25 +111,23 @@ _Please keep alphabetical order while editing._
         * **1.1.1.4.2** Doctors shall be able to add/delete/change profile pictures.
         * **1.1.1.4.3** Members shall be able to add/delete/change avatars.
         * **1.1.1.4.4** Registered users shall be able to modify their personal information. 
-        * **1.1.1.4.5** Members shall be able to modify their usernames to other valid usernames. (will be deleted)
-        * **1.1.1.4.6** Registered users be able to delete their accounts.
-        * **1.1.1.4.7** Registered users be able to modify their passwords confirming their old passwords. (maybe will be deleted)
+        * **1.1.1.4.5** Registered users shall be able to delete their accounts.
 
 * ### 1.1.2 Platforms
 
     * ### 1.1.2.1 Forum
 
-        * **1.1.2.1.1** Registered users shall be able to create discussion threads by creating a post in the forum.
+        * **1.1.2.1.1** Registered users shall be able to create posts in the forum.
         * **1.1.2.1.2** Registered users shall add a title and body while creating a post.
         * **1.1.2.1.3** Guest users shall not be able to create any posts. 
         * **1.1.2.1.4** Guest users shall not be able to comment on any posts in the forum.
         * **1.1.2.1.5** Users shall be able to read posts.
-        * **1.1.2.1.6** Registered users shall be able to create a comment in a discussion thread.
+        * **1.1.2.1.6** Registered users shall be able to create a comment in a post.
         * **1.1.2.1.7** Registered users shall be able to add images to their posts and comments.
         * **1.1.2.1.8** Registered users shall be able to add geo-location information to their posts and comments.
         * **1.1.2.1.9** Registered users shall be able to add tags to their posts.
         * **1.1.2.1.10** Doctors shall be able to add or remove tags from an existing post.
-        * **1.1.2.1.11** Users shall be able to filter discussion threads by several tags given by post-owners while creating these discussion threads. (maybe will be deleted)
+        * **1.1.2.1.11** Users shall be able to filter posts by several tags, using the search bar, given by post-owners while creating those posts.
         * **1.1.2.1.12** Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
         * **1.1.2.1.13** Registered users shall be able to upvote or downvote a post or a comment.
         * **1.1.2.1.14** Registered users shall be able to report a post or comment to an admin if they think that it contains inappropriate or misleading content.
@@ -138,11 +135,12 @@ _Please keep alphabetical order while editing._
         * **1.1.2.1.16** Registered users should be able to delete their posts.
         * **1.1.2.1.17** Registered users should be able to edit their comments.
         * **1.1.2.1.18** Registered users should be able to delete their comments.
-        * **1.1.2.1.19** Registered users should be able to refer to a specific post or comment by stating their IDs. (will be deleted)
 
     * ### 1.1.2.2 Chatbot
 
-        * **1.1.2.2.1** Registered users shall be able to reach posts, articles and doctors related to the options they choose from chatbot decision tree.
+        * **1.1.2.2.1** Users shall be able to reach posts related to the options they choose from chatbot decision tree.
+        * **1.1.2.2.2** Users shall be able to learn probable causes for their symptoms related to the options they choose from chatbot decision tree.
+        * **1.1.2.2.3** Users shall be able to learn which _Category_ to add to posts when creating their posts, related to the options they choose from chatbot decision tree.
 
      * ### 1.1.2.3 Articles
         
@@ -151,65 +149,45 @@ _Please keep alphabetical order while editing._
         * **1.1.2.3.3** Article-owners shall be able to edit articles they created.
         * **1.1.2.3.4** Article-owners shall be able to delete articles they created.
         * **1.1.2.3.5** Users shall be able to read articles.
-        * **1.1.2.3.6** Article-owners shall add tags that describes which medical major the article they are creating is about while creating articles. (will be edited. add categories)
+        * **1.1.2.3.6** Article-owners shall add tags and categories that describes which medical major the article they are creating is about while creating articles. 
         * **1.1.2.3.7** Registered users shall be able to upvote or downvote an article.
 
     * ### 1.1.2.4 Following Tags/Categories
-        * **1.1.2.4.1** Registered users shall be able to follow tags and categories. (will be edited. delete tags)
-        * **1.1.2.4.2** Registered users shall be able to view their followed tags and categories. (will be edited. delete tags)
-        * **1.1.2.4.3** Registered users shall be able to unfollow previously followed tags and categories. (will be edited. delete tags)
-        * **1.1.2.4.4** Registered users shall have a personalized home page including recent discussion threads and articles about their followed tags and categories. (will be edited. delete tags and maybe aritcles)
+        * **1.1.2.4.1** Registered users shall be able to follow categories. 
+        * **1.1.2.4.2** Registered users shall be able to view their followed categories. 
+        * **1.1.2.4.3** Registered users shall be able to unfollow previously followed categories. 
+        * **1.1.2.4.4** Registered users shall have a personalized home page including recent posts about their followed categories. (will be edited. delete tags and maybe articles)
 
-* ### 1.1.3 Notifications (will be deleted)
+* ### 1.1.3 Search & Sort Requirements
 
-   * **1.1.3.1** Registered users shall get notification after signed up.
-   * **1.1.3.2** Registered users shall get notification when their posts have commented.
-   * **1.1.3.3** Registered users shall get notification when other users comment a post that they commented.
-   * **1.1.3.4** Registered users shall get notification when other users upvoted their comments.
-   * **1.1.3.5** Registered users shall get notification when other users upvoted their articles.
-   * **1.1.3.6** Registered users shall be able to modify their notification preferences.
+    * ### 1.1.3.1 Searching 
 
-* ### 1.1.4 Search & Sort Requirements
+        * **1.1.3.1.1** Users shall be able to use search mechanism.
+        * **1.1.3.1.2** Users shall be able to search posts and articles by categories.
+        * **1.1.3.1.3** Users shall be able to search posts and articles by tags.
+        * **1.1.3.1.4** Users shall be able to search posts, articles and user profiles by the names of the doctors that contributed to them.
+        * **1.1.3.1.5** Users shall be able to search posts, articles and user profiles by the usernames.
+        * **1.1.3.1.6** Users shall be able to search among posts in the _Forum_ with the titles, body, authors of the posts.
+        * **1.1.3.1.7** Users shall be able to search among articles in the _Articles_ with the titles, body, authors of the articles.
+        * **1.1.3.1.8** Registered users shall have a recent search history.
+        * **1.1.3.1.9** Users shall be able to search among posts and articles with semantic tags and keywords.
+        * **1.1.3.1.10** Users shall be able to search with a given geolocation and radius.
 
-    * ### 1.1.4.1 Searching 
+* ### 1.1.4 Admin Requirements
 
-        * **1.1.4.1.1** Users shall be able to use search mechanism.
-        * **1.1.4.1.2** Users shall be able to search discussion threads and articles by categories.
-        * **1.1.4.1.3** Users shall be able to search discussion threads and articles by tags.
-        * **1.1.4.1.4** Users shall be able to search discussion threads, articles and user profiles by the names of the doctors that contributed to them.
-        * **1.1.4.1.5** Users shall be able to search discussion threads, articles and user profiles by the usernames.
-        * **1.1.4.1.6** Users shall be able to search among discussion threads in the _Forum_ with the titles, authors, dates of the posts. (will be edited. delete dates)
-        * **1.1.4.1.7** Users shall be able to search among articles in the _Articles_ with the titles, authors, dates of the articles. (will be edited. delete dates)
-        * **1.1.4.1.8** Registered users shall have a recent search history.
-        * **1.1.4.1.9** Users shall be able to search among discussion threads and articles with semantic tags and keywords.
-        * **1.1.4.1.10** Users shall be able to search with a given geolocation and radius.
-
-    * ### 1.1.4.2 Sorting (will be deleted)
-
-        * **1.1.4.2.1** Users shall be able to sort discussion threads in the Forum by the number of comments.
-        * **1.1.4.2.2** Users shall be able to sort discussion threads in the Forum by the number of upvotes.
-        * **1.1.4.2.3** Users shall be able to sort discussion threads in the Forum by the date of creation.
-        * **1.1.4.2.4** Users shall be able to sort discussion threads in the Forum by the date of the last comment.
-        * **1.1.4.2.5** Users shall be able to sort discussion threads in the Forum alphabetically in ascending or descending order.
-        * **1.1.4.2.7** Users shall be able to sort articles in the _Articles_ by the number of upvotes.
-        * **1.1.4.2.8** Users shall be able to articles in the _Articles_ by the date of creation.
-        * **1.1.4.2.9** Users shall be able to sort articles in the _Articles_ alphabetically in ascending or descending order.
-
-* ### 1.1.5 Admin Requirements
-
-    * **1.1.5.1** Admins shall be able to log in with their usernames and passwords from the admin login page.
-    * **1.1.5.2** Admins shall be able to see posts and comments reported by registered users.
-    * **1.1.5.3** Admins shall be able to remove posts and comments.
-    * **1.1.5.4** Admins shall be able to see reported registered users.
-    * **1.1.5.5** Admins shall be able to see profiles of all users.
-    * **1.1.5.6** Admins shall be able to remove registered users from the system according to their decision.
-    * **1.1.5.7** Admins shall be able to ban registered users permanently or for 1-7 days according to their decision.
-    * **1.1.5.8** Admins shall be able to see verification requests of doctors
-    * **1.1.5.9** Admins shall be able to verify doctors.
-    * **1.1.5.10** Admins should be able to see their past activities of removing, banning registered users or verifying doctors etc.
-    * **1.1.5.11** Admins should get notifications for new reports and verification requests of doctors.
-    * **1.1.5.12** Admins should be able to send e-mails to registered users.
-    * **1.1.5.13** Admins should be able to add new admins.
+    * **1.1.4.1** Admins shall be able to log in with their usernames and passwords from the admin login page.
+    * **1.1.4.2** Admins shall be able to see posts and comments reported by registered users.
+    * **1.1.4.3** Admins shall be able to remove posts and comments.
+    * **1.1.4.4** Admins shall be able to see reported registered users.
+    * **1.1.4.5** Admins shall be able to see profiles of all users.
+    * **1.1.4.6** Admins shall be able to remove registered users from the system according to their decision.
+    * **1.1.4.7** Admins shall be able to ban registered users permanently or for 1-7 days according to their decision.
+    * **1.1.4.8** Admins shall be able to see verification requests of doctors
+    * **1.1.4.9** Admins shall be able to verify doctors.
+    * **1.1.4.10** Admins should be able to see their past activities of removing, banning registered users or verifying doctors etc.
+    * **1.1.4.11** Admins should be able to see new reports and verification requests of doctors.
+    * **1.1.4.12** Admins should be able to send e-mails to registered users.
+    * **1.1.4.13** Admins should be able to add new admins.
 
 ## 1.2 System Requirements
 
@@ -217,24 +195,17 @@ _Please keep alphabetical order while editing._
 
     * ### 1.2.1.1 Forum
 
-        * **1.2.1.1.1** System shall highlight doctors' comments by placing them on the top in a discussion thread. (will be deleted. doctors may be in a dialog in the comments section. It would be meaningless)
-        * **1.2.1.1.2** System shall highlight post-owner's comments in a discussion thread by showing an _"Post owner"_ text on top of that comment.
-        * **1.2.1.1.3** System should indicate posts edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.1.1.4** System should show previous versions of a post if it is edited by a registered user. (will be deleted. It is meaningless. Editing has a purpose such that old version got obsolete. No need to show it)
-        * **1.2.1.1.5** System should indicate comments edited by a registered user by showing an _"edited"_ message on top of that comment.
-        * **1.2.1.1.6** System should keep and -show if needed- previous versions of a comment if it is edited by a registered user. (will be deleted. It is meaningless. Editing has a purpose such that old version got obsolete. No need to show it)
-        * **1.2.1.1.7** System should indicate comments deleted by a registered user by showing a _"deleted comment"_ message in place of the deleted comment.  (will be deleted. It is meaningless. Deleting has a purpose such that old version got obsolete. No need to show it)
+        * **1.2.1.1.2** System shall highlight post-owner's comments in a post by showing an _"Post owner"_ text on top of that comment.
         * **1.2.1.1.8** System should delete all discussion-thread with its post and comments if a registered user deletes his/her post.
         * **1.2.1.1.9** System shall show number of upvotes given to a post or a comment in that post or comment.
         * **1.2.1.1.10** System should show number of downvotes given to a post or a comment in that post or comment.
-        * **1.2.1.1.11** System shall sort comments of doctors in a discussion thread by the number of upvotes and show them at the top. (will be deleted. Dialog argument again)
-        * **1.2.1.1.12** System shall sort comments of members in a discussion thread by the date of creation of the comments and show them below the comments of doctors.
+        * **1.2.1.1.12** System shall sort comments of members in a post by the date of creation of the comments.
 
-    * ### 1.2.1.2 Chatbot (add some requirements maybe)
+    * ### 1.2.1.2 Chatbot 
 
         * **1.2.1.2.1** Chatbot shall be able to run for multiple users at the same time.
-        * **1.2.1.2.2** Chatbot shall use labels to find posts and articles related to user decisions. (will be edited. delete tags, write categories)
-        * **1.2.1.2.3** Chatbot shall offer some suggestions after the query, including related tags to the discomfort and links to related articles and post under the given tags. (will be edited. delete tags, write categories)
+        * **1.2.1.2.2** Chatbot shall use categories to find posts and articles related to user decisions.
+        * **1.2.1.2.3** Chatbot shall offer some suggestions after the query, including related categories to the discomfort and links to related posts under the given tags. 
 
 
 # 2. Non-Functional Requirements
