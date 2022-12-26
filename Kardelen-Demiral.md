@@ -333,6 +333,7 @@ Here is a photo of me 😊
 |6|Opened the [pull request #487](https://github.com/bounswe/bounswe2022group5/pull/487).| 15 minutes |Pull request|
 |7|Reviewed and merged the [pull request #506](https://github.com/bounswe/bounswe2022group5/pull/506).| 15 minutes |Review|
 |8|Reviewed and merged the [pull request #507](https://github.com/bounswe/bounswe2022group5/pull/507).| 10 minutes |Review|
+|9|Reviewed and merged the [pull request #508](https://github.com/bounswe/bounswe2022group5/pull/508).| 10 minutes |Review|
 
 
 
