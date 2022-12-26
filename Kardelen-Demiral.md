@@ -334,6 +334,10 @@ Here is a photo of me 😊
 |7|Reviewed and merged the [pull request #506](https://github.com/bounswe/bounswe2022group5/pull/506).| 15 minutes |Review|
 |8|Reviewed and merged the [pull request #507](https://github.com/bounswe/bounswe2022group5/pull/507).| 10 minutes |Review|
 |9|Reviewed and merged the [pull request #508](https://github.com/bounswe/bounswe2022group5/pull/508).| 10 minutes |Review|
+|10|Opened the [issue #515](https://github.com/bounswe/bounswe2022group5/issues/515). Self-assigned it.|5 minutes|Documentation|
+|11|Fixed a bug related to an overflow in the category names shown in post/article view pages. |20 minutes|Coding|
+|12|Opened the [pull request #516](https://github.com/bounswe/bounswe2022group5/pull/516).| 10 minutes |Pull request|
+
 
 
 
