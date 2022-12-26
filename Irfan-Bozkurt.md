@@ -182,6 +182,8 @@ irfanbozkurt123@gmail.com
 |Performed several deployments to support members from other teams.
 |Detected a bug on "get all posts" endpoint & fixed it. See the [issue](https://github.com/bounswe/bounswe2022group5/issues/495) and the [pr](https://github.com/bounswe/bounswe2022group5/pull/498)
 |Had a meeting with @Canberk to solve some problems including migrations, constraints, environment variables & postman. Did brainstorming over [this PR](https://github.com/bounswe/bounswe2022group5/issues/478)
+|Pulled, read & tested [this PR](https://github.com/bounswe/bounswe2022group5/pull/523)
+|Performed database cleansing before the presentation. Many test-purposed entries with complex foreign key constraints were carefully removed from database with detailed scripts.
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 </details>
