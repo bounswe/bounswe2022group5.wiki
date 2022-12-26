@@ -331,6 +331,7 @@ Here is a photo of me 😊
 |4|Opened the [pull request #474](https://github.com/bounswe/bounswe2022group5/pull/474).| 15 minutes |Pull request|
 |5|Finished the implementation of search functionalities for the mobile application. |3 hours|Coding|
 |6|Opened the [pull request #487](https://github.com/bounswe/bounswe2022group5/pull/487).| 15 minutes |Pull request|
+|7|Reviewed and merged the [pull request #506](https://github.com/bounswe/bounswe2022group5/pull/506).| 15 minutes |Review|
 
 
 
