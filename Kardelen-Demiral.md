@@ -337,6 +337,9 @@ Here is a photo of me 😊
 |10|Opened the [issue #515](https://github.com/bounswe/bounswe2022group5/issues/515). Self-assigned it.|5 minutes|Documentation|
 |11|Fixed a bug related to an overflow in the category names shown in post/article view pages. |20 minutes|Coding|
 |12|Opened the [pull request #516](https://github.com/bounswe/bounswe2022group5/pull/516).| 10 minutes |Pull request|
+|13|Added comment deletion functionality to the mobile application. |30 minutes|Coding|
+|14|Opened the [pull request #519](https://github.com/bounswe/bounswe2022group5/pull/519).| 10 minutes |Pull request|
+
 
 
 
