@@ -88,13 +88,14 @@ A. Reporting each task performed by each team last week. A quick review and info
 |3| [Backend] Fetching Upvoted Articles and Post by User Id | Mehmet Emre Akbulut | 24/12/2022 20:00 | Oğuzhan Demirel | 23/12/2022 22:00 |
 |4| [Backend] Report endpoint implementation | Alper Canberk Balcı | 25/12/2022 20:00 | Mehmet Emre Akbulut | 25/12/2022 22:00 |
 |5| [Mobile] Implementing search functionality by Keyword, Category, Geolocation| Kardelen Demiral| 25/12/2022 23:59 | Halil Burak Pala | 26/12/2022 23:59 |
-|6| [Mobile] Implementing chatbot| Oğuzhan Şenol | 25/12/2022 23:59 |Baver Bengin Beştaş|26/12/2022 23:59 |
+|6| [Mobile] Implementing chatbot| Engin Oğuzhan Şenol | 25/12/2022 23:59 |Baver Bengin Beştaş|26/12/2022 23:59 |
 |7| [Mobile] Category following| Baver Bengin Beştaş | 25/12/2022 23:59 |Kardelen Demiral| 26/12/2022 23:59|
 |8| [Mobile] Implementing text annotations | Halil Burak Pala | 25/12/2022 23:59 |Oğuzhan Şenol|26/12/2022 23:59|
 |9| [Frontend] Creating doctor profile pages  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Burak Mert | 26/12/2022 23:00 |
 |10| [Frontend] Implementing ChatBot  | Sinan Kerem Gündüz, Ozan Kılıç  | 26/12/2022 22:00 | Yavuz Samet Topçuoğlu | 26/12/2022 23:00 |
 |11| [Documentation] Requirements editing for Final Milestone | Alper Canberk Balcı | 25/12/2022 20:00 | Mehmet Emre Akbulut | 25/12/2022 22:00 |
 |12| [Frontend] Displaying ontology suggested labels  | Yavuz Samet Topcuoglu  | 26/12/2022 22:00 | Sinan Kerem Gündüz | 26/12/2022 23:00 |
+|13| [Milestone] Creating Scenarios for the Final Milestone Presentation  | Alper Canberk Balcı | 27/12/2022 02:00 | Mehmet Emre Akbulut, Engin Oğuzhan Şenol, Burak Mert  | 27/12/2022 12:00 |
 
 
 ## Next Meeting Info
