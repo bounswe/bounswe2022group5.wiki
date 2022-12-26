@@ -1,8 +1,9 @@
 # Chatbot Conversation Tree
 
-- Version: 1.0
+- Version: 1.1
 - Format: JSON
-- Document: [chatbot_conversation_v1.1.txt](https://github.com/bounswe/bounswe2022group5/files/10282172/chatbot_conversation_v1.1.txt)
+- Document: [chatbot_conversation_v1.1.txt](https://github.com/bounswe/bounswe2022group5/files/10304772/chatbot_conversation_v1.1.txt)
+
 
 
 This version is an initial version of the Chatbot conversation.  
