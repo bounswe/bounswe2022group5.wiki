@@ -306,6 +306,6 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5.3|Wrote more unit tests for the `report_content` API. Opened [PR #523](https://github.com/bounswe/bounswe2022group5/pull/523). See [Issue #478](https://github.com/bounswe/bounswe2022group5/issues/478). |2 hours |Coding|
 |6|Opened [Issue #479](https://github.com/bounswe/bounswe2022group5/issues/479). Requirements were edited. See [Changes in Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Changes-in-Requirements) for documentation. |8 hours|Documentation|
 |7|Reviewed [Pull Request #485](https://github.com/bounswe/bounswe2022group5/pull/485). |30 minutes|Review|
-|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). New scenarios will be written for the presentation. See (doc) for documentation. |1 hours|Milestone, Documentation|
+|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). Wrote new scenarios for the presentation. See (doc) for documentation. |3 hours|Milestone, Documentation|
 </details>
 
