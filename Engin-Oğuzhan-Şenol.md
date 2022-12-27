@@ -41,55 +41,53 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
-|2|Creating profile photo pop up.|4 hours|Enhancement|
-|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
-|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+|1|Attended [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). Last meeting before the final milestone.|2 hours|Meeting|
+|2|Implementing the chatbot for mobile application|5 hours|Enhancement|
+|3|Bug fixing in chatbot implementation|2 hours|Bug Fix|
+
 
 </details>
 </blockquote>
 <blockquote>
 <detail>
 <summary> 
-<h3>Week 23 (12.12.2022 - 19.12.2022) </h3>
+<h3>Week 23 (13.12.2022 - 19.12.2022) </h3>
 </summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
-|2|Creating profile photo pop up.|4 hours|Enhancement|
-|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
-|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+|1|Attended [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). Started to prepare for the next milestone as group|2 hours|Meeting|
+|2|Attended [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6). Started to prepare for the final milestone as mobile team.|2 hours|Meeting|
+|3|Research about which Chatbot will be used for our application.|2 hours|Research|
+|4|Discussing with other teams to determine the questions and conversation tree of chatbot.|1.5 hours|Discussion|
 
 </details>
 </blockquote>
 <blockquote>
 <detail>
 <summary> 
-<h3>Week 22 (05.12.2022 - 11.12.2022) </h3>
+<h3>Week 22 (06.12.2022 - 12.12.2022) </h3>
 </summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
-|2|Creating profile photo pop up.|4 hours|Enhancement|
-|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
-|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
 
 </details>
 </blockquote>
 <blockquote>
 <details>
 <summary> 
-<h3>Week 21 (29.11.2022 - 04.12.2022) </h3>
+<h3>Week 21 (29.11.2022 - 05.12.2022) </h3>
 </summary>
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
-|2|Creating profile photo pop up.|4 hours|Enhancement|
-|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
-|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+|1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 hours|Meeting|
+|2|Finishing the edit profile page for mobile|2 hours|Enhancement|
+|3|Creating activity history pages for articles, posts, comments, upvotes.|10 hours|Enhancement|
+|4|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|20 minutes|Review|
+|5|Created and be merged the pull requests [#398](https://github.com/bounswe/bounswe2022group5/pull/398), [#422](https://github.com/bounswe/bounswe2022group5/pull/422).|30 minutes|Enhancement|
+|6|Created and be merged the pull requests [#398](https://github.com/bounswe/bounswe2022group5/pull/398), [#422](https://github.com/bounswe/bounswe2022group5/pull/422).|30 minutes|Documentation|
 
 </details>
 </blockquote>
@@ -101,10 +99,11 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
-|2|Creating profile photo pop up.|4 hours|Enhancement|
-|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
-|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+|1|Attended [Meeting 20.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1).|2 hours|Meeting|
+|2|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
+|3|Creating profile photo pop up.|4 hours|Enhancement|
+|4|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
+|5|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
 
 </details>
 </blockquote>
@@ -116,6 +115,8 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
+|1|Attended [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). Started to prepare for the next milestone, and took the meeting notes.|2 hours|Meeting|
+
 
 </details>
 </blockquote>
@@ -127,6 +128,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
+|1|Attended [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). Started to prepare for the next milestone, and took the meeting notes.|2 hours|Meeting|
 
 </details>
 </blockquote>
