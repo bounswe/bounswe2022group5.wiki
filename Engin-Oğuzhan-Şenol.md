@@ -32,8 +32,69 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <details open>
 <summary> 
 <h2>CMPE 451</h2>
+</summary>
 <blockquote>
-<details open>
+<detail>
+<summary> 
+<h3>Week 24 (20.12.2022 - 26.12.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
+|2|Creating profile photo pop up.|4 hours|Enhancement|
+|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
+|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+
+</details>
+</blockquote>
+<blockquote>
+<detail>
+<summary> 
+<h3>Week 23 (12.12.2022 - 19.12.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
+|2|Creating profile photo pop up.|4 hours|Enhancement|
+|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
+|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+
+</details>
+</blockquote>
+<blockquote>
+<detail>
+<summary> 
+<h3>Week 22 (05.12.2022 - 11.12.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
+|2|Creating profile photo pop up.|4 hours|Enhancement|
+|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
+|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
+<summary> 
+<h3>Week 21 (29.11.2022 - 04.12.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Creating initial pages for activity history and edit profile|2 hours|Enhancement|
+|2|Creating profile photo pop up.|4 hours|Enhancement|
+|3|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|30 minutes|Review|
+|4|Created and be merged the pull request [#346](https://github.com/bounswe/bounswe2022group5/pull/346).|10 minutes|Enhancement|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
 <summary> 
 <h3>Week 20 (22.11.2022 - 28.11.2022) </h3>
 </summary>
@@ -47,7 +108,6 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 </details>
 </blockquote>
-</summary>
 <blockquote>
 <details>
 <summary> 
