@@ -34,7 +34,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <h2>CMPE 451</h2>
 </summary>
 <blockquote>
-<detail>
+<details open>
 <summary> 
 <h3>Week 24 (20.12.2022 - 26.12.2022) </h3>
 </summary>
@@ -43,13 +43,19 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |---|---|---|---|
 |1|Attended [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). Last meeting before the final milestone.|2 hours|Meeting|
 |2|Implementing the chatbot for mobile application|5 hours|Enhancement|
-|3|Bug fixing in chatbot implementation|2 hours|Bug Fix|
-
+|3|Implementing the tree Q/A configurations of the ChatBot|1.5 hours|Task|
+|4|Implementing updating medical history |4 hours|Enhancement|
+|5|Implementing redirecting to doctor's profile page|3 hours|Enhancement|
+|6|Bug fixing in chatbot implementation|2 hours|Bug Fix|
+|7|Bug fixing in post creation|30 minutes|Bug Fix|
+|8|Implemented and created the pull requests [#496](https://github.com/bounswe/bounswe2022group5/pull/496), [#510](https://github.com/bounswe/bounswe2022group5/pull/510), [#526](https://github.com/bounswe/bounswe2022group5/pull/526), [#532](https://github.com/bounswe/bounswe2022group5/pull/532).|1 hour|Enhancement|
+|9|Reviewed and merged pull requests [#474](https://github.com/bounswe/bounswe2022group5/pull/474), [#502](https://github.com/bounswe/bounswe2022group5/pull/502), [#517](https://github.com/bounswe/bounswe2022group5/pull/517), [#525](https://github.com/bounswe/bounswe2022group5/pull/525), [#527](https://github.com/bounswe/bounswe2022group5/pull/527), [#528](https://github.com/bounswe/bounswe2022group5/pull/528), [#530](https://github.com/bounswe/bounswe2022group5/pull/530), [#534]
+|10|Opened the issues [#465](https://github.com/bounswe/bounswe2022group5/issues/465), [#490](https://github.com/bounswe/bounswe2022group5/issues/490), [#491](https://github.com/bounswe/bounswe2022group5/issues/491), [#524](https://github.com/bounswe/bounswe2022group5/issues/524), [#529](https://github.com/bounswe/bounswe2022group5/issues/529), [#533](https://github.com/bounswe/bounswe2022group5/issues/533). Assigned to the issue[#489](https://github.com/bounswe/bounswe2022group5/issues/489)|1 hour|Task|
 
 </details>
 </blockquote>
 <blockquote>
-<detail>
+<details>
 <summary> 
 <h3>Week 23 (13.12.2022 - 19.12.2022) </h3>
 </summary>
@@ -57,14 +63,14 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). Started to prepare for the next milestone as group|2 hours|Meeting|
-|2|Attended [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6). Started to prepare for the final milestone as mobile team.|2 hours|Meeting|
+|2|Attended [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6). Started to prepare for the final milestone as mobile team.|1 hours|Meeting|
 |3|Research about which Chatbot will be used for our application.|2 hours|Research|
 |4|Discussing with other teams to determine the questions and conversation tree of chatbot.|1.5 hours|Discussion|
 
 </details>
 </blockquote>
 <blockquote>
-<detail>
+<details>
 <summary> 
 <h3>Week 22 (06.12.2022 - 12.12.2022) </h3>
 </summary>
@@ -82,12 +88,13 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1).|2 hours|Meeting|
-|2|Finishing the edit profile page for mobile|2 hours|Enhancement|
-|3|Creating activity history pages for articles, posts, comments, upvotes.|10 hours|Enhancement|
-|4|Reviewed and merged pull requests [#325](https://github.com/bounswe/bounswe2022group5/pull/325), [#326](https://github.com/bounswe/bounswe2022group5/pull/326).|20 minutes|Review|
-|5|Created and be merged the pull requests [#398](https://github.com/bounswe/bounswe2022group5/pull/398), [#422](https://github.com/bounswe/bounswe2022group5/pull/422).|30 minutes|Enhancement|
-|6|Created and be merged the pull requests [#398](https://github.com/bounswe/bounswe2022group5/pull/398), [#422](https://github.com/bounswe/bounswe2022group5/pull/422).|30 minutes|Documentation|
+|1|Attended [Meeting 21.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-21.1). Last meeting before the second milestone as group.|2 hours|Meeting|
+|2|Attended [Mobile Meeting 5](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-5). Last meeting before the second milestone as mobile team.|1 hours|Meeting|
+|3|Finishing the edit profile page for mobile|2 hours|Meeting|
+|4|Creating activity history pages for articles, posts, comments, upvotes.|10 hours|Enhancement|
+|5|Implemented and created the pull requests [#398](https://github.com/bounswe/bounswe2022group5/pull/398), [#422](https://github.com/bounswe/bounswe2022group5/pull/422), [#427](https://github.com/bounswe/bounswe2022group5/pull/427).|45 minutes|Enhancement|
+|6|Reviewed and merged pull requests [#389](https://github.com/bounswe/bounswe2022group5/pull/389), [#395](https://github.com/bounswe/bounswe2022group5/pull/395), [#396](https://github.com/bounswe/bounswe2022group5/pull/396), [#408](https://github.com/bounswe/bounswe2022group5/pull/408), [#425](https://github.com/bounswe/bounswe2022group5/pull/425).|20 minutes|Review|
+|7|Opened the issues [#399](https://github.com/bounswe/bounswe2022group5/issues/399), [#426](https://github.com/bounswe/bounswe2022group5/issues/426).|30 minutes|Task|
 
 </details>
 </blockquote>
@@ -115,7 +122,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Attended [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1). Started to prepare for the next milestone, and took the meeting notes.|2 hours|Meeting|
+|1|Attended [Meeting 19.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-19.1).|2 hours|Meeting|
 
 
 </details>
@@ -129,6 +136,7 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Attended [Meeting 18.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-18.1). Started to prepare for the next milestone, and took the meeting notes.|2 hours|Meeting|
+|2|Attended [Mobile Meeting 4](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-4). Started to prepare for the second milestone as mobile team.|45 minutes|Meeting|
 
 </details>
 </blockquote>
