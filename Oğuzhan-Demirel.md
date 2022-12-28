@@ -229,4 +229,35 @@ Mail: oguzhan.demirel@boun.edu.tr
 |5|Reviewed [Issue #338](https://github.com/bounswe/bounswe2022group5/issues/338) with Pull Request. [PR 344](https://github.com/bounswe/bounswe2022group5/pull/344) |30 minutes |Review|
 |6|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel).|15 minutes |Documentation|
 
+### Week 10 (06/12/2022 - 12/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+
+
+### Week 11 (13/12/2022 - 19/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1)|2.5 hours|Meeting, Documentation|
+|2|Opened [Issue #431](https://github.com/bounswe/bounswe2022group5/issues/431) and made necessary implementations. Opened PR for that improvements. [PR 437](https://github.com/bounswe/bounswe2022group5/pull/437) |2 hours| Coding|
+|3|Opened [Issue #441](https://github.com/bounswe/bounswe2022group5/issues/441) and made necessary implementations. Opened PR for that improvements. [PR 442](https://github.com/bounswe/bounswe2022group5/pull/442) |2 hours| Coding|
+|4|Reviewed [Issue #436](https://github.com/bounswe/bounswe2022group5/issues/436) |30 minutes |Review|
+|5|Reviewed [Issue #440](https://github.com/bounswe/bounswe2022group5/issues/440) with Pull Requests. [PR 447](https://github.com/bounswe/bounswe2022group5/pull/447), [PR 450](https://github.com/bounswe/bounswe2022group5/pull/450) |1 hour |Review|
+|6|Reviewed [Issue #445](https://github.com/bounswe/bounswe2022group5/issues/445) with Pull Request. [PR 446](https://github.com/bounswe/bounswe2022group5/pull/446) |30 minutes |Review|
+|7|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel).|20 minutes |Documentation|
+
+### Week 12 (20/12/2022 - 26/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1)|2.5 hours|Meeting, Documentation|
+|2|Opened [Issue #462](https://github.com/bounswe/bounswe2022group5/issues/462) and made necessary implementations. Opened PR for that improvements. [PR 463](https://github.com/bounswe/bounswe2022group5/pull/463) |2 hours| Coding|
+|3|Opened [Issue #471](https://github.com/bounswe/bounswe2022group5/issues/471) and made necessary implementations. Opened PR for that improvements. [PR 472](https://github.com/bounswe/bounswe2022group5/pull/472) |2 hours| Coding|
+|4|Opened [Issue #492](https://github.com/bounswe/bounswe2022group5/issues/492) and made necessary implementations. Opened PR for that improvements. [PR 494](https://github.com/bounswe/bounswe2022group5/pull/494) |2 hours| Coding|
+|5|Reviewed [Issue #467](https://github.com/bounswe/bounswe2022group5/issues/467) with Pull Request. [PR 468](https://github.com/bounswe/bounswe2022group5/pull/468) |30 minutes |Review|
+|6|Reviewed [Issue #469](https://github.com/bounswe/bounswe2022group5/issues/469) with Pull Request. [PR 470](https://github.com/bounswe/bounswe2022group5/pull/470) |30 minutes |Review|
+|7|Reviewed [Issue #484](https://github.com/bounswe/bounswe2022group5/issues/484) with Pull Request. [PR 485](https://github.com/bounswe/bounswe2022group5/pull/485) |30 minutes |Review|
+|8|Added this week's effort to [my personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Oğuzhan-Demirel).|30 minutes |Documentation|
+
 </details>
