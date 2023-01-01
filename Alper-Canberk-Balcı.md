@@ -306,7 +306,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5.3|Wrote more unit tests for the `report_content` API. Opened [PR #523](https://github.com/bounswe/bounswe2022group5/pull/523). See [Issue #478](https://github.com/bounswe/bounswe2022group5/issues/478). |2 hours |Coding|
 |6|Opened [Issue #479](https://github.com/bounswe/bounswe2022group5/issues/479). Requirements were edited. See [Changes in Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Changes-in-Requirements) for documentation. |8 hours|Documentation|
 |7|Reviewed [Pull Request #485](https://github.com/bounswe/bounswe2022group5/pull/485). |30 minutes|Review|
-|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). Wrote new scenarios for the presentation. See (doc) for documentation. |5 hours|Milestone, Documentation|
+|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). Wrote new scenarios for the presentation. See [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone) for documentation. |5 hours|Milestone, Documentation|
 
 
 ### Week 13 (27/12/2022 - 02/01/2023) Welcome 2023!
@@ -318,6 +318,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |3|Opened [Issue #540](https://github.com/bounswe/bounswe2022group5/issues/540). |10 minutes|Milestone, Documentation|
 |4|Reviewed [Issue #538](https://github.com/bounswe/bounswe2022group5/issues/538). Commented under. |20 minutes|Review|
 |5|Edited [Sidebar-Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings). |10 minutes|Edit Wiki Sidebar|
+|6| Documented the Scenario 1. See [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
 
 </details>
 
