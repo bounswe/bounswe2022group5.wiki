@@ -1,6 +1,6 @@
 # Personal Information
 
-Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi University. I am going to use this wiki page for introducing myself and recording my weekly efforts for our CMPE 352 and CMPE 451 courses.
+Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi University. I am in the __mobile team__ of our CMPE 451 project. I am going to use this wiki page for introducing myself and recording my weekly efforts for our CMPE 352 and CMPE 451 courses.
 
 <img width="450" src="https://user-images.githubusercontent.com/61624884/157100374-40037c23-328b-4054-9d7a-4655339ae3e4.jpg">
 
@@ -15,6 +15,30 @@ Hi, I am Halil Burak. I am a senior computer engineering student at Boğaziçi U
 <details>
 
 <summary> <h2>Weekly Efforts for CMPE451</h2> </summary>
+
+## Week 12 (20/12/2022 - 26/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1).|2 hours|Meeting|
+|2|Implemented text annotation reading and creation functionalities. Relevant issue: [#459](https://github.com/bounswe/bounswe2022group5/issues/459), Relevant PR: [#502](https://github.com/bounswe/bounswe2022group5/pull/502)|10 hours|Coding|
+|3|Added logos to the mobile app. Relevant issue: [#504](https://github.com/bounswe/bounswe2022group5/issues/504), Relevant PR: [#507](https://github.com/bounswe/bounswe2022group5/pull/507)|30 minutes|Coding|
+|4|Implemented category following functionality. Relevant issue: [#509](https://github.com/bounswe/bounswe2022group5/issues/509), Relevant PR: [#517](https://github.com/bounswe/bounswe2022group5/pull/517)|4 hours|Coding|
+|5|Implemented text annotation deletion functionality. Relevant issue: [#520](https://github.com/bounswe/bounswe2022group5/issues/520), Relevant PR: [#525](https://github.com/bounswe/bounswe2022group5/pull/525)|2 hours|Coding|
+|5|Fixed a bug causing a wrong page redirection. Relevant issue: [#521](https://github.com/bounswe/bounswe2022group5/issues/521), Relevant PR: [#527](https://github.com/bounswe/bounswe2022group5/pull/527)|15 minutes|Coding|
+|6|Implemented showing labels in a post/article. Relevant issue: [#522](https://github.com/bounswe/bounswe2022group5/issues/522), Relevant PR: [#530](https://github.com/bounswe/bounswe2022group5/pull/530)|1 hour|Coding|
+|7|Fixed bugs mentioned in [#531](https://github.com/bounswe/bounswe2022group5/issues/531). Relevant issue: [#531](https://github.com/bounswe/bounswe2022group5/issues/531), Relevant PR: [#534](https://github.com/bounswe/bounswe2022group5/pull/534)|1 hour|Coding|
+|8|Reviewed comment deletion functionality. Relevant PR: [#519](https://github.com/bounswe/bounswe2022group5/pull/519)|15 minutes|Code Review|
+|9|Reviewed searching functionality. Relevant PR: [#487](https://github.com/bounswe/bounswe2022group5/pull/487)|20 minutes|Code Review|
+|10|Reviewed a bug fix in chatbot implementation. Relevant PR: [#532](https://github.com/bounswe/bounswe2022group5/pull/532)|15 minutes|Code Review|
+|10|Reviewed a bug fix in chatbot implementation. Relevant PR: [#532](https://github.com/bounswe/bounswe2022group5/pull/532)|15 minutes|Code Review|
+
+## Week 11 (13/12/2022 - 19/12/2022)
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended the [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1).|2 hours|Meeting|
+|2|Attended the [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6).|1 hour|Meeting|
 
 ## Week 10 (06/12/2022 - 12/12/2022)
 
