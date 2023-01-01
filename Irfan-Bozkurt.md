@@ -187,3 +187,14 @@ irfanbozkurt123@gmail.com
 |Updated [personal wiki page](https://github.com/bounswe/bounswe2022group5/wiki/Irfan-Bozkurt)
 
 </details>
+
+
+<details>
+
+<summary> Week 13: 28/12/2022 - 02/12/2022</summary>
+
+|Task|
+|---|
+|Worked on deliverables
+
+</details>
