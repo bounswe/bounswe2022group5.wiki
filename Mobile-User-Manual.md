@@ -1,0 +1,142 @@
+# Hippocrates Mobile Application
+Welcome to Android application of __Hippocrates__!
+
+Hippocrates is a __medical experience sharing plotform__. Users can share any medical-related issues by posts, comments and read articles written by doctors.
+
+## User Manual
+
+### Sign up
+- To sign up to our application, use sign-up page of our app. You can access sign-up page from the landing page, which is log-in page. In the newly opened sign-up page, firstly choose your account type. There are two account types: _Member_ and _Doctor_. If you are a doctor and you can send us a demonstrative document about that, you can register as a _Doctor_. Otherwise, regular users should choose _Member_ user type. After choosing your user type, you can fill the form and submit it. After signing up, you can log in and use the app.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210185301-319dbe44-272e-4c33-9a83-ab9e48188a85.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210185787-3febe251-40bb-4767-aeff-ca5b5fdf82fe.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210185804-d1f3ee7f-a639-49aa-a979-63bb468675ec.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Tap 'Log in'
+        </th>
+        <th>
+            Choose your user type (1)
+        </th>
+        <th>
+            Choose your user type (2)
+        </th>
+    </tr>
+    <tr>
+        <th colspan="3">
+            <br /> 
+        </th>
+    </tr>
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210175806-9f3d9f31-0926-450b-a7ff-ca87c7c46106.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210185827-5d09caa0-b73c-43f6-b701-5df28514bf81.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210185832-7fd8cc8c-5971-441d-b4b0-ec570c3379a0.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Member sign-up
+        </th>
+        <th>
+            Doctor sign-up (1)
+        </th>
+        <th>
+            Doctor sign-up (2)
+        </th>
+    </tr>
+</table>
+
+### Log-in
+- To log-in to the app, just use log-in page which is the landing page of the app. You can also browse in the app without logging in, but you will not be able to create posts, comments, articles, upvote-downvote them or create annotations.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210175791-7d842e63-5db6-4538-82d6-9c43b3c264cc.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186202-5d62a3df-ef7c-4e97-b96b-f40cfc43e564.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Log in page
+        </th>
+        <th>
+            To use the app without logging in
+        </th>
+    </tr>
+</table>
+
+### Home Page: Browse the app
+- Our app consists of three main sections. You can browse these sections by the bottom bar.
+1. __Forum__: You can read and create posts, comments.
+2. __Articles__: You can read articles written by doctors, create a new one if you are a doctor.
+3. __Chatbot__: You can use to discover the category related to your problem.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186345-56919cb6-bfe1-4c24-ada5-c99a06f7af7f.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186349-725c0467-4d12-4dbd-9710-64c28de4f24d.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186354-50a557a0-e22d-4269-9871-175f1ea6f74d.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            1. Forum
+        </th>
+        <th>
+            2. Articles
+        </th>
+        <th>
+            3. Chatbot
+        </th>
+    </tr>
+</table>
+
+- You can use drawer to reach your profile page and categories. You can reach log-in page if you are not registered to the app yet.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186563-b2aca1b0-0be6-4e71-bde7-d2a5252113a6.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186558-ad06687c-f488-430f-8f7a-b83aae9274ee.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186560-90f7f1ec-391b-45b3-ae2b-acdbe2e1af57.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Drawer can be reached from here
+        </th>
+        <th>
+            If you are registered
+        </th>
+        <th>
+            If you are not registered
+        </th>
+    </tr>
+</table>
+
