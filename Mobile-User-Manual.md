@@ -83,6 +83,20 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 </table>
 
 ### Home Page: Browse the app
+- Home page is the page where you can reach contents of the app. 
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186895-0fa6a6ec-e5a7-4633-b6cc-47dd2c5d1354.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210186898-b30f05c2-423a-4c15-918f-7c1f9ccae360.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
+
 - Our app consists of three main sections. You can browse these sections by the bottom bar.
 1. __Forum__: You can read and create posts, comments.
 2. __Articles__: You can read articles written by doctors, create a new one if you are a doctor.
