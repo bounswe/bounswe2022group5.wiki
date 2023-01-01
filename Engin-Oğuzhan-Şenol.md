@@ -36,6 +36,21 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 <blockquote>
 <details open>
 <summary> 
+<h3>Week 25 (28.12.2022 - 03.01.2022) </h3>
+</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Prepared the [status of the requirements](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/FM_Report_Group5.md#status-of-the-requirements) for Final Milestone Report.|2 hours|Task|
+|2|Filled my [summary of work performed](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/FM_Report_Group5.md#engin-oğuzhan-şenol)|45 minutes|Documentation|
+|3|Prepared the [individual milestone report](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/Individual%20Milestone%20Reports.md#member-engin-oğuzhan-şenol)|1.5 hours|Documentation|
+|4|Opened the issue [#541](https://github.com/bounswe/bounswe2022group5/issues/541).|15 minutes|Task|
+
+</details>
+</blockquote>
+<blockquote>
+<details>
+<summary> 
 <h3>Week 24 (20.12.2022 - 26.12.2022) </h3>
 </summary>
 
@@ -49,8 +64,8 @@ Hello, I am Engin Oğuzhan Şenol. I am a senior student at Boğaziçi Universit
 |6|Bug fixing in chatbot implementation|2 hours|Bug Fix|
 |7|Bug fixing in post creation|30 minutes|Bug Fix|
 |8|Implemented and created the pull requests [#496](https://github.com/bounswe/bounswe2022group5/pull/496), [#510](https://github.com/bounswe/bounswe2022group5/pull/510), [#526](https://github.com/bounswe/bounswe2022group5/pull/526), [#532](https://github.com/bounswe/bounswe2022group5/pull/532).|1 hour|Enhancement|
-|9|Reviewed and merged pull requests [#474](https://github.com/bounswe/bounswe2022group5/pull/474), [#502](https://github.com/bounswe/bounswe2022group5/pull/502), [#517](https://github.com/bounswe/bounswe2022group5/pull/517), [#525](https://github.com/bounswe/bounswe2022group5/pull/525), [#527](https://github.com/bounswe/bounswe2022group5/pull/527), [#528](https://github.com/bounswe/bounswe2022group5/pull/528), [#530](https://github.com/bounswe/bounswe2022group5/pull/530), [#534]
-|10|Opened the issues [#465](https://github.com/bounswe/bounswe2022group5/issues/465), [#490](https://github.com/bounswe/bounswe2022group5/issues/490), [#491](https://github.com/bounswe/bounswe2022group5/issues/491), [#524](https://github.com/bounswe/bounswe2022group5/issues/524), [#529](https://github.com/bounswe/bounswe2022group5/issues/529), [#533](https://github.com/bounswe/bounswe2022group5/issues/533). Assigned to the issue[#489](https://github.com/bounswe/bounswe2022group5/issues/489)|1 hour|Task|
+|9|Reviewed and merged pull requests [#474](https://github.com/bounswe/bounswe2022group5/pull/474), [#502](https://github.com/bounswe/bounswe2022group5/pull/502), [#517](https://github.com/bounswe/bounswe2022group5/pull/517), [#525](https://github.com/bounswe/bounswe2022group5/pull/525), [#527](https://github.com/bounswe/bounswe2022group5/pull/527), [#528](https://github.com/bounswe/bounswe2022group5/pull/528), [#530](https://github.com/bounswe/bounswe2022group5/pull/530), [#534](https://github.com/bounswe/bounswe2022group5/pull/534).
+|10|Opened the issues [#465](https://github.com/bounswe/bounswe2022group5/issues/465), [#490](https://github.com/bounswe/bounswe2022group5/issues/490), [#491](https://github.com/bounswe/bounswe2022group5/issues/491), [#524](https://github.com/bounswe/bounswe2022group5/issues/524), [#529](https://github.com/bounswe/bounswe2022group5/issues/529), [#533](https://github.com/bounswe/bounswe2022group5/issues/533). Assigned to the issue [#489](https://github.com/bounswe/bounswe2022group5/issues/489).|1 hour|Task|
 
 </details>
 </blockquote>
