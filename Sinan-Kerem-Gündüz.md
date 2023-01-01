@@ -311,5 +311,42 @@ Hello! My name is Sinan Kerem, I am currently studying Computer Engineering in B
 |9|Updated my personal wiki page | 25 minutes|Documentation|
 </details>
 
+<details>
+<summary> Week #10 (06/12/2022 - 12/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended [Customer Milestone 2 Presentation / Meeting](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-2-Presentation-Notes).|180 minutes |Meeting|
+|2|Documented my personal effort to the [Customer Milestone Deliverables 2](https://github.com/bounswe/bounswe2022group5/tree/master/deliverables/CMPE352_Milestone_2)|45 minutes |Documentation|
+</details>
+
+<details>
+<summary> Week #11 (13/12/2022 - 19/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Started researching about a ChatBot implementation, looked for components/online bots which can be useful|180 minutes |Research|
+|2|Attended [Meeting 23.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-23.1) |120 minutes|Meeting |
+|2|Documented my personal effort to the [Customer Milestone Deliverables 2](https://github.com/bounswe/bounswe2022group5/tree/master/deliverables/CMPE352_Milestone_2)|45 minutes |Research|
+|3|Had a small meeting with mobile team about chatbot implementation and tree structure.|60 minutes |Meeting|
+</details>
+
+<details>
+<summary> Week #12 (20/12/2022 - 27/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Continued on research of ChatBot implementation examples online together with [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol) , [Ozan Kılıç](https://github.com/bounswe/bounswe2022group5/wiki/Ozan-Kılıç)|90 minutes |Research|
+|2|Attended [Meeting 24.1](https://github.com/bounswe/bounswe2022group5/wiki/Meeting-24.1) |120 minutes|Meeting |
+|3|Opened issue [#466](https://github.com/bounswe/bounswe2022group5/issues/466), which is about integrating the ChatBot we have found to our codebase. And Implemented.|40 minutes |Documentation|
+|4|Opened issue [#489](https://github.com/bounswe/bounswe2022group5/issues/489), to fill in the chatbot tree together with mobile team|20 minutes |Documentation|
+|4|Opened issue [#493](https://github.com/bounswe/bounswe2022group5/issues/493), Implemented delete functionality on our website. Integrated it with Posts and added button to delete posts. |150 minutes |Documentation, Implementation|
+|5|Opened issue [#511](https://github.com/bounswe/bounswe2022group5/issues/511), Small issue to change the botID in the codebase.|20 minutes |Documentation, Implementation|
+|6|Opened PR [#488](https://github.com/bounswe/bounswe2022group5/pull/488) related with issue [#466](https://github.com/bounswe/bounswe2022group5/issues/466) |10 minutes| Pull Request| 
+|7|Opened PR [#497](https://github.com/bounswe/bounswe2022group5/pull/497) related with issue [#493](https://github.com/bounswe/bounswe2022group5/issues/466) |15 minutes| Pull Request| 
+|8|Opened PR [#513](https://github.com/bounswe/bounswe2022group5/pull/513) related with issue [#511](https://github.com/bounswe/bounswe2022group5/issues/466) |5 minutes| Pull Request| 
+|9|Together with [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol) and [Ozan Kılıç](https://github.com/bounswe/bounswe2022group5/wiki/Ozan-Kılıç), Added nodes and leaves to the tree in the external panel of the ChatBot that we have decided to use.|120 minutes|Documentation, Enhancement|
+|10|Updated my personal effort |25 minutes| Documentation|
+</details>
 
 </details>
