@@ -270,7 +270,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 
 
-### Week 10 (06/11/2022 - 12/12/2022)
+### Week 10 (06/12/2022 - 12/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -283,7 +283,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 
 
-### Week 11 (13/11/2022 - 19/12/2022)
+### Week 11 (13/12/2022 - 19/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -293,7 +293,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |4|Reviewed and merged [Pull Request #435](https://github.com/bounswe/bounswe2022group5/pull/435). See [Issue #434](https://github.com/bounswe/bounswe2022group5/issues/434). |30 minutes|Review|
 
 
-### Week 12 (20/11/2022 - 26/12/2022)
+### Week 12 (20/12/2022 - 26/12/2022)
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
@@ -306,6 +306,18 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5.3|Wrote more unit tests for the `report_content` API. Opened [PR #523](https://github.com/bounswe/bounswe2022group5/pull/523). See [Issue #478](https://github.com/bounswe/bounswe2022group5/issues/478). |2 hours |Coding|
 |6|Opened [Issue #479](https://github.com/bounswe/bounswe2022group5/issues/479). Requirements were edited. See [Changes in Requirements](https://github.com/bounswe/bounswe2022group5/wiki/Changes-in-Requirements) for documentation. |8 hours|Documentation|
 |7|Reviewed [Pull Request #485](https://github.com/bounswe/bounswe2022group5/pull/485). |30 minutes|Review|
-|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). Wrote new scenarios for the presentation. See (doc) for documentation. |3 hours|Milestone, Documentation|
+|8|Opened [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). Wrote new scenarios for the presentation. See (doc) for documentation. |5 hours|Milestone, Documentation|
+
+
+### Week 13 (27/12/2022 - 02/01/2023) Welcome 2023!
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Presented the Final Milestone Presentation (add link for notes?) with Emre, answered some questions. |2.5 + 0.5 = 3 hours|Presentation|
+|2|Opened [Issue #539](https://github.com/bounswe/bounswe2022group5/issues/539). |10 minutes|Milestone, Documentation|
+|3|Opened [Issue #540](https://github.com/bounswe/bounswe2022group5/issues/540). |10 minutes|Milestone, Documentation|
+|4|Reviewed [Issue #538](https://github.com/bounswe/bounswe2022group5/issues/538). Commented under. |20 minutes|Review|
+|5|Edited [Sidebar-Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings). |10 minutes|Edit Wiki Sidebar|
+
 </details>
 
