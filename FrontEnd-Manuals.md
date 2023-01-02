@@ -47,6 +47,21 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### 2. Logging in
 
+- To login the page after signing-up, you can directly redirect /login page, or again in anywhere of the application by clicking the "Log In" button on the navigation bar you can open the login page.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210270689-66bf6c01-bc28-4c83-8056-da4c114f0b26.png" width="800"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Log In
+        </th>
+    </tr>
+</table>
+
 ### 3. Home Page: Browse the app
 
 ### 4. Post Page
