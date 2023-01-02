@@ -196,5 +196,6 @@ irfanbozkurt123@gmail.com
 |Task|
 |---|
 |Worked on deliverables
+|Written [Software Package](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/Software%20Package.md) section of the final deliverables. See the [issue](https://github.com/bounswe/bounswe2022group5/issues/543)
 
 </details>
