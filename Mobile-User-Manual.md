@@ -457,7 +457,6 @@ This is the manual of the Android application of the __Hippocrates__.
 </table>
 
 
-
 ### 11. Searching
 
 ### 12. Chatbot
@@ -465,5 +464,29 @@ This is the manual of the Android application of the __Hippocrates__.
 ### 13. User Profile Page and Activity History
 
 ### 14. Annotations
+- Our mobile app includes text annotation functionality. You can create text annotations in a post or in an article. To create an annotation, select the text you want to annotate. Then tap on the __Annotate__ option. Annotations you created are visible to other users also.
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210246029-946ec293-9391-43af-8cb7-52bb0628d704.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210246026-7e98d820-0d91-4cdd-98ed-aa13f244ea37.png" width="270"/>
+        </th>
+    </tr>
+</table>
 
-
+- To see other annotations, use the options button that is on the upper left corner of the item and tap on the __See Text Annotations__ option. In the new page, you can see other text annotations created in this post. You can delete an annotation by tapping on the trash icon if you want.
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210247577-21c2f2f4-16df-4cfd-a7eb-b494c14096a4.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210247575-ce6992e8-348c-4ae7-8791-98d6ecd5d860.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210247568-75a78ab3-e277-474e-9d2c-67977c9c2c7c.png" width="270"/>
+        </th>
+    </tr>
+</table>
