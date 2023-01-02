@@ -145,6 +145,47 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### 4. Post Page
 
+
+- You can open up a post just by clicking onto it.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271890-d96047e1-4f23-4858-a62d-5ee4b817b0ee.png" width="1200"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Inside of a Post
+        </th>
+    </tr>
+</table>
+
+- Posts have "Create Times", "Authors", "Title", "Body" fields as you can see from the image.
+
+- In this page, you can Upvote/Downvote a post, comment. Write a comment by adding texts and images also you can share your location.
+
+- And if this is your post, you can see the delete button on the top of Upvote/Downvote buttons and delete your post.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271890-d96047e1-4f23-4858-a62d-5ee4b817b0ee.png" width="600"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210272270-82e9a271-007a-4257-844c-4a12b482357d.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Another User's Post
+        </th>
+        <th>
+            Own Post
+        </th>
+    </tr>
+</table>
+
 ### 5. Article Page
 
 ### 6. Post Creation
