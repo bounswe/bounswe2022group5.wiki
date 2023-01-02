@@ -177,13 +177,19 @@
 **5.** She upvotes the post to cheer up Ali.
 ![image](https://user-images.githubusercontent.com/47902320/210246860-3824233f-3cac-4174-b680-f64b1f1c53a5.png)
 
-**7.** She closes her computer. Later at night she thinks that there were a lot of flu related posts on the Forum Section. So, she opens her mobile phone.
+**6.** She closes her computer. Later at night she thinks that there were a lot of flu related posts on the Forum Section. So, she opens her mobile phone.
 
-**8.** She searches by geolocation to see if the posts are located near her mostly in flu labels or similar to it.
+**7.** She searches by geolocation to see if the posts are located near her mostly in flu labels or similar to it.
 
-**9.** Her suspicion was true. All the posts are near 100 km to her.
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276663-bf6402dd-9d93-4b4a-8d22-5562170502af.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276689-814d1d91-2140-454f-b2ea-8a7f5ece878e.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276730-0a6e4fdd-60b8-4a23-ac2f-2692cbb969d4.png">
 
-**10.** Tomorrow, in the morning, she creates a post to warn the users about the flu epidemic.
+
+**8.** Her suspicion was true. All the posts are near 10 km to her.
+
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276754-88b7b469-8348-4988-a44d-e5317d9a750a.png">
+
+
+**9.** Tomorrow, in the morning, she creates a post to warn the users about the flu epidemic.
 ![image](https://user-images.githubusercontent.com/47902320/210247707-dc354525-7b61-4978-9310-504d8f7f812a.png)
 ![image](https://user-images.githubusercontent.com/47902320/210247742-dc6f6496-9768-402f-834b-842cf0b2adf5.png)
 
