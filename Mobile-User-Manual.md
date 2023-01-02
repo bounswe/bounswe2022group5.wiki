@@ -154,3 +154,112 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
 </table>
 
+### Post Page
+- You can read a post and its comments created by our registered users. If you are logged in as a registered user, you can upvote or downvote a post or comment, and you create a comment on this post.
+
+<table align="center">
+    <tr>
+        <th rowspan="10">
+            <img src="https://user-images.githubusercontent.com/61624884/210227451-68392bec-bcb9-4bba-8913-c0942823c6b0.png" width="270"/>
+        </th>
+        <th rowspan="10">
+            <img src="https://user-images.githubusercontent.com/61624884/210229061-112dd48a-ff19-4fae-aec9-28f8f22f5efd.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Post owner and post creation time
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Post category
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Post header and body
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- Options button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- Labels of the post
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            6- Comment creation button (visible to only logged in users)
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            7- Upvote button (works only for logged in users)
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            8- Downvote button (works only for logged in users)
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            9- Comment body
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            10- Comment creator and creation time
+        </th>
+    </tr>
+</table>
+
+
+### Article Page
+- You can read an articlecreated by our doctor users. If you are logged in as a registered user, you can upvote or downvote it.
+
+<table align="center">
+    <tr>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/61624884/210229838-e46cab79-2aba-4f07-a709-0d5b9f06096d.png" width="270"/>
+        </th>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/61624884/210229843-04e9379e-5448-4934-a8bd-688c82f7cdfa.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Article owner and creation time
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Article category
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Article header and body
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- Images link if applicable
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- Labels of the article
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            6- Upvote button (works only for logged in users)
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            7- Downvote button (works only for logged in users)
+        </th>
+    </tr>
+</table>
