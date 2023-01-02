@@ -338,6 +338,38 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 </details>
 
 
+<details>
+<summary>Week #12 (20/12/2022 - 26/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened [issue #464](https://github.com/bounswe/bounswe2022group5/issues/464) to implement the doctor profile pages. |5 minutes  |Documentation|
+|2|Implemented the doctor profile pages, doctor profiles are reachable for everyone signed up to the platform. |200 minutes |Coding|
+|3|Opened [issue #483](https://github.com/bounswe/bounswe2022group5/issues/483) to implement the displaying of ontology suggested labels to the posts page. |5 minutes  |Documentation|
+|4|Implemented the suggested label by the ontology in the post pages, and they direct you to the related Wikipedia page. |120 minutes |Coding|
+|5|Opened [issue #499](https://github.com/bounswe/bounswe2022group5/issues/499) to implement the deletion feature for the accounts. |5 minutes  |Documentation|
+|6|Implemented the account deletion feature. |90 minutes |Coding|
+|7|Opened [issue #501](https://github.com/bounswe/bounswe2022group5/issues/501) to implement the deletion feature for the articles. |5 minutes  |Documentation|
+|8|Implemented the article deletion feature. |60 minutes |Coding|
+|9|Opened [issue #512](https://github.com/bounswe/bounswe2022group5/issues/512) to test the popup component. |5 minutes  |Documentation|
+|10|Implemented the test for the component that I have written. |300 minutes |Coding|fix the bug in the profile page. |5 minutes  |Documentation|
+|12|Fixed the bug in the navigation. |10 minutes |Coding|
+|13|Opened pull requests [#482](https://github.com/bounswe/bounswe2022group5/pull/482), [#486](https://github.com/bounswe/bounswe2022group5/pull/486), [#500](https://github.com/bounswe/bounswe2022group5/pull/500), [#505](https://github.com/bounswe/bounswe2022group5/pull/505), [#514](https://github.com/bounswe/bounswe2022group5/pull/514), [#535](https://github.com/bounswe/bounswe2022group5/pull/535). |30 minutes |Documentation|
+</details>
+
+<details>
+<summary>Week #13 (27/12/2022 - 02/01/2023):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended Milestone 3 Presentations and gave feedback and took notes during our presentation.  |180 minutes  |Meeting|
+|2|Updated weekly efforts.  |50 minutes |Documentation|
+|3|Documented my individual contributions for the Milestone 3 deliverables.  |120 minutes |Documentation|
+|4|Take screenshots of the web app and linked them with the code URLs and added these pieces of information to the Milestone 3 Deliverables.  |50 minutes |Documentation|
+|5|Opened [issue #538](https://github.com/bounswe/bounswe2022group5/issues/538) to create the final milestone deliverables and denote the work I will do. |5 minutes  |Documentation|
+</details>
+
+<details>
 
 </details>
 
