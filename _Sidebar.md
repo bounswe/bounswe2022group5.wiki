@@ -131,6 +131,8 @@
 - [Scenario 2 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
 - [Scenario 3 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3)
 
+### 📌 Project Artifacts
+- [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group5/wiki/User-Scenarios-and-Mockups)
 
 ### 💹 Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
