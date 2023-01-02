@@ -367,6 +367,7 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |3|Documented my individual contributions for the Milestone 3 deliverables.  |120 minutes |Documentation|
 |4|Take screenshots of the web app and linked them with the code URLs and added these pieces of information to the Milestone 3 Deliverables.  |50 minutes |Documentation|
 |5|Opened [issue #538](https://github.com/bounswe/bounswe2022group5/issues/538) to create the final milestone deliverables and denote the work I will do. |5 minutes  |Documentation|
+|6|Opened [issue #542](https://github.com/bounswe/bounswe2022group5/issues/542) to create the [Customer Presentation notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-3-Presentation-Notes) page and documented it. |15 minutes  |Documentation|
 </details>
 
 <details>
