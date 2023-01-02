@@ -1,11 +1,33 @@
 # Hippocrates Mobile Application
 Welcome to Android application of __Hippocrates__!
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/61624884/210238491-edbf888f-2fa8-46a9-aef2-2c816e57f64c.png" width="500"/>
+</p>
+
 Hippocrates is a __medical experience sharing plotform__. Users can share any medical-related issues by posts, comments and read articles written by doctors.
+
+This is the manual of the Android application of the __Hippocrates__.
+
+### Table of Contents
+- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#user-manual)
+    - [<p>1. Signing up</p>]()
+    - [<p>2. Logging in</p>]()
+    - [<p>3. Home Page: Browse the app</p>]()
+    - [<p>4. Post Page</p>]()
+    - [<p>5. Article Page</p>]()
+    - [<p>6. Post Creation</p>]()
+    - [<p>7. Comment Creation</p>]()
+    - [<p>8. Article Creation</p>]()
+    - [<p>9. Categories Page and Category Following</p>]()
+    - [<p>10. Searching</p>]()
+    - [<p>11. Chatbot</p>]()
+    - [<p>12. User Profile Page and Activity History</p>]()
+    - [<p>13. Annotations </p>]()
 
 ## User Manual
 
-### Sign up
+### 1. Signing up
 - To sign up to our application, use sign-up page of our app. You can access sign-up page from the landing page, which is log-in page. In the newly opened sign-up page, firstly choose your account type. There are two account types: _Member_ and _Doctor_. If you are a doctor and you can send us a demonstrative document about that, you can register as a _Doctor_. Otherwise, regular users should choose _Member_ user type. After choosing your user type, you can fill the form and submit it. After signing up, you can log in and use the app.
 
 <table align="center">
@@ -60,7 +82,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
 </table>
 
-### Log-in
+### 2. Logging in
 - To log-in to the app, just use log-in page which is the landing page of the app. You can also browse in the app without logging in, but you will not be able to create posts, comments, articles, upvote-downvote them or create annotations.
 
 <table align="center">
@@ -82,7 +104,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
 </table>
 
-### Home Page: Browse the app
+### 3. Home Page: Browse the app
 - Home page is the page where you can reach contents of the app. 
 
 <table align="center">
@@ -154,7 +176,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
 </table>
 
-### Post Page
+### 4. Post Page
 - You can read a post and its comments created by our _Registered Users_. If you are logged in as a _Registered User_, you can upvote or downvote a post or comment, and you create a comment on this post.
 
 <table align="center">
@@ -217,7 +239,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 </table>
 
 
-### Article Page
+### 5. Article Page
 - You can read an article created by our _Doctor users_. If you are logged in as a _Registered User_, you can upvote or downvote it.
 
 <table align="center">
@@ -264,7 +286,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
 </table>
 
-### Post Creation
+### 6. Post Creation
 - To create a post, you should be a _Registered User_. After logging in and tapping on the floating button in the bottom-left corner of the _Forum_ page, you will be directed to the post creation page. In the post creation page, you can fill the post creation form and then submit your post.
 
 <table align="center">
@@ -317,7 +339,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 </table>
 
 
-### Comment Creation
+### 7. Comment Creation
 - To create a comment under a post, you should be a Registered user_. After logging in and entering a post page and tapping on the __Comment__ button on the left corner of the post body, you will be directed to the comment creation page. In the comment creation page, you can fill the comment creation form and then submit your comment to that post.
 
 <table align="center">
@@ -356,7 +378,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 
 
 
-### Article Creation
+### 8. Article Creation
 - To create an article, you should be a _Doctor user_. After logging in and tapping on the floating button in the bottom-left corner of the _Articles_ page, you will be directed to the article creation page. In the article creation page, you can fill the article creation form and then submit your article.
 
 <table align="center">
@@ -407,6 +429,14 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 </table>
 
 
+### 9. Categories Page and Category Following
 
+### 10. Searching
+
+### 11. Chatbot
+
+### 12. User Profile Page and Activity History
+
+### 13. Annotations
 
 
