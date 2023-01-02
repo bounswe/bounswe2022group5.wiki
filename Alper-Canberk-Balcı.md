@@ -321,9 +321,11 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |6| Documented the Scenario 1. See [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
 |7| Documented the Scenario 2. See [Scenario 2 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
 |8| Documented the [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group5/wiki/User-Scenarios-and-Mockups). Also added a [link](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/Project%20Artifacts.md#d-user-scenarios-and-mockups) to the Project Artifacts. See [Issue #540](https://github.com/bounswe/bounswe2022group5/issues/540). |2 hours|Milestone, Documentation|
+|9|Reviewed [Issue #541](https://github.com/bounswe/bounswe2022group5/issues/541). Commented under. |30 minutes|Review|
 |9|Reviewed [Issue #544](https://github.com/bounswe/bounswe2022group5/issues/544). Commented under. |20 minutes|Review|
 |10|Reviewed [Issue #545](https://github.com/bounswe/bounswe2022group5/issues/545). Commented under. |20 minutes|Review|
 |11|Closed [Issue #453](https://github.com/bounswe/bounswe2022group5/issues/453). Commented under. |5 minutes|Review|
+
 
 </details>
 
