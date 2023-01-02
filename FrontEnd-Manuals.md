@@ -296,11 +296,31 @@ Article creation page:
 ### 11. Searching
 - There are two searching methods in the website. One of them is category search, user can search the category of the branch from the panel at the left side of the main page. The other is the keyword search. You can search any keyword from the searchbox at the upper side of the main page.
 
-**Category Search:**
-<img width="301" alt="Screen Shot 2023-01-02 at 22 06 14" src="https://user-images.githubusercontent.com/81261090/210270710-1a573c55-9598-4070-86bd-ffb2a901a21a.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270710-1a573c55-9598-4070-86bd-ffb2a901a21a.png" width="300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Category Search
+        </th>
+    </tr>
+</table>
 
-**Keyword Search:**
-<img width="1287" alt="Screen Shot 2023-01-02 at 22 07 15" src="https://user-images.githubusercontent.com/81261090/210270729-5225470f-541d-4c4f-aa01-da5c228d7edb.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270729-5225470f-541d-4c4f-aa01-da5c228d7edb.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Keyword Search
+        </th>
+    </tr>
+</table>
 
 
 ### 12. FrontEnd Chatbot
@@ -324,15 +344,27 @@ Article creation page:
 
 <img width="1357" alt="Screen Shot 2023-01-02 at 21 43 04" src="https://user-images.githubusercontent.com/81261090/210269879-59462013-3d8a-4857-84e5-f197541100a3.png">
 
+
 - In the edit profile page, a user can fill the box to change their personal information by clicking the submit button. While doctors can change their hospital name, members can change their username, weight and height.
 
-##### For Doctors:
-
-<img width="433" alt="Screen Shot 2023-01-02 at 21 59 47" src="https://user-images.githubusercontent.com/81261090/210270128-626eed06-0c31-4f65-8e61-8a1b181cfc7b.png">
-
-##### For Patients:
-
-<img width="385" alt="Screen Shot 2023-01-02 at 22 00 26" src="https://user-images.githubusercontent.com/81261090/210270104-f9c10e0b-9618-4f86-b2ed-66ac9b798939.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270128-626eed06-0c31-4f65-8e61-8a1b181cfc7b.png" width="600"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270104-f9c10e0b-9618-4f86-b2ed-66ac9b798939.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            For Doctors
+        </th>
+        <th>
+            For Members
+        </th>
+    </tr>
+</table>
 
 ### 14. Annotations
 
