@@ -319,6 +319,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |4|Reviewed [Issue #538](https://github.com/bounswe/bounswe2022group5/issues/538). Commented under. |20 minutes|Review|
 |5|Edited [Sidebar-Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings). |10 minutes|Edit Wiki Sidebar|
 |6| Documented the Scenario 1. See [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
+|7| Documented the Scenario 2. See [Scenario 2 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
 
 </details>
 
