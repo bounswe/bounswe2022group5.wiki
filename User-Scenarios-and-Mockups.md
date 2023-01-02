@@ -59,12 +59,19 @@
 ## Ali's Actions
 **1.** Ali enters to website/landing page.
 <img width="1275" alt="Screen Shot 2022-12-10 at 01 08 24" src="https://user-images.githubusercontent.com/47902320/210182632-6a98901d-45c6-40a6-b48f-d520ef100558.png">
+<img width="270" alt="Screen Shot 2022-12-10 at 01 08 24" src="https://user-images.githubusercontent.com/61624884/210275550-e7713cb7-e6b7-4309-97be-e0afe148cf0c.png">
+
 
 **2.** Ali goes to his profile page by clicking the button top-right corner.
 ![image](https://user-images.githubusercontent.com/47902320/210240202-ee45377e-8824-4da8-bdf2-0754afa93be5.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275577-57cf60f6-3cdf-4c41-99be-8a1262ed9d78.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210275591-3ce2175d-a111-41a1-8ead-f534cf4b6c96.png">
+
+
 
 **3.** Ali changes his avatar via the "Edit Avatar" button.
 ![image](https://user-images.githubusercontent.com/47902320/210240371-880bb33d-2450-4db6-81f1-d4f66f913c01.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275619-bf707e01-0a82-453b-8b60-36baede0f54b.png">
+
 
 **4.** Ali edits his medical history with the button below.
 ![image](https://user-images.githubusercontent.com/47902320/210240512-eb2375f4-2402-41d0-864a-d843dab2cd14.png)
@@ -73,11 +80,14 @@
 
 **5.** Ali goes back to landing page by clicking the logo. Then, he opens the chatbot via the button at the bottom-right.
 <img width="1280" alt="Screen Shot 2022-12-10 at 01 08 37" src="https://user-images.githubusercontent.com/47902320/210182857-8eed1a79-7fd9-4cd1-9795-7a076e6afc50.png">
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275797-6429d44a-2df3-4119-a71f-56a28959a665.png">
+
 
 
 **6.** Ali uses the chatbot; answers the questions of the chatbot.
 ![image](https://user-images.githubusercontent.com/47902320/210182890-9a7ce3ac-84ef-4bca-a258-32dc415da7a5.png)
 ![image](https://user-images.githubusercontent.com/47902320/210182902-b5d78b24-5a61-476a-91a3-7d288ec4f888.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275719-a21236d3-4e1f-47f1-a3ca-551ef66ce9e1.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210275745-1a74009c-e5e0-454b-9b8e-22ba19a92d58.png">
 
 
 **7.** Ali clicks on "Go To Respirology" button and a new tab opens, where posts are filtered by Respirology category.
@@ -86,11 +96,13 @@
 
 **8.** Ali clicks on a post there and opens it.
 ![image](https://user-images.githubusercontent.com/47902320/210242750-aa27f8fe-f726-486d-b7b9-3f548c747c60.png)
-
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275842-e8b89278-06b5-42c3-8f9e-dd8853843e95.png">
 
 
 **9.** Ali clicks on "Ahmet Sayin" and goes to the doctor's profile.
 ![image](https://user-images.githubusercontent.com/47902320/210183017-06e7e35a-59da-4889-8a8f-a93a11091f8d.png)
+
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275865-d858a27c-cdfb-4b8c-8c92-3098f1ae2e72.png">
 
 
 **10.** He clicks on the buttons of profile page.
@@ -99,28 +111,36 @@
 ![image](https://user-images.githubusercontent.com/47902320/210241219-68da2d35-87c5-444c-b890-849f9925c647.png)
 **11.** In the comments, Ali selects a comment and goes to the comment of Ahmet Sayin.
 ![image](https://user-images.githubusercontent.com/47902320/210241193-c413c954-a937-431e-972d-32ba6f708fdc.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275899-431a10a2-5fe5-48f5-893e-01876ccd14a7.png">
+
 **12.** There, he clicks on the yellow text and sees an annotation written by Ahmet Sayin.
 
 ![image](https://user-images.githubusercontent.com/47902320/210242461-56c1f21f-e5cd-42f0-8f4e-65ced05fbed8.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210275955-d465e2fa-efe3-46d1-9b0d-c775a1396b12.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210275975-fa2a948f-1ab4-469c-9bba-fd6437ca5c2a.png">
+
 
 **13.** Then, Ali writes his own annotation there.
 ![image](https://user-images.githubusercontent.com/47902320/210242917-fa15a759-7bc9-4b1b-8fad-f03c7e3de0e9.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276014-184351c6-6db1-4bf2-a088-aa98df72ad1d.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276036-9497161c-8a74-4b6f-8c04-ccef3e61cd11.png">
+
 
 
 **14.** He remembers a doctor's name from before and searches for "Fatma Nisan", and sees a post written by Fatma Nisan.
 ![image](https://user-images.githubusercontent.com/47902320/210183149-077d64cc-8115-4c59-8c81-0a116f5e1781.png)
-
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276085-3d171038-05bf-49ff-9f47-eb716cbe992b.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276108-10be88b3-07da-485e-aad3-fbd56bf3faa8.png">
 
 **15.** He searches "Chest" as a keyword to find posts about chest pain, etc. He sees that doctors answer similar questions.
 ![image](https://user-images.githubusercontent.com/47902320/210183730-4ca96f4c-cd2c-4512-aa32-c20a82711672.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276194-fd57fdfe-a445-44a2-b378-fd3592d45990.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276223-770d2863-bbdf-44c5-8de5-e6ba28aec71a.png">
 
 
 **16.** He clicks on "Create Post" button.
 ![image](https://user-images.githubusercontent.com/47902320/210183760-6dff373b-2a8a-4ffb-bfa6-587d5d90ac58.png)
-
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276254-4a1d82bb-ef39-4240-a8cf-f0fd5a539c0e.png">
 
 **17.** He fills the title, body, category sections, and uploads a photo.
 ![image](https://user-images.githubusercontent.com/47902320/210183806-952fc51c-dc68-47d2-aa46-ee4fb1c4a839.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276313-fbce1f33-3f57-4338-babe-25da36b02d62.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276317-c8e9041a-a96f-4538-aa88-079b94d51318.png">
 
 
 **18.** He adds labels.
@@ -128,12 +148,12 @@
 ![image](https://user-images.githubusercontent.com/47902320/210243262-3a4c3862-3597-49fb-aecf-e8d2b04b5800.png)
 
 
-
 **19.** He creates the post with the button at the bottom.
 ![image](https://user-images.githubusercontent.com/47902320/210243340-70e3924f-7a24-46d7-8b25-269d0abd251f.png)
 
 **20.** He follows the Respirology Category.
 ![image](https://user-images.githubusercontent.com/47902320/210245493-4073a324-1900-42a5-9e48-f2fd10fab7bc.png)
+<img width="270" src="https://user-images.githubusercontent.com/61624884/210276398-9c7777b6-2319-4df7-b333-55ff0b75cfbe.png"><img width="270" src="https://user-images.githubusercontent.com/61624884/210276402-621532d7-50d2-4879-9fed-a013e04f2c6f.png">
 
 
 **21.** He waits an answer from a doctor, exits the application.
