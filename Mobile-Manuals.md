@@ -479,7 +479,7 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
 </table>
 
-- From the search post page, you can search a post either by a category, a keyword or geolocation using corresponding buttons: 
+- From the search post page, you can search posts either by a category, a keyword or geolocation using corresponding buttons: 
 
 <table align="center">
  <tr>
@@ -489,7 +489,7 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
 </table>
 
-- Below, you can see how you can search a post by its category or a keyword:
+- Below, you can see how you can search posts by a category or a keyword:
 
 <table align="center">
  <tr>
@@ -510,7 +510,7 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
 </table>
 
-- To search post by geolocation, you should first allow the location access, then select the diameter of the geolocation search from the geolocation search page. You can do it by following the below steps:
+- To search post by geolocation, you should first allow the location access. The location access permission pop-up will appear if the application has not received your permission yet. After giving the permission, select the diameter of the geolocation search from the geolocation search page. You can do it by following the below steps:
 
 <table align="center">
  <tr>
@@ -522,6 +522,38 @@ This is the manual of the Android application of the __Hippocrates__.
         </th>
     </tr>
 </table>
+
+- From the search article page, you can search articles either by a category or a keyword: 
+
+<table align="center">
+ <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210267699-64c385ac-bace-4a3e-b25d-04a8d7094996.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
+- Below, you can see how you can search articles by a category or a keyword:
+
+<table align="center">
+ <tr>
+        <th>
+           <img src="https://user-images.githubusercontent.com/74200767/210267908-48a4636a-eda0-4357-b143-5d7d7d347c4d.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210267929-b667500c-b231-41ab-aa77-43788c146cc8.png" width="270"/>
+        </th>
+    </tr>
+<tr>
+        <th>
+            Search Article by Category
+        </th>
+        <th>
+            Search Article by Keyword
+        </th>
+    </tr>
+</table>
+
 
 
 ### 12. Chatbot
