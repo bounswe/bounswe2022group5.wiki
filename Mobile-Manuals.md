@@ -467,7 +467,154 @@ This is the manual of the Android application of the __Hippocrates__.
 
 ### 12. Chatbot
 
+- Users can find the related category about their condition by using the Chatbot decision tree. They can click the options offered to communicate with the Chatbot.
+
+<table align="center">
+    <tr>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/77230368/210264363-60558c2d-cb4b-463f-94fe-096b03b949e4.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Chatbot's question
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- User's response
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Options for users to select
+        </th>
+    </tr>
+        <tr>
+        <th align="left">
+            4 - Chatbot's response
+        </th>
+    </tr>
+</table>
+
 ### 13. User Profile Page and Activity History
+
+- In the user profile page, a registered user can see their personal information and avatar/profile picture. The personal information can be edited by clicking the edit button. 
+- Also, a user can see its all activity history by clicking the buttons below the personal information. While Posts, Comments, Upvoted Posts, and Upvoted Articles are available for all registered users, Articles are only for the doctor. 
+
+<table align="center">
+    <tr>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/77230368/210264401-435d83c5-4021-4243-abc5-5e3b68f572db.png" width="270"/>
+        </th>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/77230368/210264429-8c005f16-6bce-45c3-a331-6a2347ed40e4.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Edit Profile Button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Personal Information
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Post History Button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- Upvoted Article History Button 
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- Article History Button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            6- Comment History Button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            7- Upvoted Post History Button
+        </th>
+    </tr>
+</table>
+
+- In the edit profile page, a user can fill the box to change their personal information by clicking the submit button. While doctors can change their hospital name, members can change their username.  
+
+<table align="center">
+    <tr>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/77230368/210264297-18a040fb-4df9-4617-9522-c43b1239980d.png" width="270"/>
+        </th>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/77230368/210264250-47a9dba2-58b4-4dbb-b0d3-83a2bc6ad46e.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Information text field 
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Cancel Button
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Submit Button
+        </th>
+    </tr>
+</table>
+
+- A user can see their activity history in related pages. User can click the specific article, post, or comment to view it.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/77230368/210264201-c30da42b-5894-4ebf-8db5-8cb8039a7fbf.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/77230368/210264164-41a48c2c-cb50-4180-b406-3b7887fe5b4f.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/77230368/210264134-ab3c9977-5fd8-4a03-b4d7-ad75bbda7bcb.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            1. Article History
+        </th>
+        <th>
+            2. Post History
+        </th>
+        <th>
+            3. Comment History
+        </th>
+    </tr>
+</table>
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/77230368/210263986-6f7b045d-bcfe-41b9-b1e9-d5cf8bdf412f.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/77230368/210263850-55bf9611-98ca-40ad-a419-54a684848fb9.png" width="270"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            4. Upvoted Article History
+        </th>
+        <th>
+            5. Upvoted Post History
+        </th>
+    </tr>
+</table>
 
 ### 14. Annotations
 - Our mobile app includes text annotation functionality. You can create text annotations in a post or in an article. To create an annotation, select the text you want to annotate. Then tap on the __Annotate__ option. Annotations you created are visible to other users also.
