@@ -25,6 +25,7 @@
 * Ali aims to edit his profile page.
 * Ali aims to use the chatbot.
 * Ali aims to enter a doctor's profile page.
+* Ali aims to see and write annotations.
 * Ali aims to search posts created by a doctor by searching their name.
 * Ali aims to search posts with keywords.
 * Ali aims to use the profile page to visit the content created by the doctor.
