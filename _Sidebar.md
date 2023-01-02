@@ -140,6 +140,7 @@
 
 ### 📌 Project Artifacts
 - [Mobile Manuals](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals)
+- [Frontend Manuals](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals)
 - [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group5/wiki/User-Scenarios-and-Mockups)
 
 ### 💹 Diagrams
