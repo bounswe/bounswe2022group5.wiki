@@ -324,8 +324,9 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |9|Reviewed [Issue #541](https://github.com/bounswe/bounswe2022group5/issues/541). Commented under. |30 minutes|Review|
 |10|Reviewed [Issue #544](https://github.com/bounswe/bounswe2022group5/issues/544). Commented under. |20 minutes|Review|
 |11|Reviewed [Issue #545](https://github.com/bounswe/bounswe2022group5/issues/545). Commented under. |20 minutes|Review|
-|12|Closed [Issue #453](https://github.com/bounswe/bounswe2022group5/issues/453). Commented under. |5 minutes|Review|
-|13|Opened [Issue #549](https://github.com/bounswe/bounswe2022group5/issues/549). Documented the remaining project artifacts |30 minutes|Milestone, Documentation|
+|12|Reviewed [Issue #546](https://github.com/bounswe/bounswe2022group5/issues/545). Commented under, edited typos etc. |30 minutes|Review|
+|13|Closed [Issue #453](https://github.com/bounswe/bounswe2022group5/issues/453). Commented under. |5 minutes|Review|
+|14|Opened [Issue #549](https://github.com/bounswe/bounswe2022group5/issues/549). Documented the remaining project artifacts |30 minutes|Milestone, Documentation|
 
 
 </details>
