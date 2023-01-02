@@ -370,7 +370,7 @@ Note: Additional efforts on Diagrams can be found in Week #6 since some work is 
 |6|Opened [issue #542](https://github.com/bounswe/bounswe2022group5/issues/542) to create the [Customer Presentation notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-3-Presentation-Notes) page and documented it. |15 minutes  |Documentation|
 </details>
 
-<details>
+
 
 </details>
 
