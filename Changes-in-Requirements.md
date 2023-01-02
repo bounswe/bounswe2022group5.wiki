@@ -1,6 +1,8 @@
 ## Changes in the Requirements
 
-This is the documentation of [changes in Requirements](https://github.com/bounswe/bounswe2022group5/issues/479) done when we are near the Final Milestone. One can see the old and new versions of the Requirements changed, and also the reasons for editing or deleting those Requirements. 
+- This is the documentation of [changes in Requirements](https://github.com/bounswe/bounswe2022group5/issues/479) done when we are near the Final Milestone. 
+- One can see the old and new versions of the Requirements changed, and also the reasons for editing or deleting those Requirements. 
+- There are also additional changes needed but not documented in this page that can be found here: [Status of Requirements](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/FM_Report_Group5.md#status-of-the-requirements)
 
 #### Glossary:
 
