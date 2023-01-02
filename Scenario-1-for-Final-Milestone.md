@@ -107,9 +107,11 @@
 **19.** He creates the post with the button at the bottom.
 ![image](https://user-images.githubusercontent.com/47902320/210243340-70e3924f-7a24-46d7-8b25-269d0abd251f.png)
 
+**20.** He follows the Respirology Category.
+![image](https://user-images.githubusercontent.com/47902320/210245493-4073a324-1900-42a5-9e48-f2fd10fab7bc.png)
 
 
-**20.** He waits an answer from a doctor, exits the application.
+**21.** He waits an answer from a doctor, exits the application.
 
 
 ## Acceptance Criteria
