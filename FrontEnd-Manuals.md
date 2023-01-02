@@ -10,6 +10,22 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### Table of Contents
+- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#user-manual)
+    - [<p>1. Signing up</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#1-signing-up)
+    - [<p>2. Logging in</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#2-logging-in)
+    - [<p>3. Home Page: Browse the app</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#3-home-page-browse-the-app)
+    - [<p>4. Post Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#4-post-page)
+    - [<p>5. Article Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#5-article-page)
+    - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#6-post-creation)
+    - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#7-comment-creation)
+    - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#8-article-creation)
+    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#9-articlepost-deletion)
+    - [<p>10. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#10-categories-page-and-category-following)
+    - [<p>11. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#11-searching)
+    - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#12-frontend-chatbot)
+    - [<p>13. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#13-user-profile-page-and-activity-history)
+    - [<p>14. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#14-annotations)
+- #### [System Manual](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#system-manual)
 
 
 ## User Manual
