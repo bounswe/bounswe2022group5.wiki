@@ -100,4 +100,38 @@ I'm Ozan. I am a senior student in computer science department at Boğaziçi Uni
 | 8 | Reviewing label functionality branch at [PR](https://github.com/bounswe/bounswe2022group5/issues/416) | 30 mins | Review |
 | 9 | Finishing implementation of responsive categories box. [PR](https://github.com/bounswe/bounswe2022group5/pull/397) | 1 hour | Implementation |
 
+## Week 10 (6/12/2022 - 12/12/2022):</h2>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Attending Milestone 2 Presentations, giving feedbacks.  |200 minutes  |Meeting|
+|2| Filling weekly reports.  |30 minutes |Documentation|
+|3| Milestone 2 deliverable documentation  |70 minutes |Documentation|
+|4| Entering photos of scenarios of milestone 2 deliverables.   |60 minutes |Documentation|
+
+## Week 11 (13/12/2022 - 19/12/2022):</h2>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Made search about chatbot implementation  |50 minutes |Searching|
+|2| Updated weekly efforts.  |20 minutes |Documentation|
+
+## Week 12 (20/12/2022 - 26/12/2022):</h2>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Implemented the chatbot with Kerem Gündüz, as described at the issue [issue #466](https://github.com/bounswe/bounswe2022group5/issues/466)|80 minutes |Coding|
+|2|Implemented the Q/A configurations of chatbot. [issue #489](https://github.com/bounswe/bounswe2022group5/issues/489) |70 minutes |Coding|
+|3|Meeting with Kerem Gündüz about chatbot implementation | 90 minutes  |Meeting|
+
+## Week 13 (27/12/2022 - 02/01/2023):</h2>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Final presentation is done and feed backs are given to other groups  |200 minutes  |Meeting|
+|2|Weekly efforts are written  |30 minutes |Documentation|
+|3|Milestone 3 individual efforts part of deliverables are written.  |120 minutes |Documentation|
+|4|User manuals of the frontend page is written. [issue #547](https://github.com/bounswe/bounswe2022group5/issues/547)|50 minutes |Documentation|
+
 </details>
+
