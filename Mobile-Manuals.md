@@ -510,6 +510,19 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
 </table>
 
+- To search post by geolocation, you should first allow the location access, then select the diameter of the geolocation search from the geolocation search page. You can do it by following the below steps:
+
+<table align="center">
+ <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210266514-68e58e01-ee8d-45fc-a8bc-25e0ca132a5b.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210266550-e1b13d2c-27f4-40de-85fa-392bea93f4d8.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
 
 ### 12. Chatbot
 
