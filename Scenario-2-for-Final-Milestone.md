@@ -57,7 +57,24 @@
 
 
 ## Acceptance Criteria
-
-
+- **1.1.1.2.2**  Doctors shall be able to sign-in to the system using their e-mail and their password.
+- **1.1.1.3.1**  Registered users shall have profile pages.
+- **1.1.1.3.2**  Registered users shall have their user type (Member or Doctor) visible in their profile pages.
+- **1.1.1.3.4**  Doctors shall have their real names visible in their profile pages.
+- **1.1.1.3.5**  Registered users shall be able to see the activity histories in profile pages.
+- **1.1.2.1.1**  Registered users shall be able to create posts in the forum.
+- **1.1.2.1.2**  Registered users shall add a title and body while creating a post.
+- **1.1.2.1.5**  Users shall be able to read posts.
+- **1.1.2.1.6**  Registered users shall be able to create a comment in a post.
+- **1.1.2.1.12**  Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
+- **1.1.2.1.13**  Registered users shall be able to upvote or downvote a post or a comment.
+- **1.1.2.4.1**  Registered users shall be able to follow categories.
+- **1.1.2.4.2**  Registered users shall be able to view their followed categories.
+- **1.1.2.4.4**  Registered users shall have a personalized home page including recent posts about their followed categories.
+- **1.1.3.1.1**  Users shall be able to use search mechanism.
+- **1.1.3.1.2**  Users shall be able to search posts and articles by categories.
+- **1.1.3.1.10**  Users shall be able to search with a given geolocation and radius.
+- **1.2.1.1.3**  System shall show number of upvotes given to a post or a comment in that post or comment.
+- **1.2.1.1.4**  System should show number of downvotes given to a post or a comment in that post or comment.
 
 
