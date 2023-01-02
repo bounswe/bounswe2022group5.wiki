@@ -430,6 +430,20 @@ This is the manual of the Android application of the __Hippocrates__.
 
 
 ### 9. Categories Page and Category Following
+- We show more relevant posts to you according to your followed categories. You can browse the categories and follow/unfollow them in the Categories page. You can reach Categories page from the drawer. To follow a category, you need to be a _Regitered User_.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210243203-d486a0ce-bc16-47b0-8767-9e06ecb5a84c.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210243199-7b4e5686-792c-40eb-a33c-62fdc815440d.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
+
 
 ### 10. Searching
 
