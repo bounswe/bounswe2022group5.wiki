@@ -25,7 +25,7 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
     - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#12-frontend-chatbot)
     - [<p>13. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#13-user-profile-page-and-activity-history)
     - [<p>14. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#14-annotations)
-- #### [System Manual](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#system-manual)
+- #### [System Manual](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals/#system-manual-1)
 
 
 ## User Manual
