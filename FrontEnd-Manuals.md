@@ -370,12 +370,32 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 - In the user profile page, a registered user can see their personal information and avatar/profile picture. The personal information can be edited by clicking the edit button. 
 - Also, a user can see its all activity history by clicking the buttons below the personal information. While Posts, Comments, Upvoted Posts, and Upvoted Articles are available for all registered users, Articles are only for the doctor. 
 
-**For Doctors:**
-<img width="1345" alt="Screen Shot 2023-01-02 at 21 49 39" src="https://user-images.githubusercontent.com/81261090/210269873-a956748d-4789-4553-be7e-90329b980b83.png">
 
-**For Patients:**
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210269873-a956748d-4789-4553-be7e-90329b980b83.png" width="1400"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            For Doctors
+        </th>
+    </tr>
+</table>
 
-<img width="1357" alt="Screen Shot 2023-01-02 at 21 43 04" src="https://user-images.githubusercontent.com/81261090/210269879-59462013-3d8a-4857-84e5-f197541100a3.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210269879-59462013-3d8a-4857-84e5-f197541100a3.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            For Members
+        </th>
+    </tr>
+</table>
 
 
 - In the edit profile page, a user can fill the box to change their personal information by clicking the submit button. While doctors can change their hospital name, members can change their username, weight and height.
