@@ -320,6 +320,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 |5|Edited [Sidebar-Customer Meetings](https://github.com/bounswe/bounswe2022group5/wiki/Customer-Meetings). |10 minutes|Edit Wiki Sidebar|
 |6| Documented the Scenario 1. See [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
 |7| Documented the Scenario 2. See [Scenario 2 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Final-Milestone) for documentation. See [Issue #518](https://github.com/bounswe/bounswe2022group5/issues/518). |2 hours|Milestone, Documentation|
+|8| Documented the [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group5/wiki/User-Scenarios-and-Mockups). Also added a [link](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/Project%20Artifacts.md#d-user-scenarios-and-mockups) to the Project Artifacts. See [Issue #540](https://github.com/bounswe/bounswe2022group5/issues/540). |2 hours|Milestone, Documentation|
 
 </details>
 
