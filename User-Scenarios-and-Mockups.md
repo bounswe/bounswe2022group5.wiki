@@ -224,4 +224,5 @@
        - Users could edit their profile pages.  
        - Users could follow/unfollow Categories so that their landing page will use a recommendation engine which will bring the last 10 posts in front of other posts.  
        - Users can see and create text/image annotations.  
+       - Users can use the chatbot to find diagnosis, probable cause of illnesses, suggestions for categories to look under or create post with.
 
