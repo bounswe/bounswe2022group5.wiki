@@ -64,6 +64,85 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### 3. Home Page: Browse the app
 
+- After Log In, our HomePage welcomes you just as in the image below.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210270891-1ea6d688-bde6-4e6f-b651-233b2d1011f1.png" width="1200"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            HomePage
+        </th>
+    </tr>
+</table>
+
+- By clicking the "Posts" and "Articles" buttons, you can navigate between them and see last 10 posts and articles in the homepage.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210270891-1ea6d688-bde6-4e6f-b651-233b2d1011f1.png" width="600"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271157-ca1795df-5166-4278-9b5c-d17758651a73.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Posts
+        </th>
+        <th>
+            Articles
+        </th>
+    </tr>
+</table>
+
+- On the left side of the page, you can see several health categories. You can "Follow", "Unfollow" them or also by clicking you can filter the posts/articles by their categories.
+
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271423-60c72f57-3b1e-4c9a-8b69-34bb28bdeaf4.png" width="1200"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Categories Followed, Anesthesiology selected
+        </th>
+    </tr>
+</table>
+
+
+- On the left side of the page again, you can see "Create Post" button. This button is visible for both Members and Doctors. But the Create Article button is only visible for Doctors.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271604-c3348bef-4dfa-4008-b89d-0415bc4c25a4.png" width="600"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210271652-c912e89b-0e8e-422a-87d7-fc4c7e9cd71d.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Member HomePage
+        </th>
+        <th>
+            Doctor HomePage
+        </th>
+    </tr>
+</table>
+
+
+- On the navigation bar, you can see "Profile Page" and "Search" Fields. These are further explained in the following sections.
+
+
+
 ### 4. Post Page
 
 ### 5. Article Page
