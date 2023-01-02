@@ -125,6 +125,7 @@
 - [Scenario 2 for CMPE451:Milestone 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Milestone-2)
 - [Scenario 3 for CMPE451:Milestone 2](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-3-for-Milestone-2)
 - [Scenario 1 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1-for-Final-Milestone)
+- [Scenario 2 for CMPE451:Final Milestone](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2-for-Final-Milestone)
 - [Chatbot Conversation Tree](https://github.com/bounswe/bounswe2022group5/wiki/Chatbot-Conversation-Tree)
 - [Scenario 1 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-1)
 - [Scenario 2 for CMPE352](https://github.com/bounswe/bounswe2022group5/wiki/Scenario-2)
