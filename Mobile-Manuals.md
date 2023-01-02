@@ -10,21 +10,22 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 This is the manual of the Android application of the __Hippocrates__.
 
 ### Table of Contents
-- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#user-manual)
-    - [<p>1. Signing up</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#1-signing-up)
-    - [<p>2. Logging in</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#2-logging-in)
-    - [<p>3. Home Page: Browse the app</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#3-home-page-browse-the-app)
-    - [<p>4. Post Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#4-post-page)
-    - [<p>5. Article Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#5-article-page)
-    - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#6-post-creation)
-    - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#7-comment-creation)
-    - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
-    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#9-articlepostcomment-deletion)
-    - [<p>10. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#10-categories-page-and-category-following)
-    - [<p>11. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#11-searching)
-    - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#12-chatbot)
-    - [<p>13. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#13-user-profile-page-and-activity-history)
-    - [<p>14. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#14-annotations)
+- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#user-manual)
+    - [<p>1. Signing up</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#1-signing-up)
+    - [<p>2. Logging in</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#2-logging-in)
+    - [<p>3. Home Page: Browse the app</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#3-home-page-browse-the-app)
+    - [<p>4. Post Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#4-post-page)
+    - [<p>5. Article Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#5-article-page)
+    - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#6-post-creation)
+    - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#7-comment-creation)
+    - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#8-article-creation)
+    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#9-articlepostcomment-deletion)
+    - [<p>10. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#10-categories-page-and-category-following)
+    - [<p>11. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#11-searching)
+    - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#12-chatbot)
+    - [<p>13. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#13-user-profile-page-and-activity-history)
+    - [<p>14. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#14-annotations)
+- #### [System Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#system-manual)
 
 ## User Manual
 
@@ -490,3 +491,32 @@ This is the manual of the Android application of the __Hippocrates__.
         </th>
     </tr>
 </table>
+
+
+## System Manual
+
+- There are two options to use our app by using your Android device or your Android emulator:
+    - You can run the Flutter application.    
+    - You can download the APK version and run it.
+
+- This manual explains how to run this app using an Android emulator in your computer.
+
+1. Download an Android emulator with Android Studio through [this link](https://developer.android.com/studio).
+2. Make sure you have Flutter in your machine. To download Flutter, use [this link](https://docs.flutter.dev/get-started/install).
+3. Set up an emulator using device manager. Then run the emulator.
+
+#### To run the Flutter project using Android Studio,
+4. Clone [this repository](https://github.com/bounswe/bounswe2022group5) to your machine.
+5. In your Android Studio, import our Flutter project by navigating to the `bounswe2022group5/app/mobile/bounswe5_mobile`.
+6. Go to __Edit Configurations__ section in the Android Studio, add `--no-sound-null-safety` option to _Additional run args_. (For more info, check [this link](https://stackoverflow.com/questions/64917744/cannot-run-with-sound-null-safety-because-dependencies-dont-support-null-safety).)
+7. Run the application.
+
+#### To run the Flutter project by terminal,
+4. Clone [this repository](https://github.com/bounswe/bounswe2022group5) to your machine.
+5. Navigate to the Flutter project folder `bounswe2022group5/app/mobile/bounswe5_mobile`.
+6. Run this command: `flutter run --no-sound-null-safety`.
+
+#### To use APK version,
+4. Download the APK to your computer through [this link](https://drive.google.com/uc?export=download&id=1sWFPABsdkE-mAYlGDIR3v2rIHCELJCJn).
+5. Drag and drop the APK file to your emulator. This downloads the app to your emulator.
+6. In the apps, you can see the __Hippocrates__. You can use the app.
