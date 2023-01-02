@@ -19,7 +19,7 @@ This is the manual of the Android application of the __Hippocrates__.
     - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#6-post-creation)
     - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#7-comment-creation)
     - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
-    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
+    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#9-articlepostcomment-deletion)
     - [<p>10. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#10-categories-page-and-category-following)
     - [<p>11. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#11-searching)
     - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#12-chatbot)
