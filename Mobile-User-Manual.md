@@ -155,7 +155,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 </table>
 
 ### Post Page
-- You can read a post and its comments created by our registered users. If you are logged in as a registered user, you can upvote or downvote a post or comment, and you create a comment on this post.
+- You can read a post and its comments created by our _Registered Users_. If you are logged in as a _Registered User_, you can upvote or downvote a post or comment, and you create a comment on this post.
 
 <table align="center">
     <tr>
@@ -176,7 +176,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
     <tr>
         <th align="left">
-            3- Post header and body
+            3- Post title and body
         </th>
     </tr>
     <tr>
@@ -218,7 +218,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 
 
 ### Article Page
-- You can read an articlecreated by our doctor users. If you are logged in as a registered user, you can upvote or downvote it.
+- You can read an article created by our _Doctor users_. If you are logged in as a _Registered User_, you can upvote or downvote it.
 
 <table align="center">
     <tr>
@@ -239,7 +239,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
     </tr>
     <tr>
         <th align="left">
-            3- Article header and body
+            3- Article title and body
         </th>
     </tr>
     <tr>
@@ -263,3 +263,150 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
         </th>
     </tr>
 </table>
+
+### Post Creation
+- To create a post, you should be a _Registered User_. After logging in and tapping on the floating button in the bottom-left corner of the _Forum_ page, you will be directed to the post creation page. In the post creation page, you can fill the post creation form and then submit your post.
+
+<table align="center">
+    <tr>
+        <th rowspan="8">
+            <img src="https://user-images.githubusercontent.com/61624884/210231221-328bbd3c-bc72-4d65-8559-b4a4d7f64a5f.png" width="270"/>
+        </th>
+        <th rowspan="8">
+            <img src="https://user-images.githubusercontent.com/61624884/210231240-a05427b2-a17c-4cee-9dcb-102fb0c518a4.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Category selection
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Add tags describing your post
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Add title of the post
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- Write the body of your post
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- You can add images to your post if you want
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            6- You can add your location info if you want
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            7- You can cancel the post creation
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            8- Submit the post
+        </th>
+    </tr>
+</table>
+
+
+### Comment Creation
+- To create a comment under a post, you should be a Registered user_. After logging in and entering a post page and tapping on the __Comment__ button on the left corner of the post body, you will be directed to the comment creation page. In the comment creation page, you can fill the comment creation form and then submit your comment to that post.
+
+<table align="center">
+    <tr>
+        <th rowspan="5">
+            <img src="https://user-images.githubusercontent.com/61624884/210237945-9aac45fb-bc7a-4962-8fe7-0d47e983f4c5.png" width="270"/>
+        </th>
+        <th rowspan="5">
+            <img src="https://user-images.githubusercontent.com/61624884/210237949-062348da-598e-4152-993b-59d3036ca219.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Write your comment
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- You can add images to your comment if you want
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- You can add your location info if you want
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- You can cancel the post creation
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- Submit the comment
+        </th>
+    </tr>
+</table>
+
+
+
+### Article Creation
+- To create an article, you should be a _Doctor user_. After logging in and tapping on the floating button in the bottom-left corner of the _Articles_ page, you will be directed to the article creation page. In the article creation page, you can fill the article creation form and then submit your article.
+
+<table align="center">
+    <tr>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/61624884/210236878-e4e60438-e419-45b2-8924-9d3680972d1d.png" width="270"/>
+        </th>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/61624884/210236867-ef05fb7f-9fe3-4404-b5c7-cb923dc4f625.png" width="270"/>
+        </th>
+        <th rowspan="7">
+            <img src="https://user-images.githubusercontent.com/61624884/210236949-09f6b064-ca3b-44ed-b55d-b8284d835564.png" width="270"/>
+        </th>
+        <th align="left">
+            1- Category selection
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            2- Add tags describing your article
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            3- Add title of the article
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            4- Write the body of your article
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            5- You can add images to your article if you want
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            6- You can cancel the article creation
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            7- Submit the article
+        </th>
+    </tr>
+</table>
+
+
+
+
+
