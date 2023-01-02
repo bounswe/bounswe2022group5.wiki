@@ -30,6 +30,7 @@
 * Ali aims to search posts with keywords.
 * Ali aims to use the profile page to visit the content created by the doctor.
 * Ali aims to create a post.
+* Ali aims to follow a category.
 
 
 ## Actions
@@ -116,6 +117,39 @@
 
 
 ## Acceptance Criteria
+- **1.1.1.2.1** Members shall be able to sign-in to the system using their username or e-mail and their password.
+- **1.1.1.3.1** Registered users shall have profile pages.
+- **1.1.1.3.2**  Registered users shall have their user type (Member or Doctor) visible in their profile pages.
+- **1.1.1.3.3**  Members shall have their usernames visible in their profile pages.
+- **1.1.1.3.5**  Registered users shall be able to see the activity histories in profile pages.
+- **1.1.1.3.7**  Doctors shall have the name of the hospitals that they work most recently in their profile pages.
+- **1.1.1.4.1**  Registered users shall be able to access settings page from their profile page.
+- **1.1.1.4.3**  Members shall be able to add/delete/change avatars.
+- **1.1.1.4.4**  Registered users shall be able to modify their personal information.
+- **1.1.2.1.1**  Registered users shall be able to create posts in the forum.
+- **1.1.2.1.2**  Registered users shall add a title and body while creating a post.
+- **1.1.2.1.5**  Users shall be able to read posts.
+- **1.1.2.1.7**  Registered users shall be able to add images to their posts and comments.
+- **1.1.2.1.11**  Users shall be able to filter posts by several tags, using the search bar, given by post-owners while creating those posts.
+- **1.1.2.1.12**  Registered users shall be able to refer to an external resource in their posts or comments by adding text annotations.
+- **1.1.2.2.1**  Users shall be able to reach posts related to the options they choose from chatbot decision tree.
+- **1.1.2.2.2**  Users shall be able to learn probable causes for their symptoms related to the options they choose from chatbot decision tree.
+- **1.1.2.2.3**  Users shall be able to learn which  _Category_  to add to posts when creating their posts, related to the options they choose from chatbot decision tree.
+- **1.1.2.4.1**  Registered users shall be able to follow categories.
+- **1.1.2.4.2**  Registered users shall be able to view their followed categories.
+- **1.1.3.1.1**  Users shall be able to use search mechanism.
+- **1.1.3.1.2**  Users shall be able to search posts and articles by categories.
+- **1.1.3.1.3**  Users shall be able to search posts and articles by tags.
+- **1.1.3.1.6**  Users shall be able to search among posts in the  _Forum_  with the titles, body, authors of the posts.
+- **1.1.3.1.9**  Users shall be able to search among posts and articles with semantic tags and keywords.
+- **1.2.1.1.3**  System shall show number of upvotes given to a post or a comment in that post or comment.
+- **1.2.1.1.4**  System should show number of downvotes given to a post or a comment in that post or comment.
+- **1.2.1.2.2**  Chatbot shall use categories to find posts and articles related to user decisions.
+- **1.2.1.2.3**  Chatbot shall offer some suggestions after the query, including related categories to the discomfort and links to related posts under the given tags.
+
+
+
+
 
 
 
