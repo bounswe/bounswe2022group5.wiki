@@ -207,3 +207,21 @@
 
 
 
+#### Work done
+- The work that has been completed related to the features necessary to realize this scenario can be seen in the Acceptance Criteria part in detail.
+- Our implementations for this scenario are overall:
+       - Forum Section and Article Section is implemented.
+       - There, users could create Posts, doctors could create Articles.
+       - Users could comment under Posts.
+       - Users could upvote or downvote Posts, Comments, Articles.
+       - Users could add title, body, photos, categories, labels to their Posts and Articles.
+       - Users could add their location to their Posts.
+       - Users could use search functionality.
+       - Users could search by keywords in title and body.
+       - Users could search by geolocation.
+       - Users could search Posts and Articles by author if the author is a doctor.
+       - Users could see doctors' profile pages.
+       - Users could edit their profile pages.
+       - Users could follow/unfollow Categories so that their landing page will use a recommendation engine which will bring the last 10 posts in front of other posts.
+       - Users can see and create text/image annotations.
+
