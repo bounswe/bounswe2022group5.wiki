@@ -246,11 +246,11 @@ This is the manual of the Android application of the __Hippocrates__.
 
 <table align="center">
     <tr>
-        <th rowspan="7">
+        <th rowspan="8">
             <img src="https://user-images.githubusercontent.com/61624884/210229838-e46cab79-2aba-4f07-a709-0d5b9f06096d.png" width="270"/>
         </th>
-        <th rowspan="7">
-            <img src="https://user-images.githubusercontent.com/61624884/210229843-04e9379e-5448-4934-a8bd-688c82f7cdfa.png" width="270"/>
+        <th rowspan="8">
+            <img src="https://user-images.githubusercontent.com/61624884/210255585-9d4adaa6-2dce-4400-9003-2737d87b5593.png" width="270"/>
         </th>
         <th align="left">
             1- Article owner and creation time
@@ -268,7 +268,7 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
     <tr>
         <th align="left">
-            4- Images link if applicable
+            4- Options button
         </th>
     </tr>
     <tr>
@@ -284,6 +284,11 @@ This is the manual of the Android application of the __Hippocrates__.
     <tr>
         <th align="left">
             7- Downvote button (works only for logged in users)
+        </th>
+    </tr>
+    <tr>
+        <th align="left">
+            8- Images link if applicable
         </th>
     </tr>
 </table>
@@ -520,3 +525,4 @@ This is the manual of the Android application of the __Hippocrates__.
 4. Download the APK to your computer through [this link](https://drive.google.com/uc?export=download&id=1sWFPABsdkE-mAYlGDIR3v2rIHCELJCJn).
 5. Drag and drop the APK file to your emulator. This downloads the app to your emulator.
 6. In the apps, you can see the __Hippocrates__. You can use the app.
+
