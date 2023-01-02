@@ -11,19 +11,19 @@ This is the manual of the Android application of the __Hippocrates__.
 
 ### Table of Contents
 - #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#user-manual)
-    - [<p>1. Signing up</p>]()
-    - [<p>2. Logging in</p>]()
-    - [<p>3. Home Page: Browse the app</p>]()
-    - [<p>4. Post Page</p>]()
-    - [<p>5. Article Page</p>]()
-    - [<p>6. Post Creation</p>]()
-    - [<p>7. Comment Creation</p>]()
-    - [<p>8. Article Creation</p>]()
-    - [<p>9. Categories Page and Category Following</p>]()
-    - [<p>10. Searching</p>]()
-    - [<p>11. Chatbot</p>]()
-    - [<p>12. User Profile Page and Activity History</p>]()
-    - [<p>13. Annotations </p>]()
+    - [<p>1. Signing up</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#1-signing-up)
+    - [<p>2. Logging in</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#2-logging-in)
+    - [<p>3. Home Page: Browse the app</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#3-home-page-browse-the-app)
+    - [<p>4. Post Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#4-post-page)
+    - [<p>5. Article Page</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#5-article-page)
+    - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#6-post-creation)
+    - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#7-comment-creation)
+    - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
+    - [<p>9. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#9-categories-page-and-category-following)
+    - [<p>10. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#10-searching)
+    - [<p>11. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#11-chatbot)
+    - [<p>12. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#12-user-profile-page-and-activity-history)
+    - [<p>13. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#13-annotations)
 
 ## User Manual
 
