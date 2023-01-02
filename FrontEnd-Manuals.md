@@ -423,20 +423,61 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 - You can make annotations on texts and images. Also you can see the annotations of the other users.
 
-Annotations on texts:
-Giving annotation on texts
-<img width="1100" alt="Screen Shot 2023-01-02 at 22 32 15" src="https://user-images.githubusercontent.com/81261090/210272489-86b75d08-8c04-4015-bad7-630ea86e1f91.png">
+**Annotations on texts:**
 
-Reviewing annotations of others on texts.
-<img width="1135" alt="Screen Shot 2023-01-02 at 22 32 48" src="https://user-images.githubusercontent.com/81261090/210272490-2120c844-4888-4f83-8789-c72bc7d0936d.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210272489-86b75d08-8c04-4015-bad7-630ea86e1f91.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Giving annotation on texts
+        </th>
+    </tr>
+</table>
 
-Annotations on images:
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210272490-2120c844-4888-4f83-8789-c72bc7d0936d.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Reviewing annotations of others on texts.
+        </th>
+    </tr>
+</table>
 
-Giving annotation on image.
-<img width="1071" alt="Screen Shot 2023-01-02 at 22 36 09" src="https://user-images.githubusercontent.com/81261090/210272508-2752d3d2-b948-4d39-915c-e719d05ff441.png">
+**Annotations on images:**
 
-Reviewing annotations of others on image.
-<img width="1017" alt="Screen Shot 2023-01-02 at 22 36 23" src="https://user-images.githubusercontent.com/81261090/210272510-4f55b3f9-027d-45d7-bf07-37dd1418e342.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210272508-2752d3d2-b948-4d39-915c-e719d05ff441.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Giving annotation on image.
+        </th>
+    </tr>
+</table>
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210272510-4f55b3f9-027d-45d7-bf07-37dd1418e342.png" width="1300"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            GReviewing annotations of others on image.
+        </th>
+    </tr>
+</table>
 
 ## System Manual
 
