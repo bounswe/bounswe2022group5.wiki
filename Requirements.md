@@ -156,7 +156,7 @@ _Please keep alphabetical order while editing._
         * **1.1.2.4.1** Registered users shall be able to follow categories. 
         * **1.1.2.4.2** Registered users shall be able to view their followed categories. 
         * **1.1.2.4.3** Registered users shall be able to unfollow previously followed categories. 
-        * **1.1.2.4.4** Registered users shall have a personalized home page including recent posts about their followed categories. (will be edited. delete tags and maybe articles)
+        * **1.1.2.4.4** Registered users shall have a personalized home page including recent posts about their followed categories.
 
 * ### 1.1.3 Search & Sort Requirements
 
