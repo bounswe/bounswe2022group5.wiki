@@ -272,12 +272,31 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 ### 8. Article Creation
 - To create an article, you should be a Doctor user. After logging in and tapping create article button at the left side of the main page, you will be directed to the article creation page. In the article creation page, you can fill the article creation form and then submit your article.
 
-Create article button:
-<img width="1440" alt="Screen Shot 2023-01-02 at 22 24 52" src="https://user-images.githubusercontent.com/81261090/210271725-5fc59c7f-1b1f-4ae2-baa4-6858be9ae399.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210271725-5fc59c7f-1b1f-4ae2-baa4-6858be9ae399.png" width="1400"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Create Article Button
+        </th>
+    </tr>
+</table>
 
-
-Article creation page:
-<img width="1434" alt="Screen Shot 2023-01-02 at 22 25 02" src="https://user-images.githubusercontent.com/81261090/210271706-9a35a27a-b32d-4ebd-b64e-772b6abd98a9.png">
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210271706-9a35a27a-b32d-4ebd-b64e-772b6abd98a9.png" width="1400"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Article Creation Page
+        </th>
+    </tr>
+</table>
 
 
 ### 9. Article/Post Deletion
@@ -326,10 +345,24 @@ Article creation page:
 ### 12. FrontEnd Chatbot
 - Users can find the related category about their condition by using the Chatbot decision tree. They can click the options offered to communicate with the Chatbot.
 
-<img width="397" alt="Screen Shot 2023-01-02 at 22 02 57" src="https://user-images.githubusercontent.com/81261090/210270337-fb7454c1-7416-4929-9f01-09c84ff91f3d.png">
-
-<img width="401" alt="Screen Shot 2023-01-02 at 22 03 31" src="https://user-images.githubusercontent.com/81261090/210270342-d4635c6e-9e5a-4643-b278-fa49c357cdf6.png">
-
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270337-fb7454c1-7416-4929-9f01-09c84ff91f3d.png" width="400"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/81261090/210270342-d4635c6e-9e5a-4643-b278-fa49c357cdf6.png" width="400"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Step 1 ChatBot
+        </th>
+        <th>
+            Step 2 ChatBot
+        </th>
+    </tr>
+</table>
 
 
 ### 13. User Profile Page and Activity History
