@@ -19,11 +19,12 @@ This is the manual of the Android application of the __Hippocrates__.
     - [<p>6. Post Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#6-post-creation)
     - [<p>7. Comment Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#7-comment-creation)
     - [<p>8. Article Creation</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
-    - [<p>9. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#9-categories-page-and-category-following)
-    - [<p>10. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#10-searching)
-    - [<p>11. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#11-chatbot)
-    - [<p>12. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#12-user-profile-page-and-activity-history)
-    - [<p>13. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#13-annotations)
+    - [<p>9. Article/Post/Comment Deletion</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#8-article-creation)
+    - [<p>10. Categories Page and Category Following</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#10-categories-page-and-category-following)
+    - [<p>11. Searching</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#11-searching)
+    - [<p>12. Chatbot</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#12-chatbot)
+    - [<p>13. User Profile Page and Activity History</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#13-user-profile-page-and-activity-history)
+    - [<p>14. Annotations </p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-User-Manual#14-annotations)
 
 ## User Manual
 
@@ -428,8 +429,20 @@ This is the manual of the Android application of the __Hippocrates__.
     </tr>
 </table>
 
+### 9. Article/Post/Comment Deletion
+- You can delete your articles, posts and comments if you want. Just use the options button that is on the upper left corner of the item and tap the __Delete__ option.
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210244621-2cb4e93d-af9a-4180-a153-b47b9ef9bdfd.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/61624884/210244628-99ba37bf-ef14-4040-b0ef-719120b0e7ce.png" width="270"/>
+        </th>
+    </tr>
+</table>
 
-### 9. Categories Page and Category Following
+### 10. Categories Page and Category Following
 - We show more relevant posts to you according to your followed categories. You can browse the categories and follow/unfollow them in the Categories page. You can reach Categories page from the drawer. To follow a category, you need to be a _Regitered User_.
 
 <table align="center">
@@ -445,12 +458,12 @@ This is the manual of the Android application of the __Hippocrates__.
 
 
 
-### 10. Searching
+### 11. Searching
 
-### 11. Chatbot
+### 12. Chatbot
 
-### 12. User Profile Page and Activity History
+### 13. User Profile Page and Activity History
 
-### 13. Annotations
+### 14. Annotations
 
 
