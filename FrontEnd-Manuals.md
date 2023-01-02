@@ -266,6 +266,23 @@ For Patients:
 
 ### 14. Annotations
 
+- You can make annotations on texts and images. Also you can see the annotations of the other users.
+
+Annotations on texts:
+Giving annotation on texts
+<img width="1100" alt="Screen Shot 2023-01-02 at 22 32 15" src="https://user-images.githubusercontent.com/81261090/210272489-86b75d08-8c04-4015-bad7-630ea86e1f91.png">
+
+Reviewing annotations of others on texts.
+<img width="1135" alt="Screen Shot 2023-01-02 at 22 32 48" src="https://user-images.githubusercontent.com/81261090/210272490-2120c844-4888-4f83-8789-c72bc7d0936d.png">
+
+Annotations on images:
+
+Giving annotation on image.
+<img width="1071" alt="Screen Shot 2023-01-02 at 22 36 09" src="https://user-images.githubusercontent.com/81261090/210272508-2752d3d2-b948-4d39-915c-e719d05ff441.png">
+
+Reviewing annotations of others on image.
+<img width="1017" alt="Screen Shot 2023-01-02 at 22 36 23" src="https://user-images.githubusercontent.com/81261090/210272510-4f55b3f9-027d-45d7-bf07-37dd1418e342.png">
+
 ## System Manual
 
 - You can easily run our React Application from a shell by using npm commands.
