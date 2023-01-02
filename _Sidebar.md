@@ -142,6 +142,7 @@
 - [Mobile Manuals](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals)
 - [Frontend Manuals](https://github.com/bounswe/bounswe2022group5/wiki/FrontEnd-Manuals)
 - [User Scenarios and Mockups](https://github.com/bounswe/bounswe2022group5/wiki/User-Scenarios-and-Mockups)
+- [Other Artifacts](https://github.com/bounswe/bounswe2022group5/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_3/Project%20Artifacts.md)
 
 ### 💹 Diagrams
 - [Use Case Diagram](https://github.com/bounswe/bounswe2022group5/wiki/Use-Case-Diagram)
