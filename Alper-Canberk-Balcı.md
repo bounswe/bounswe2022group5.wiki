@@ -313,7 +313,7 @@ Activities: Basketball, Fitness, Photography, Painting, BogaziciAI
 
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
-|1|Presented the Final Milestone Presentation (add link for notes?) with Emre, answered some questions. |2.5 + 0.5 = 3 hours|Presentation|
+|1|Presented the Final Milestone Presentation with Emre, answered some questions. See [presentation notes](https://github.com/bounswe/bounswe2022group5/wiki/Milestone-3-Presentation-Notes) |2.5 + 0.5 = 3 hours|Presentation|
 |2|Opened [Issue #539](https://github.com/bounswe/bounswe2022group5/issues/539). |10 minutes|Milestone, Documentation|
 |3|Opened [Issue #540](https://github.com/bounswe/bounswe2022group5/issues/540). |10 minutes|Milestone, Documentation|
 |4|Reviewed [Issue #538](https://github.com/bounswe/bounswe2022group5/issues/538). Commented under. |20 minutes|Review|
