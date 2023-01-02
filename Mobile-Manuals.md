@@ -10,7 +10,7 @@ Hippocrates is a __medical experience sharing plotform__. Users can share any me
 This is the manual of the Android application of the __Hippocrates__.
 
 ### Table of Contents
-- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#user-manual)
+- #### [User Manual](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#user-manual-1)
     - [<p>1. Signing up</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#1-signing-up)
     - [<p>2. Logging in</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#2-logging-in)
     - [<p>3. Home Page: Browse the app</p>](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Manuals#3-home-page-browse-the-app)
