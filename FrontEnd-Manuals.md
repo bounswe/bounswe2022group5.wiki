@@ -15,6 +15,35 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 ## User Manual
 
 ### 1. Signing up
+- In order to signup our application from the web page, you can use the sign-up page demonstrated below. You can also access this page from anywhere on the website by clicking "Sign-Up" on navigation bar.
+
+- While Signing-up, there are 2 types of users: One is the Members, the other one is the Doctors.
+
+- If you are signing-up as a doctor, you also need to send us a document that proves your doctor status. Also, you need to select your branch.
+
+- Regular users can register the system by only filling e-mail, username, password, date-of-birth fields.
+
+- After sign-up you can use log-in page to login to the system.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210269584-d9a7f078-7593-4573-a324-4138ad0815c5.png" width="600"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210269614-c62c7fad-c7e5-467f-8d81-b3eb5787651f.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Member Signup
+        </th>
+        <th>
+            Doctor Signup
+        </th>
+    </tr>
+</table>
+
 
 ### 2. Logging in
 
