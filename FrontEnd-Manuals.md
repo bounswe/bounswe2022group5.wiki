@@ -188,7 +188,63 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### 5. Article Page
 
+- Article Page structure is not far different from the Post page. 
+
+- Note that, only Doctors can enter Article to the system and Users/Doctors can only Upvote/Downvote after the entry. There is no comment feature on the Articles.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210272539-d948a1e5-a04f-46ea-97d3-1558296b2aba.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            An Example Article Page
+        </th>
+    </tr>
+</table>
+
 ### 6. Post Creation
+
+- A user can create post by filling the necessary fields. "Body", "Title", "Labels (Optional)", "Location(Optional)", "Images(Optional)". Users can also select the category of the posts while creating.
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210272666-9c4edf1a-4404-4736-a995-21b108db3ac3.png" width="600"/>
+        </th>
+    </tr>
+    <tr>
+        <th>
+            Post Creation Page
+        </th>
+    </tr>
+</table>
+
+- You can see that there are 2 input fields as "Title" and "Body".
+
+- On the right side of the page, Users can upload images, add labels to the post, add their current location to the post, and select the category of the post.
+
+
+<table align="center">
+    <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210273164-9b57ef0f-2f70-4136-bac1-8fa12c67a2db.png" width="900" height="500"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74512010/210273120-86622c4a-7f35-4758-b1ce-ad9120ba46fa.png" width="500" height="500" />
+        </th>
+    </tr>
+    <tr>
+        <th>
+            User wrote "title", "body", "selected label", "Inserted Image"
+        </th>
+        <th>
+            Adding Label Modal
+        </th>
+    </tr>
+</table>
 
 
 ### 7. Comment Creation
