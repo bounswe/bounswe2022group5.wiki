@@ -149,16 +149,42 @@ This is the manual of the Web FrontEnd React application of the __Hippocrates__.
 
 ### 6. Post Creation
 
+
 ### 7. Comment Creation
+- To create a comment under a post, you should be a Registered user_. After logging in and entering a post page you will see the comment section under the post. You should write your comment box and click send button at the rigth side. Your comment will be seen under the comment creation part of the page and there will be a notification as "Comment is created" at the top of the page.
+
+<img width="1172" alt="Screen Shot 2023-01-02 at 22 26 51" src="https://user-images.githubusercontent.com/81261090/210272058-d6a07877-d494-4563-9818-780b6a2b4236.png">
+
+
+
 
 ### 8. Article Creation
+- To create an article, you should be a Doctor user. After logging in and tapping create article button at the left side of the main page, you will be directed to the article creation page. In the article creation page, you can fill the article creation form and then submit your article.
+
+Create article button:
+<img width="1440" alt="Screen Shot 2023-01-02 at 22 24 52" src="https://user-images.githubusercontent.com/81261090/210271725-5fc59c7f-1b1f-4ae2-baa4-6858be9ae399.png">
+
+
+Article creation page:
+<img width="1434" alt="Screen Shot 2023-01-02 at 22 25 02" src="https://user-images.githubusercontent.com/81261090/210271706-9a35a27a-b32d-4ebd-b64e-772b6abd98a9.png">
+
 
 ### 9. Article/Post Deletion
+- You can delete your articles, posts and comments if you want. When the post, article or comment is opened, there is a red bin button at right side of the component. When it is clicked, the component is deleted.
+
+<img width="1118" alt="Screen Shot 2023-01-02 at 22 16 50" src="https://user-images.githubusercontent.com/81261090/210271286-421c8ab8-420d-4881-8c80-d891030455ce.png">
+
+
 
 ### 10. Categories Page and Category Following
+- Categories part is at the right side of the main page. All the categories are listed there. You can search for a category from the search bar. Also you can follow a category if you are a registered user.
+
+<img width="882" alt="Screen Shot 2023-01-02 at 22 13 34" src="https://user-images.githubusercontent.com/81261090/210270950-4c88efe0-4d93-4da0-a19a-a82f125f1f9b.png">
+
+
 
 ### 11. Searching
-- There are two searching methods in the website. One of them is category search, user can search the category of the branch from the panel at the left side of the main page. The other is the keyword search. User can search any keyword from the searchbox at the upper side of the main page.
+- There are two searching methods in the website. One of them is category search, user can search the category of the branch from the panel at the left side of the main page. The other is the keyword search. You can search any keyword from the searchbox at the upper side of the main page.
 
 Catgeory Search:
 <img width="301" alt="Screen Shot 2023-01-02 at 22 06 14" src="https://user-images.githubusercontent.com/81261090/210270710-1a573c55-9598-4070-86bd-ffb2a901a21a.png">
