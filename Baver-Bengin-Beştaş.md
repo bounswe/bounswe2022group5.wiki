@@ -207,12 +207,28 @@ My E-Mail: bestasbengin@gmail.com
 |15|Reviewed and approved [Pull Request #350](https://github.com/bounswe/bounswe2022group5/pull/350).|10 Minutes|Review|
 |16|Reviewed and merged [Pull Request #398](https://github.com/bounswe/bounswe2022group5/pull/398).|15 Minutes|Review|
 
-
-
 ## Week 10 (06.12.2022 - 12.12.2022)
 |#|Task|Duration|Type of Work|
 |---|---|---|---|
 |1|Created issue [#429](https://github.com/bounswe/bounswe2022group5/issues/429) about adding screenshots of mobile screens to scenarios.|45 Minutes|Documentation|
 |2|Prepared my individual report for Milestone 2.|40 Minutes|Documentation|
+
+## Week 11 (13.12.2022 - 19.12.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Created issue [#460](https://github.com/bounswe/bounswe2022group5/issues/460) for creating new screen for categories.|10 Minutes|Documentation|
+|2|Created issue [#461](https://github.com/bounswe/bounswe2022group5/issues/460) for adding newly created screen to MyDrawer.|10 Minutes|Documentation|
+|3|Attended [Mobile Meeting 6](https://github.com/bounswe/bounswe2022group5/wiki/Mobile-Meeting-6).|1 Hour|Meeting|
+
+## Week 12 (20.12.2022 - 26.12.2022)
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Created the new screen according to [issue #460](https://github.com/bounswe/bounswe2022group5/issues/460) and made its initial design.|1 Hour|Coding|
+|2|Created [Pull Request #506](https://github.com/bounswe/bounswe2022group5/pull/506) For [issue #460](https://github.com/bounswe/bounswe2022group5/issues/460).|10 Minutes|Documentation|
+|3|Added the new screen to MyDrawer according to [issue #461](https://github.com/bounswe/bounswe2022group5/issues/461) and made its necessary connections.|30 Minutes|Coding|
+|4|Created [Pull Request #508](https://github.com/bounswe/bounswe2022group5/pull/508) For [issue #461](https://github.com/bounswe/bounswe2022group5/issues/461).|10 Minutes|Documentation|
+|5|Reviewed and merged [Pull Request #510](https://github.com/bounswe/bounswe2022group5/pull/510).|10 Minutes|Review|
+|6|Reviewed and merged [Pull Request #516](https://github.com/bounswe/bounswe2022group5/pull/516).|5 Minutes|Review|
+|7|Reviewed and merged [Pull Request #526](https://github.com/bounswe/bounswe2022group5/pull/526), then realized I missed a minor bug and reverted the PR, then fixed it.|20 Minutes|Review|
 
 </details>
