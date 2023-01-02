@@ -465,6 +465,52 @@ This is the manual of the Android application of the __Hippocrates__.
 
 ### 11. Searching
 
+- To search an article or a post, you should first go to the search page. Below, you can see how you can reach to search article and search post pages:
+
+
+<table align="center">
+ <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210263956-ef637e4d-f418-4182-8299-b6f5be9c3a4f.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210264115-a367cafe-3cd3-4a2d-a7a1-b1ab9abb0332.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
+- From the search post page, you can search a post either by a category, a keyword or geolocation using corresponding buttons: 
+
+<table align="center">
+ <tr>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210264399-d97a1ad3-6cd8-480a-85df-aaf1cfaa9045.png" width="270"/>
+        </th>
+    </tr>
+</table>
+
+- Below, you can see how you can search a post by its category or a keyword:
+
+<table align="center">
+ <tr>
+        <th>
+           <img src="https://user-images.githubusercontent.com/74200767/210264566-ec71c7ca-a262-4fa7-8741-d7ec00b6a8f3.png" width="270"/>
+        </th>
+        <th>
+            <img src="https://user-images.githubusercontent.com/74200767/210265551-36958c9b-288c-4a4f-a35a-9e634be48bbe.png" width="270"/>
+        </th>
+    </tr>
+<tr>
+        <th>
+            Search Post by Category
+        </th>
+        <th>
+            Search Post by Keyword
+        </th>
+    </tr>
+</table>
+
+
 ### 12. Chatbot
 
 - Users can find the related category about their condition by using the Chatbot decision tree. They can click the options offered to communicate with the Chatbot.
