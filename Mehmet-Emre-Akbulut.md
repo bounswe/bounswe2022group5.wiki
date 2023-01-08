@@ -282,6 +282,65 @@ Week #11 (10/05/2022 - 16/05/2022):
 |9|Created scenarios together with [Alper Canberk Balcı](https://github.com/bounswe/bounswe2022group5/wiki/Alper-Canberk-Balcı) and [Engin Oğuzhan Şenol](https://github.com/bounswe/bounswe2022group5/wiki/Engin-Oğuzhan-Şenol)  for presentation|20 Minutes|Documentation|
 </details>
 
+<details>
+<summary> Week #10 (06/12/2022 - 12/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Attended Milestone 2 Presentations|180 minutes  |Meeting|
+|2| Presented app and improvements in Demo of Milestone 2 Presentations|180 minutes  |Meeting|
+|3|Updated weekly efforts.  |50 minutes |Documentation|
+|4|Documented my individual contributions for the Milestone 2 deliverables.  |50 minutes |Documentation|
+|5| |50 minutes |Documentation|
+</details>
+
+<details>
+<summary>Week #11 (13/12/2022 - 19/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1| Opened [Issue](https://github.com/bounswe/bounswe2022group5/issues/434) for code refactoring after Milestone 2
+|2| Opened [PR](https://github.com/bounswe/bounswe2022group5/pull/435) for code refactoring after Milestone 2
+|3|Opened [issue #453](https://github.com/bounswe/bounswe2022group5/issues/453) to implement Annotation Engine and Data Model |5 minutes  |Documentation|
+|4|See[PR](https://github.com/bounswe/bounswe2022group5/pull/454). I have created Annotation Engine with data model, CRUD operations and endpoints |300 minutes  |Coding|
+|5| Attended weekly meeting and helped my teammates from frontend and mobile team to use endpoints.
+||Reviewed our PRs about backend development and gave feedback.
+|6| I have researched about ontologies to use them for semantic research.
+|7|Updated weekly efforts.  |20 minutes |Documentation|
+|3|Opened [issue #467](https://github.com/bounswe/bounswe2022group5/issues/467) to implement the feature that enables fetching upvoted articles with user id |5 minutes  |Documentation|
+|1|See[PR](https://github.com/bounswe/bounswe2022group5/pull/468). I have implemented feature that enables fetching upvoted articles with user id |60 minutes  |Coding|
+</details>
+
+<details>
+<summary>Week #12 (20/12/2022 - 26/12/2022):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Opened [issue #467](https://github.com/bounswe/bounswe2022group5/issues/467) to implement the feature that enables fetching upvoted articles with user id |5 minutes  |Documentation|
+|2|See[PR](https://github.com/bounswe/bounswe2022group5/pull/468). I have implemented feature that enables fetching upvoted articles with user id |60 minutes  |Coding|
+|3|Opened [issue #469](https://github.com/bounswe/bounswe2022group5/issues/469) to for bugfix in Annotation Schema|5 minutes  |Documentation|
+|4|See[PR](https://github.com/bounswe/bounswe2022group5/pull/470). I have fixed Annotation Schema bugs|60 minutes  |Coding|
+|5|Opened [issue #475](https://github.com/bounswe/bounswe2022group5/issues/475) to improve search functionalities with user search. Also algorithm is improved. |5 minutes  |Documentation|
+|6|See[PR](https://github.com/bounswe/bounswe2022group5/pull/476). I have improved the search with user search and some other extras|60 minutes  |Coding|
+|7|Opened [issue #484](https://github.com/bounswe/bounswe2022group5/issues/484) to implement semantic search with MeSH ontology and our labeling system|5 minutes  |Documentation|
+|8|See[PR](https://github.com/bounswe/bounswe2022group5/pull/485). I have implemented semantic search with MeSH ontology and our labeling system|600 minutes  |Coding|
+|9| Wrote unit tests of missing part of application
+</details>
+
+<details>
+<summary>Week #13 (27/12/2022 - 02/01/2023):</summary>
+
+|#|Task|Duration|Type of Work|
+|---|---|---|---|
+|1|Attended Milestone 3 Presentations and gave feedback and took notes during our presentation.  |180 minutes  |Meeting|
+|2|Updated weekly efforts.  |50 minutes |Documentation|
+|3|Documented my individual contributions for the Milestone 3 deliverables.  |120 minutes |Documentation|
+|4|Presented semantic search we implemented in Demo of Milestone 3 Deliverables.  |20 minutes |Documentation|
+|5|Opened [issue #544](https://github.com/bounswe/bounswe2022group5/issues/544) to for Standards and Annotation|60 minutes  |Documentation|
+|5|Opened [issue #545](https://github.com/bounswe/bounswe2022group5/issues/545) to for Application API|60 minutes  |Documentation|
+|5|Opened [issue #546](https://github.com/bounswe/bounswe2022group5/issues/546) to for Executive Summary|60 minutes  |Documentation|
+
+</details>
 
 </details>
 </details>
